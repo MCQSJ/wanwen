@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "id": "wanwen",
+  "name": "万文轻量语法模型",
+  "version": "v8-distill-v3-strict",
+  "language": "wanwen-distill-v3-strict-zh-hans",
+  "source": {
+    "repo": "wanwen/gram-builder",
+    "ref": "ui/rewrite-v1 · Qwen3.5-9B-Base lm_head distill V3-strict",
+    "note": "基于 Qwen/Qwen3.5-9B-Base（4-bit NF4）lm_head 全场景蒸馏 V3 与 V2/V2.5 互补合并（16.84 MiB，1,503,802 条目，cond_lp>=-5.65, PMI>=2.35，10.5~17.5 权重映射）"
+  },
+  "files": [
+    {
+      "path": "payload/wanwen-distill-v3-strict-zh-hans.gram",
+      "size": 17661996,
+      "sha256": "7962b970156f86d7c1018eff8eab12a7982d84faffc91d496727b08248abab0d"
+    }
+  ],
+  "params": {
+    "grammar/language": "wanwen-distill-v3-strict-zh-hans",
+    "grammar/collocation_max_length": 8,
+    "grammar/collocation_min_length": 2,
+    "grammar/collocation_penalty": -15,
+    "grammar/non_collocation_penalty": -5,
+    "grammar/weak_collocation_penalty": -100,
+    "grammar/rear_penalty": -10,
+    "translator/contextual_suggestions": false,
+    "translator/max_homophones": 8
+  },
+  "paramsSource": [
+    {
+      "key": "grammar/language",
+      "file": "docs/计划-词库模型与RSI演进.md",
+      "note": "万文自研纯蒸馏 V3-strict 全场景词级模型（16.84 MiB，1,503,802 条目，V2 基准 384/575、盲测 415/500）"
+    },
+    {
+      "key": "grammar/collocation_max_length",
+      "file": "docs/评测/rime-l2-alpha79.4-gram-model-eval-v7-distill-v2.md",
+      "note": "与 L2 评测冠军配置一致（252/300 Top-1，269/300 Top-3）"
+    },
+    {
+      "key": "grammar/collocation_min_length",
+      "file": "docs/评测/rime-l2-alpha79.4-gram-model-eval-v7-distill-v2.md",
+      "note": "词级 2 字起配"
+    },
+    {
+      "key": "grammar/collocation_penalty",
+      "file": "docs/评测/rime-l2-alpha79.4-gram-model-eval-v7-distill-v2.md",
+      "note": "与 L2 评测冠军配置一致"
+    },
+    {
+      "key": "grammar/non_collocation_penalty",
+      "file": "docs/评测/rime-l2-alpha79.4-gram-model-eval-v7-distill-v2.md",
+      "note": "与 L2 评测冠军配置一致"
+    },
+    {
+      "key": "grammar/weak_collocation_penalty",
+      "file": "docs/评测/rime-l2-alpha79.4-gram-model-eval-v7-distill-v2.md",
+      "note": "与 L2 评测冠军配置一致"
+    },
+    {
+      "key": "grammar/rear_penalty",
+      "file": "docs/评测/rime-l2-alpha79.4-gram-model-eval-v7-distill-v2.md",
+      "note": "与 L2 评测冠军配置一致（配合模型内 REAR_LOG_OFFSET=-2.5）"
+    },
+    {
+      "key": "translator/contextual_suggestions",
+      "file": "docs/评测/rime-l2-alpha79.4-gram-model-eval-v7-distill-v2.md",
+      "note": "关闭上下文预测以保证移动端 P50 约 2.36ms 延迟"
+    },
+    {
+      "key": "translator/max_homophones",
+      "file": "docs/评测/rime-l2-alpha79.4-gram-model-eval-v7-distill-v2.md",
+      "note": "与 L2 评测冠军配置一致"
+    }
+  ],
+  "minAppVersion": "0.7.0"
+}

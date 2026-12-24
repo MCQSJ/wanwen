@@ -1,0 +1,22 @@
+{
+  "version": "2026.12.27",
+  "dicts_version": "2026.12.27",
+  "predict_version": "2026.12.27",
+  "model_version": "2026.12.27",
+  "model_file": "wanwen-distill-v3-strict-zh-hans.gram",
+  "files": {
+    "rime/dicts/rime_mint.chars.dict.yaml": "2026.12.27",
+    "rime/dicts/rime_mint.rare_chars.dict.yaml": "2026.12.27",
+    "rime/dicts/wanwen_modern_zh.dict.yaml": "2026.12.27",
+    "rime/dicts/rime_mint.base.dict.yaml": "2026.12.27",
+    "rime/dicts/rime_mint.correlation.dict.yaml": "2026.12.27",
+    "rime/dicts/rime_mint.compatible.dict.yaml": "2026.12.27",
+    "rime/dicts/rime_ice.others.dict.yaml": "2026.12.27",
+    "rime/dicts/rime_mint.places.dict.yaml": "2026.12.27",
+    "rime/dicts/wanwen_domain_tech.dict.yaml": "2026.12.27",
+    "rime/dicts/rime_mint.famous.dict.yaml": "2026.12.27",
+    "rime/dicts/rime_mint.artists.dict.yaml": "2026.12.27",
+    "rime/dicts/other_kaomoji.dict.yaml": "2026.12.27",
+    "predict/word-next.tsv": "2026.12.27"
+  }
+}

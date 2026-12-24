@@ -1,0 +1,82 @@
+# Rime dictionary
+# encoding: utf-8
+# 万文 L2 科技与数码专题（默认开启，已跨表去重，权重封顶 800，GPL-3.0）
+---
+name: wanwen_domain_tech
+version: "2026.12.27"
+sort: by_weight
+use_preset_vocabulary: false
+...
+矮轴	ai zhou	600
+百瓦快充	bai wa kuai chong	620
+半画幅	ban hua fu	680
+超频	chao ping	720
+超声指纹	chao sheng zhi wen	620
+磁吸支架	ci xi zhi jia	640
+词元	ci yuan	660
+大底主摄	da di zhu she	620
+带鱼屏	dai yu ping	640
+氮化镓	dan hua jia	700
+刀片电池	dao pian dian chi	700
+电子书阅读器	dian zi shu yue du qi	600
+定焦镜头	ding jiao jing tou	680
+端侧部署	duan ce bu shu	640
+端侧模型	duan ce mo xing	660
+短焦指纹	duan jiao zhi wen	580
+对齐需求	dui qi xu qiu	680
+多卡并行	duo ka bing xing	640
+高频调光	gao pin tiao guang	620
+硅碳负极	gui tan fu ji	580
+毫米波雷达	hao mi bo lei da	660
+后训练	hou xun lian	660
+护眼屏	hu yan ping	680
+极空间	ji kong jian	620
+检索增强	jian suo zeng qiang	680
+结构化输出	jie gou hua shu chu	640
+金山文档	jin shan wen dang	720
+空气悬架	kong qi xuan jia	700
+夸克网盘	kua ke wang pan	700
+立体声双扬	li ti sheng shuang yang	600
+量化压缩	liang hua ya suo	640
+领航辅助	ling hang fu zhu	660
+绿联云	lv lian yun	600
+迷你主机	mi ni zhu ji	660
+墨水屏	mo shui ping	680
+模型蒸馏	mo xing zheng liu	680
+批次大小	pi ci da xiao	640
+麒麟电池	qi lin dian chi	680
+欠拟合	qian ni he	660
+嵌入模型	qian ru mo xing	660
+轻薄本	qing bao ben	760
+曲面屏	qu mian ping	700
+全能本	quan neng ben	680
+容器编排	rong qi bian pai	760
+荣耀手机	rong yao shou ji	720
+三模键盘	san mo jian pan	620
+上下文窗口	shang xia wen chuang kou	660
+石墨文档	shi mo wen dang	680
+数据透视表	shu ju tou shi biao	700
+素皮	su pi	660
+钛金属	tai jin shu	680
+腾讯会议	teng xun hui yi	760
+腾讯文档	teng xun wen dang	720
+天玑	tian ji	760
+图生图	tu sheng tu	660
+推理加速	tui li jia su	680
+威联通	wei lian tong	620
+微曲屏	wei qu ping	640
+卫星通话	wei xing tong hua	660
+卫星消息	wei xing xiao xi	640
+文生视频	wen sheng shi pin	680
+文生图	wen sheng tu	700
+无感解锁	wu gan jie suo	640
+醒图	xing tu	700
+需求评审	xu qiu ping shen	700
+一加手机	yi jia shou ji	700
+游戏本	you xi ben	760
+余额宝	yu e bao	740
+运动相机	yun dong xiang ji	700
+智能眼镜	zhi neng yan jing	660
+智能座舱	zhi neng zuo cang	700
+知识图谱	zhi shi tu pu	720
+注意力机制	zhu yi li ji zhi	700

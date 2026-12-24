@@ -1,0 +1,1322 @@
+# Rime dictionary
+# encoding: utf-8
+# 万文 L1 现代高频新词（前置热更层，已剔除混杂项，GPL-3.0）
+---
+name: wanwen_modern_zh
+version: "2026.12.27"
+sort: by_weight
+use_preset_vocabulary: false
+...
+阿贝贝	a bei bei	17
+阿其那	a qi na	3
+阿散	a san	1
+阿维塔	a wei ta	4500
+埃安	ai an	29
+艾莲	ai lian	8
+安抚	an fu	4000
+暗河传	an he chuan	1
+安检	an jian	10500
+安利	an li	5000
+暗区突围	an qu tu wei	1
+安三胖	an san pang	1
+安装包	an zhuang bao	6500
+奥司他韦	ao si ta wei	130
+拔草	ba cao	4000
+八方来财	ba fang lai cai	3
+吧唧托	ba ji tuo	1
+八升九	ba sheng jiu	3
+巴太	ba tai	1
+霸王茶姬	ba wang cha ji	5500
+摆烂	bai lan	6000
+白森	bai sen	1
+版本号	ban ben hao	6000
+半生雪	ban sheng xue	1
+半贴	ban tie	5
+班味	ban wei	6000
+班味很重	ban wei hen zhong	3000
+半扎	ban zha	2
+棒打鲜橙	bang da xian cheng	2
+帮开	bang kai	6
+绑一下	bang yi xia	2
+报白	bao bai	19
+报错	bao cuo	7000
+包单	bao dan	1
+爆肚面	bao du mian	1
+抱盒	bao he	4
+包口	bao kou	4
+保姆级	bao mu ji	363
+爆条	bao tiao	1
+抱一丝	bao yi si	4
+宝藏	bao zang	5500
+宝子们	bao zi men	292
+北队	bei dui	1
+背锅	bei guo	4500
+备赛	bei sai	151
+贝易	bei yi	1
+备战席	bei zhan xi	1
+本地部署	ben di bu shu	5500
+本甲	ben jia	2
+笨萝卜	ben luo bo	1
+绷不住	beng bu zhu	5000
+蚌埠住	beng bu zhu	10
+蚌埠住了	beng bu zhu le	82
+崩溃	beng kui	7000
+崩铁	beng tie	9
+毕津浩	bi jin hao	1
+避雷	bi lei	5500
+哔哩哔哩	bi li bi li	6000
+笔面	bi mian	32
+比亚迪	bi ya di	7500
+边界感	bian jie gan	4000
+编译	bian yi	7000
+表情包	biao qing bao	8500
+标注	biao zhu	6000
+别尬黑	bie ga hei	18
+别太离谱	bie tai li pu	18
+冰萃	bing cui	11
+冰豆花	bing dou hua	3
+冰美式	bing mei shi	5500
+波刚	bo gang	6
+薄荷曼波	bo he man bo	2500
+薄荷奶绿	bo he nai lv	1
+勃肯鞋	bo ken xie	1
+伯远	bo yuan	58
+不暧昧	bu ai mei	6
+不踩坑	bu cai keng	106
+不吃谷	bu chi gu	1
+不交社保	bu jiao she bao	71
+不内耗	bu nei hao	10
+不如短痛	bu ru duan tong	1
+不社恐	bu she kong	20
+不要内耗	bu yao nei hao	7
+菜就多练	cai jiu duo lian	10
+踩坑	cai keng	5000
+踩雷	cai lei	4500
+裁判报告	cai pan bao gao	24
+财务造假	cai wu zao jia	348
+菜鱼	cai yu	3
+藏海	cang hai	11
+苍角	cang jiao	4
+仓库	cang ku	7500
+曹髦	cao mao	188
+草神	cao shen	39
+草率	cao shuai	4500
+茶杯狐	cha bei hu	2
+查的严	cha de yan	44
+插混	cha hun	5000
+插件	cha jian	7000
+茶理宜世	cha li yi shi	1
+茶颜悦色	cha yan yue se	5500
+拆袋	chai dai	13
+拆卡	chai ka	5
+铲不铲	chan bu chan	1
+畅吃	chang chi	19
+场观	chang guan	13
+长离	chang li	4
+畅跑	chang pao	25
+超充站	chao chong zhan	5000
+超然楼	chao ran lou	1
+超声炮	chao sheng pao	103
+超天酱	chao tian jiang	17
+彻底疯狂	che di feng kuang	44
+尘歌壶	chen ge hu	13
+沉浸式	chen jin shi	5000
+橙戒	cheng jie	6
+乘区	cheng qu	1
+城区智驾	cheng qu zhi jia	3500
+澄闪	cheng shan	5
+程霜	cheng shuang	1
+吃谷	chi gu	5
+吃瓜	chi gua	6000
+吃瓜群众	chi gua qun zhong	4000
+吃哪家	chi na jia	11
+冲冲冲	chong chong chong	3500
+充能	chong neng	3500
+冲突	chong tu	7500
+抽象	chou xiang	6000
+楚阿梅尼	chu a mei ni	13
+出成绩啦	chu cheng ji la	9
+出金了	chu jin le	5
+厨力	chu li	83
+出片	chu pian	4500
+出完分	chu wan fen	4
+川麻	chuan ma	12
+纯电	chun dian	6000
+纯血鸿蒙	chun xue hong meng	4000
+春招	chun zhao	4500
+词表	ci biao	5000
+词典笔	ci dian bi	432
+词库	ci ku	7000
+次抛	ci pao	10
+磁吸	ci xi	5500
+雌小鬼	ci xiao gui	1
+凑套	cou tao	3
+脆皮	cui pi	4500
+脆皮大学生	cui pi da xue sheng	2500
+脆升升	cui sheng sheng	2
+存不住钱	cun bu zhu qian	25
+打包	da bao	7500
+大宝箱	da bao xiang	4
+大差不大	da cha bu da	5
+打断施法	da duan shi fa	14
+大骨架	da gu jia	26
+打卡	da ka	8000
+打卡地	da ka di	4000
+打螺丝	da luo si	111
+大马丁	da ma ding	25
+达咩	da mie	45
+哒咩	da mie	12
+大模型	da mo xing	8500
+大傻春	da sha chun	25
+打瓦	da wa	2
+达线	da xian	36
+打压式	da ya shi	8
+大语言模型	da yu yan mo xing	5500
+打直球	da zhi qiu	15
+搭子	da zi	6000
+带编	dai bian	27
+代播	dai bo	4
+代喝	dai he	18
+弹反	dan fan	174
+丹夫	dan fu	5
+单挂	dan gua	28
+单领	dan ling	3
+弹幕	dan mu	7000
+淡人	dan ren	5
+单依纯	dan yi chun	45
+蛋仔派对	dan zai pai dui	4500
+单珠	dan zhu	1
+挡风被	dang feng bei	4
+刀刀烈火	dao dao lie huo	14
+到的早	dao de zao	8
+稻妻	dao qi	177
+道心破碎	dao xin po sui	2
+倒余额	dao yu e	6
+刀宗	dao zong	6
+德训鞋	de xun xie	48
+德佑	de you	12
+登机口	deng ji kou	5500
+登陆计划	deng lu ji hua	2
+低空经济	di kong jing ji	4500
+地铁站	di tie zhan	8000
+低消	di xiao	31
+地栽	di zai	84
+淀粉肠	dian fen chang	7
+颠锅	dian guo	105
+电幻	dian huan	1
+癫火	dian huo	75
+点淘	dian tao	23
+点赞	dian zan	8500
+电助力	dian zhu li	13
+电自	dian zi	9
+电子医保	dian zi yi bao	1
+电子榨菜	dian zi zha cai	4000
+电子专	dian zi zhuan	2
+掉称	diao cheng	11
+吊图	diao tu	6
+钓鱼佬	diao yu lao	51
+叠戴	die dai	15
+叠满了	die man le	33
+喋血复仇	die xue fu chou	16
+定轨	ding gui	21
+东安湖	dong an hu	14
+东更道	dong geng dao	2
+动物奶	dong wu nai	13
+抖币	dou bi	15
+抖店	dou dian	81
+肚包肉	du bao rou	2
+独户	du hu	10
+杜预	du yu	173
+渡月	du yue	2
+独珍	du zhen	3
+断卡	duan ka	5
+断舍离	duan she li	4000
+短视频	duan shi pin	8000
+锻造石	duan zao shi	38
+对伐	dui fa	31
+盾戳	dun chuo	2
+吨吨桶	dun dun tong	9
+钝感	dun gan	81
+钝感力	dun gan li	3500
+蹲一个	dun yi ge	4000
+多巴胺	duo ba an	4500
+多栋	duo dong	19
+多多买菜	duo duo mai cai	98
+多模态	duo mo tai	5500
+多益	duo yi	137
+尔滨	er bin	7
+二搭	er da	10
+二金	er jin	46
+二命	er ming	13
+二趟	er tang	3
+二维码	er wei ma	12000
+二箱	er xiang	12
+二游	er you	85
+发发	fa fa	431
+发缝	fa feng	28
+珐露珊	fa lu shan	2
+发卖	fa mai	47
+发小红书	fa xiao hong shu	11
+翻车	fan che	5000
+饭搭子	fan da zi	4000
+范琦	fan qi	1
+泛用	fan yong	150
+烦炸	fan zha	1
+放菜鸟	fang cai niao	1
+方程豹	fang cheng bao	4000
+仿赛	fang sai	42
+防晒霜	fang shai shuang	5500
+放心借	fang xin jie	1
+方圆脸	fang yuan lian	4
+放纵餐	fang zong can	5
+放纵日	fang zong ri	10
+肥鹅	fei e	10
+非柜面	fei gui mian	41
+飞拉达	fei la da	8
+菲伦	fei lun	6
+飞盘	fei pan	5000
+废土风	fei tu feng	13
+分辨率	fen bian lv	6500
+粉荔枝	fen li zhi	1
+粉丝灯牌	fen si deng pai	2
+氛围感	fen wei gan	5500
+分支	fen zhi	7000
+风吹半夏	feng chui ban xia	26
+凤凰蛋	feng huang dan	13
+风系	feng xi	37
+封训	feng xun	1
+福登	fu deng	76
+负负	fu fu	10
+伏黑	fu hei	6
+付款码	fu kuan ma	6500
+芙莉莲	fu li lian	49
+辅瞄	fu miao	1
+福瑞控	fu rui kong	2
+辐射板	fu she ban	2
+嘎嘎好吃	ga ga hao chi	3
+嘎嘎好看	ga ga hao kan	1
+嘎嘎帅	ga ga shuai	1
+干饭啦	gan fan la	2
+干饭去	gan fan qu	1
+肝活	gan huo	2
+感冒药	gan mao yao	5500
+刚需	gang xu	5000
+港中深	gang zhong shen	538
+告别诗	gao bie shi	2
+高端购物	gao duan gou wu	1
+高级感	gao ji gan	5000
+高颅顶	gao lu ding	18
+高刷	gao shua	5000
+高铁站	gao tie zhan	7500
+高消	gao xiao	7
+格拉默	ge la mo	15
+歌手直播	ge shou zhi bo	5
+戈娅	ge ya	5
+给个皮肤	gei ge pi fu	1
+跟播	gen bo	3
+跟练	gen lian	226
+梗图	geng tu	50
+梗指南	geng zhi nan	1
+拱出去	gong chu qu	7
+公共地图	gong gong di tu	4
+共情	gong qing	5000
+共享单车	gong xiang dan che	6000
+工业油	gong ye you	2
+公钟	gong zhong	4
+工作流	gong zuo liu	6000
+狗狗祟祟	gou gou sui sui	5
+狗卷	gou juan	2
+狗卡	gou ka	102
+钩索	gou suo	23
+孤雏	gu chu	17
+孤独摇滚	gu du yao gun	97
+固卡	gu ka	1
+孤爪研磨	gu zhao yan mo	3
+挂号	gua hao	7500
+挂链接	gua lian jie	31
+拐求	guai qiu	1
+掼蛋	guan dan	11
+官谷	guan gu	4
+莞莞类卿	guan guan lei qing	13
+观影团	guan ying tuan	22
+光刻机	guang ke ji	5500
+光夜	guang ye	8
+广子	guang zi	15
+硅基	gui ji	110
+桂瑞	gui rui	1
+过保了	guo bao le	33
+国谷	guo gu	3
+国国	guo guo	10
+果型	guo xing	20
+国乙	guo yi	22
+果真吗	guo zhen ma	1
+果子熟了	guo zi shu le	4
+哈基米	ha ji mi	3500
+哈圈	ha quan	4
+海来阿木	hai lai a mu	2
+海嗣	hai si	5
+海棠角	hai tang jiao	3
+含金量	han jin liang	4500
+旱死了	han si le	5
+韩廷	han ting	24
+好家伙	hao jia huo	6500
+薅起来	hao qi lai	23
+好社死	hao she si	1
+好素	hao su	1
+好特卖	hao te mai	19
+好下头	hao xia tou	1
+好腥	hao xing	1
+好抓马	hao zhua ma	1
+河北彩花	he bei cai hua	1
+合并	he bing	7500
+禾念	he nian	47
+和平精英	he ping jing ying	5500
+核酸	he suan	5000
+合养	he yang	2
+河野华	he ye hua	1
+黑神话	hei shen hua	5500
+黑尾	hei wei	28
+黑乌龙	hei wu long	2
+很出片	hen chu pian	7
+很卷	hen juan	147
+很难评	hen nan ping	2
+很炸裂	hen zha lie	14
+红包	hong bao	12000
+鸿福	hong fu	13
+鸿蒙	hong meng	7500
+弘石	hong shi	1
+红温	hong wen	2
+红温了	hong wen le	1
+红夜	hong ye	3
+候机	hou ji	5500
+厚礼蟹	hou li xie	3
+厚米	hou mi	5
+厚乳	hou ru	30
+厚乳拿铁	hou ru na tie	4000
+候选词	hou xuan ci	6000
+胡塞	hu sai	16
+互赏	hu shang	1
+沪上阿姨	hu shang a yi	10
+画饼	hua bing	4000
+滑蛋饭	hua dan fan	3
+化气	hua qi	28
+换电站	huan dian zhan	5000
+幻觉	huan jue	5000
+换帅	huan shuai	223
+幻塔	huan ta	146
+幻星	huan xing	3
+环氧彩砂	huan yang cai sha	6
+缓一天	huan yi tian	3
+黄版	huang ban	28
+黄金微针	huang jin wei zhen	5
+黄宣	huang xuan	12
+灰度	hui du	5000
+回购	hui gou	5000
+回滚	hui gun	5000
+回流票	hui liu piao	2
+会谢	hui xie	1
+回诊	hui zhen	13
+混池	hun chi	2
+魂类	hun lei	31
+魂三	hun san	47
+活爹	huo die	1
+祸津神	huo jin shen	9
+霍希	huo xi	3
+机场	ji chang	15000
+极核	ji he	12
+极狐	ji hu	41
+几加几	ji jia ji	3
+极氪	ji ke	5500
+寄了	ji le	3500
+几命	ji ming	1
+积食了	ji shi le	2
+急推	ji tui	3
+极限闪避	ji xian shan bi	5
+机械动力	ji xie dong li	15
+机械键盘	ji xie jian pan	6500
+纪星	ji xing	1
+吉伊	ji yi	1
+季莹莹	ji ying ying	1
+极禹	ji yu	23
+加金币	jia jin bi	9
+甲卷	jia juan	25
+假千金	jia qian jin	12
+嘉然	jia ran	181
+捡金币	jian jin bi	4
+键盘布局	jian pan bu ju	5000
+剪秋	jian qiu	46
+碱水面包	jian shui mian bao	20
+剪贴板	jian tie ban	7500
+鉴心	jian xin	1
+菅原	jian yuan	24
+菅原孝支	jian yuan xiao zhi	9
+减脂餐	jian zhi can	5000
+酱醋茶	jiang cu cha	11
+讲道理	jiang dao li	4500
+姜梨	jiang li	1
+江南韵	jiang nan yun	1
+姜爷爷	jiang ye ye	8
+降噪耳机	jiang zao er ji	5500
+交付中心	jiao fu zhong xin	12
+浇给	jiao gei	1
+叫号	jiao hao	4500
+嚼嚼嚼	jiao jiao jiao	7
+蕉绿	jiao lv	4
+椒丘	jiao qiu	2
+焦香	jiao xiang	334
+桀桀桀	jie jie jie	25
+接接接	jie jie jie	1
+捷尼赛思	jie ni sai si	6
+杰青	jie qing	332
+截图	jie tu	8500
+解压	jie ya	5500
+筋膜刀	jin mo dao	13
+尽享美味	jin xiang mei wei	6
+禁娱	jin yu	3
+精板	jing ban	18
+景点	jing dian	32000
+镜流	jing liu	2
+精神内耗	jing shen nei hao	4500
+精神状态	jing shen zhuang tai	4500
+精粤	jing yue	2
+囧囧囧	jiong jiong jiong	5
+就放假啦	jiu fang jia la	1
+九宫格	jiu gong ge	6500
+九黎城	jiu li cheng	1
+就凉快了	jiu liang kuai le	7
+救命	jiu ming	6500
+旧珍宝	jiu zhen bao	1
+桔钓沙	ju diao sha	1
+具身智能	ju shen zhi neng	4500
+巨省电	ju sheng dian	5
+巨香	ju xiang	21
+卷不动	juan bu dong	49
+卷死	juan si	237
+卷王	juan wang	4500
+绝绝子	jue jue zi	3500
+绝了	jue le	5500
+绝区零	jue qu ling	4500
+军八	jun ba	180
+卡点到	ka dian dao	3
+卡顿	ka dun	6500
+咖啡液	ka fei ye	448
+卡卡罗	ka ka luo	1
+卡码	ka ma	5
+卡膜	ka mo	1
+卡维	ka wei	10
+卡砖	ka zhuan	1
+开抽	kai chou	1
+开放式耳机	kai fang shi er ji	4000
+开货车	kai huo che	51
+开看	kai kan	4
+开睡	kai shui	1
+开源模型	kai yuan mo xing	4500
+坎特洛特	kan te luo te	3
+抗糖	kang tang	4000
+抗遗忘	kang yi wang	33
+考的高	kao de gao	70
+考公	kao gong	6000
+烤盘饭	kao pan fan	5
+靠谱	kao pu	8500
+考研	kao yan	8500
+可画	ke hua	114
+柯莱	ke lai	19
+可琳	ke lin	1
+可以的	ke yi de	7000
+客制化	ke zhi hua	4500
+空腹有氧	kong fu you yang	18
+空气炸锅	kong qi zha guo	6000
+空悬	kong xuan	192
+扣地	kou di	15
+苦茶子	ku cha zi	11
+库迪	ku di	4500
+库蒂	ku di	2
+快充	kuai chong	7000
+快递柜	kuai di gui	6000
+快团团	kuai tuan tuan	37
+狂欢之椅	kuang huan zhi yi	12
+狂炫	kuang xuan	8
+奎八	kui ba	1
+亏贼	kui zei	1
+困飞了	kun fei le	1
+扩图	kuo tu	5
+拉爆了	la bao le	15
+拉拉队员	la la dui yuan	14
+拉流	la liu	3
+拉满	la man	5000
+菈妮	la ni	136
+辣评	la ping	10
+拉乌	la wu	13
+徕芬	lai fen	1
+莱西奥	lai xi ao	8
+莱伊	lai yi	9
+懒得喷	lan de pen	11
+岚图	lan tu	52
+兰湘子	lan xiang zi	1
+老股	lao gu	86
+老鲤	lao li	3
+老破小	lao po xiao	363
+老深渊	lao shen yuan	1
+乐子人	le zi ren	3500
+累的很	lei de hen	13
+擂饭	lei fan	1
+累麻了	lei ma le	1
+镭射票	lei she piao	1
+雷兹	lei zi	68
+立减金	li jian jin	15
+立库	li ku	1
+李莲花	li lian hua	2
+离谱	li pu	8500
+理想汽车	li xiang qi che	5500
+俩个月	lia ge yue	31
+俩件	lia jian	4
+联动套餐	lian dong tao can	2
+练肩	lian jian	110
+连麻	lian ma	1
+链在一起	lian zai yi qi	6
+连赞	lian zan	9
+恋综	lian zong	13
+两癌	liang ai	3
+量大管饱	liang da guan bao	61
+量化	liang hua	6000
+两荤一素	liang hun yi su	26
+两命	liang ming	23
+晾完了	liang wan le	1
+两晚上	liang wan shang	23
+聊天搭子	liao tian da zi	3000
+林尼	lin ni	4
+林致	lin zhi	3
+绫华	ling hua	24
+铃兰花	ling lan hua	9
+灵鹿	ling lu	3
+零命	ling ming	33
+零跑	ling pao	4500
+绫人	ling ren	19
+令人感叹	ling ren gan tan	74
+令使	ling shi	6
+零糖	ling tang	21
+玲王	ling wang	3
+领展	ling zhan	17
+六格	liu ge	29
+刘回	liu hui	4
+六命	liu ming	24
+柳条人	liu tiao ren	2
+留子	liu zi	17
+漏音	lou yin	60
+陆放	lu fang	6
+卤货	lu huo	11
+陆景和	lu jing he	3
+录屏	lu ping	6000
+鹿茸菇	lu rong gu	4
+露营	lu ying	6500
+乱回	luan hui	2
+萝卜快跑	luo bo kuai pao	14
+落地醒	luo di xing	4
+洛琪希	luo qi xi	1
+旅游搭子	lv you da zi	3500
+马记永	ma ji yong	1
+马拉松	ma la song	6000
+麻了	ma le	4500
+妈沫	ma mo	2
+卖西瓜	mai xi gua	41
+曼波	man bo	10
+漫播	man bo	6
+满阶	man jie	6
+曼塔	man ta	5
+满油	man you	35
+满油满电	man you man dian	5
+盲抽	mang chou	6
+猫雷	mao lei	2
+猫猫虫	mao mao chong	4
+茅子	mao zi	6
+妹宝	mei bao	6
+没超时	mei chao shi	6
+梅冻	mei dong	2
+魅惑菇	mei huo gu	25
+美拉德	mei la de	3000
+没毛病	mei mao bing	5500
+没捏	mei nie	1
+梅努	mei nu	16
+没啥车	mei sha che	6
+没审	mei shen	9
+没逝	mei shi	1
+美式咖啡	mei shi ka fei	5000
+美团优选	mei tuan you xuan	122
+美团月付	mei tuan yue fu	2
+蒙格	meng ge	38
+萌兰	meng lan	2
+萌探	meng tan	4
+梦中情车	meng zhong qing che	3
+觅长生	mi chang sheng	3
+米池	mi chi	1
+迷宫饭	mi gong fan	13
+米家游戏	mi jia you xi	7
+眯觉	mi jue	1
+米桑	mi sang	2
+秘塔	mi ta	14
+蜜雪冰城	mi xue bing cheng	6000
+米学长	mi xue zhang	2
+米游	mi you	2
+迷之操作	mi zhi cao zuo	44
+面刀	mian dao	3
+免胶	mian jiao	8
+免五	mian wu	36
+喵斯	miao si	6
+乜嘢	mie ye	7
+鸣草	ming cao	8
+鸣潮	ming chao	4500
+鸣女	ming nv	2
+鸣式	ming shi	5
+命座	ming zuo	62
+摸会鱼	mo hui yu	18
+抹角	mo jiao	5
+茉莉白	mo li bai	1
+茉莉奶绿	mo li nai lv	9
+莫米松	mo mi song	2
+默杀	mo sha	3
+模玩熊	mo wan xiong	2
+摸鱼	mo yu	6500
+木偶师	mu ou shi	6
+目移	mu yi	1
+姆总	mu zong	85
+哪几款	na ji kuan	32
+拿捏	na nie	5500
+纳西妲	na xi da	21
+拿一趟	na yi tang	1
+奈雪	nai xue	5000
+奶油杯	nai you bei	1
+耐造	nai zao	142
+难蚌	nan bang	10
+南蚌	nan bang	1
+难绷	nan beng	4500
+难崩	nan beng	5
+南次卧	nan ci wo	2
+男德	nan de	67
+难评	nan ping	3
+男摄	nan she	11
+内耗	nei hao	5500
+内卷	nei juan	6000
+妮芙	ni fu	5
+你好香	ni hao xiang	2
+妮姬	ni ji	5
+尼科	ni ke	66
+逆天	ni tian	4500
+你无敌了	ni wu di le	1
+逆行人生	ni xing ren sheng	5
+年番	nian fan	3
+宁芙	ning fu	20
+柠季	ning ji	1
+牛逼	niu bi	5000
+纽强	niu qiang	1
+牛哇	niu wa	17
+糯香	nuo xiang	35
+女仆长	nv pu chang	15
+女骑	nv qi	1
+哦莫哦莫	o mo o mo	1
+欧尔班	ou er ban	3
+欧狗	ou gou	1
+帕美	pa mei	28
+趴睡	pa shui	13
+排号	pai hao	4500
+盘前	pan qian	178
+滂臭	pang chou	2
+胖哥俩	pang ge lia	5
+庞庞	pang pang	5
+抛瓦	pao wa	15
+佩拉	pei la	67
+胚膜	pei mo	2
+配享太庙	pei xiang tai miao	15
+喷色	pen se	1
+澎湃	peng pai	6500
+朋友圈	peng you quan	12000
+皮肤主题	pi fu zhu ti	4000
+披哥	pi ge	19
+片姐	pian jie	1
+拼好饭	pin hao fan	4500
+平仓线	ping cang xian	58
+平打	ping da	5
+苹果香	ping guo xiang	16
+评论区	ping lun qu	7000
+平替	ping ti	5000
+破防	po fang	5500
+破防流	po fang liu	1
+普安特	pu an te	39
+期待住了	qi dai zhu le	2
+起发	qi fa	1
+旗舰新品	qi jian xin pin	5
+奇拉比	qi la bi	113
+起来的早	qi lai de zao	2
+奇兰	qi lan	7
+奇萌	qi meng	1
+其妙的	qi miao de	9
+弃赛	qi sai	43
+七圣召唤	qi sheng zhao huan	8
+祁厅长	qi ting zhang	20
+奇物	qi wu	34
+骑行	qi xing	7000
+恰巴塔	qia ba ta	1
+前刺	qian ci	13
+前导线	qian dao xian	6
+千粉	qian fen	31
+千泷	qian long	18
+签名	qian ming	7500
+千切	qian qie	3
+钱塘区	qian tang qu	5
+强爽	qiang shuang	3
+谯国夫人	qiao guo fu ren	1
+且初	qie chu	5
+茄皇	qie huang	5
+清出去	qing chu qu	18
+轻抖	qing dou	5
+青甘	qing gan	13
+青柑普洱	qing gan pu er	12
+情热	qing re	34
+轻乳茶	qing ru cha	1
+轻食	qing shi	5500
+清瘟	qing wen	95
+情绪价值	qing xu jia zhi	5000
+情绪上头	qing xu shang tou	38
+求推荐	qiu tui jian	5000
+秋招	qiu zhao	5000
+去班味	qu ban wei	3500
+佢哋	qu di	2
+取号	qu hao	6500
+取件码	qu jian ma	7000
+祛魅	qu mei	122
+全款拿下	quan kuan na xia	6
+全拼	quan pin	6000
+拳刃	quan ren	9
+圈刹	quan sha	1
+全随机	quan sui ji	9
+全歪	quan wai	1
+确实	que shi	25000
+雀食	que shi	16
+燃热	ran re	14
+饶子	rao zi	1
+热的很	re de hen	2
+热更新	re geng xin	4500
+人教人	ren jiao ren	8
+人形机器人	ren xing ji qi ren	4500
+任志达	ren zhi da	1
+日谷	ri gu	2
+日奈	ri nai	6
+容貌焦虑	rong mao jiao lv	63
+柔光板	rou guang ban	17
+如是心	ru shi xin	1
+阮梅	ruan mei	103
+锐评	rui ping	74
+瑞幸	rui xing	6500
+润了	run le	3500
+弱网	ruo wang	48
+萨勒芬妮	sa le fen ni	2
+三块冰	san kuai bing	4
+三命	san ming	28
+三谋	san mou	1
+三折叠	san zhe die	4500
+桑启	sang qi	2
+桑文	sang wen	8
+扫地机器人	sao di ji qi ren	5500
+扫这个码	sao zhe ge ma	4
+莎弥拉	sha mi la	1
+沙男	sha nan	1
+刹停	sha ting	129
+鲨鱼妹	sha yu mei	1
+杀猪粉	sha zhu fen	3
+闪充	shan chong	6000
+闪退	shan tui	6500
+上岸	shang an	6500
+上头	shang tou	5500
+上下文	shang xia wen	7000
+少考	shao kao	31
+少少冰	shao shao bing	5
+蛇兜	she dou	2
+社恐	she kong	6500
+摄殓	she lian	2
+社牛	she niu	6500
+奢石	she shi	3
+社死	she si	5500
+身份证	shen fen zheng	12000
+申鹤	shen he	19
+深痕	shen hen	7
+什金	shen jin	202
+沈金	shen jin	8
+神树坪	shen shu ping	1
+神运	shen yun	6
+神中神	shen zhong shen	17
+深中通道	shen zhong tong dao	86
+绳匠	sheng jiang	2
+生日场	sheng ri chang	10
+生态缸	sheng tai gang	16
+升糖	sheng tang	289
+生酮	sheng tong	4000
+生腌	sheng yan	86
+生椰	sheng ye	8
+生椰拿铁	sheng ye na tie	5500
+时光徽章	shi guang hui zhang	1
+实话实说	shi hua shi shuo	5000
+石粒	shi li	2
+十美	shi mei	3
+试纱	shi sha	1
+柿柿如意	shi shi ru yi	1
+时团	shi tuan	30
+失温	shi wen	293
+蚀月	shi yue	1
+收藏夹	shou cang jia	5000
+收藏卡	shou cang ka	18
+首考	shou kao	192
+收款码	shou kuan ma	6500
+收纳师	shou na shi	24
+首评	shou ping	5
+首师附	shou shi fu	2
+手写输入	shou xie shu ru	5500
+数藏	shu cang	23
+输入法	shu ru fa	9000
+输入框	shu ru kuang	5500
+树熟	shu shu	2
+戍卫	shu wei	19
+刷小红书	shua xiao hong shu	20
+刷新率	shua xin lv	5000
+双减	shuang jian	435
+爽局	shuang ju	3
+双拼	shuang pin	6000
+双四	shuang si	14
+双向奔赴	shuang xiang ben fu	4000
+水兵月	shui bing yue	35
+水陈	shui chen	29
+谁发明的	shui fa ming de	19
+水果桶	shui guo tong	3
+谁家好人	shui jia hao ren	3
+水灵灵	shui ling ling	3500
+水龙王	shui long wang	1
+睡懵了	shui meng le	4
+顺便	shun bian	15000
+说白了	shuo bai le	5000
+朔尔茨	shuo er ci	51
+司空震	si kong zhen	19
+四命	si ming	11
+死鸟	si niao	23
+斯普拉遁	si pu la dun	4
+斯泰拉	si tai la	10
+司藤	si teng	121
+私信	si xin	7500
+四巡	si xun	10
+私有化	si you hua	4500
+四斋	si zhai	5
+松弛感	song chi gan	5000
+松快	song kuai	3500
+溯洄	su hui	12
+宿傩	su nuo	3
+算力	suan li	7000
+酸奶碗	suan nai wan	1
+蒜台	suan tai	2
+酸嘢	suan ye	15
+随申办	sui shen ban	14
+随心推	sui xin tui	30
+索伯	suo bo	42
+索博	suo bo	7
+塔菲	ta fei	30
+太崩溃了	tai beng kui le	11
+抬杆	tai gan	13
+太过完美	tai guo wan mei	37
+太荒谬	tai huang miu	19
+泰酷辣	tai ku la	2500
+太拉了	tai la le	26
+太逆天了	tai ni tian le	31
+太疲惫了	tai pi bei le	18
+太强了	tai qiang le	4500
+太素了	tai su le	11
+太有实力	tai you shi li	1
+太炸裂	tai zha lie	5
+躺不平	tang bu ping	24
+烫门	tang men	3
+躺平	tang ping	6000
+唐尚珺	tang shang jun	136
+堂食	tang shi	5500
+淘工厂	tao gong chang	16
+桃式	tao shi	7
+淘天	tao tian	1
+特训岛	te xun dao	4
+特种兵旅游	te zhong bing lv you	3500
+提丰	ti feng	49
+提高代谢	ti gao dai xie	52
+提离职	ti li zhi	195
+提示词	ti shi ci	7000
+提现卡	ti xian ka	2
+天崩开局	tian beng kai ju	6
+天府机场	tian fu ji chang	13
+天花板	tian hua ban	5500
+添可	tian ke	25
+天命石	tian ming shi	4
+天闪	tian shan	3
+天使城	tian shi cheng	12
+天天神券	tian tian shen quan	6
+甜王	tian wang	1
+填线	tian xian	23
+天造	tian zao	25
+调试	tiao shi	7500
+铁腚	tie ding	1
+贴脸开大	tie lian kai da	3
+铁子	tie zi	110
+听安	ting an	2
+停催	ting cui	2
+挺离谱的	ting li pu de	72
+同担	tong dan	29
+通天代	tong tian dai	4
+同协	tong xie	1
+投屏	tou ping	6000
+投影仪	tou ying yi	6000
+图包	tu bao	15
+徒步	tu bu	6500
+吐槽	tu cao	7000
+土松	tu song	3
+土土的	tu tu de	56
+团播	tuan bo	4
+团购	tuan gou	8000
+推荐官	tui jian guan	13
+推卡	tui ka	2
+推理本	tui li ben	96
+推理模型	tui li mo xing	4500
+褪色者	tui shai zhe	115
+吞吐量	tun tu liang	4500
+哇啊啊啊	wa a a a	9
+哇达西	wa da xi	7
+哇噢	wa o	10
+外卖	wai mai	12000
+外卖柜	wai mai gui	3
+完播	wan bo	31
+晚到了	wan dao le	19
+玩的开心	wan de kai xin	225
+万粉	wan fen	172
+完结文	wan jie wen	14
+碗盆批	wan pen pi	1
+万事可期	wan shi ke qi	1
+网感	wang gan	86
+王赫野	wang he ye	1
+王牌竞速	wang pai jing su	20
+王莺莺	wang ying ying	1
+网约车	wang yue che	6500
+王者荣耀	wang zhe rong yao	6500
+维尔茨	wei er ci	8
+蔚来	wei lai	6000
+魏轻	wei qing	1
+伪人	wei ren	1
+威飒	wei sa	3
+维神	wei shen	4
+微调	wei tiao	6000
+微醺	wei xun	4000
+问界	wen jie	6500
+文具多	wen ju duo	3
+稳啦	wen la	3
+稳了	wen le	5000
+纹玉	wen yu	6
+我不李姐	wo bu li jie	17
+卧草	wo cao	31
+我嫉妒了	wo ji du le	2
+窝囊费	wo nang fei	3
+我请问呢	wo qing wen ne	1
+我趣	wo qu	1
+我已知晓	wo yi zhi xiao	3
+我罩的	wo zhao de	6
+五笔	wu bi	6000
+五费	wu fei	40
+五哈	wu ha	1
+无料	wu liao	30
+乌梅汤	wu mei tang	4
+舞萌	wu meng	17
+无名的人	wu ming de ren	5
+唔姆	wu mu	11
+婺女洲	wu nv zhou	1
+屋企	wu qi	9
+无人直播	wu ren zhi bo	7
+五上	wu shang	2
+无线充	wu xian chong	5000
+无形之力	wu xing zhi li	1
+舞阳城	wu yang cheng	5
+乌野	wu ye	72
+无语	wu yu	9000
+无语住了	wu yu zhu le	12
+无语子	wu yu zi	86
+无职	wu zhi	66
+喜茶	xi cha	6000
+洗地机	xi di ji	5500
+西谷夕	xi gu xi	3
+细糠	xi kang	23
+西梅干	xi mei gan	7
+溪木源	xi mu yuan	1
+锡人	xi ren	2
+细软塌	xi ruan ta	18
+希音	xi yin	27
+下地库	xia di ku	11
+下头	xia tou	5000
+下午喝	xia wu he	8
+先爱己	xian ai ji	5
+显存	xian cun	6000
+先干饭	xian gan fan	1
+显卡	xian ka	7000
+现切	xian qie	30
+咸甜	xian tian	128
+线型灯	xian xing deng	6
+显眼包	xian yan bao	4500
+现眼包	xian yan bao	1
+现炸	xian zha	40
+香蕉型	xiang jiao xing	17
+享界	xiang jie	4500
+向量库	xiang liang ku	4000
+响铃卷	xiang ling juan	1
+香柠	xiang ning	4
+向云端	xiang yun duan	3
+笑不活	xiao bu huo	4
+笑不活了	xiao bu huo le	25
+消费券	xiao fei quan	361
+宵宫	xiao gong	45
+小红书	xiao hong shu	7500
+笑麻了	xiao ma le	1
+小芒	xiao mang	2
+小米汽车	xiao mi qi che	5500
+小鹏	xiao peng	6000
+笑鼠	xiao shu	1
+小提	xiao ti	98
+小甜水	xiao tian shui	68
+小夭	xiao yao	211
+小月卡	xiao yue ka	18
+写小作文	xie xiao zuo wen	154
+心超	xin chao	43
+芯核	xin he	1
+心患	xin huan	1
+辛吉飞	xin ji fei	4
+辛纳	xin na	32
+新内核	xin nei he	8
+新能源车	xin neng yuan che	6000
+信念感	xin nian gan	105
+芯片	xin pian	9500
+新胎	xin tai	72
+新主线	xin zhu xian	11
+型格	xing ge	27
+星核	xing he	82
+星核猎手	xing he lie shou	1
+性价比	xing jia bi	9000
+星穹铁道	xing qiong tie dao	5000
+星闪	xing shan	2
+星声	xing sheng	3
+杏子灰	xing zi hui	1
+休二	xiu er	22
+修勾	xiu gou	12
+修狗	xiu gou	6
+虚构叙事	xu gou xu shi	1
+续航	xu hang	7500
+许钧	xu jun	36
+徐神	xu shen	1
+炫饭	xuan fan	4
+炫完	xuan wan	8
+炫我嘴里	xuan wo zui li	1
+削韧	xue ren	79
+雪王	xue wang	65
+巡猎	xun lie	2
+鸦哥	ya ge	1
+鸭嘴钳	ya zui qian	2
+延迟	yan chi	7500
+厌蠢症	yan chun zheng	2
+烟绯	yan fei	10
+验货宝	yan huo bao	6
+彦卿	yan qing	4
+验券	yan quan	3
+衍天	yan tian	1
+验证码	yan zheng ma	12000
+彦子	yan zi	1
+央国企	yang guo qi	20
+央媒	yang mei	75
+仰望	yang wang	4500
+秧秧	yang yang	1
+杨枝甘露	yang zhi gan lu	5000
+要帮忙吗	yao bang mang ma	3
+摇奶茶	yao nai cha	4
+邀评	yao ping	3
+摇骰子	yao tou zi	44
+遥遥领先	yao yao ling xian	4000
+药宗	yao zong	3
+夜兰	ye lan	97
+椰乳	ye ru	12
+叶瑄	ye xuan	16
+椰椰	ye ye	6
+耶咦	ye yi	1
+医保卡	yi bao ka	6000
+异德	yi de	6
+已调	yi diao	5
+已读乱回	yi du luan hui	3500
+一顿输出	yi dun shu chu	44
+一扶	yi fu	10
+异格	yi ge	8
+遗憾离场	yi han li chang	13
+已核销	yi he xiao	2
+一键连招	yi jian lian zhao	5
+已接到	yi jie dao	14
+壹决	yi jue	2
+一力辽	yi li liao	6
+已配	yi pei	2
+以闪	yi shan	1
+一身反骨	yi shen fan gu	8
+仪式感	yi shi gan	5000
+异世相遇	yi shi xiang yu	5
+伊索尔德	yi suo er de	73
+依托答辩	yi tuo da bian	49
+异网	yi wang	2
+疑问型	yi wen xing	1
+一卸	yi xie	12
+移形	yi xing	12
+一绪	yi xu	6
+已验	yi yan	2
+一元一串	yi yuan yi chuan	1
+驿站	yi zhan	7500
+一志	yi zhi	23
+尹净汉	yin jing han	2
+音驹	yin ju	9
+银门	yin men	5
+因为他善	yin wei ta shan	1
+饮月	yin yue	1
+音综	yin zong	206
+硬控	ying kong	3500
+影日	ying ri	2
+勇敢牛牛	yong gan niu niu	17
+勇敢一次	yong gan yi ci	14
+永控	yong kong	1
+尤贝尔	you bei er	4
+优萃	you cui	2
+油电混	you dian hun	8
+油混	you hun	34
+优师	you shi	47
+幼态脸	you tai lian	4
+游戏搭子	you xi da zi	1
+有一说一	you yi shuo yi	4500
+优营	you ying	32
+柚子汁	you zi zhi	3
+语擦	yu ca	3
+预充	yu chong	16
+预定单	yu ding dan	9
+育辉	yu hui	1
+宇将军	yu jiang jun	11
+雨具先去	yu ju xian qu	14
+语料	yu liao	5500
+预瞄	yu miao	249
+予你	yu ni	51
+语音输入	yu yin shu ru	6000
+预制菜	yu zhi cai	136
+预组	yu zu	19
+远单	yuan dan	5
+原木风	yuan mu feng	39
+原神	yuan shen	6000
+猿神	yuan shen	3
+原神二创	yuan shen er chuang	3
+原箱	yuan xiang	12
+阅档	yue dang	7
+约尔	yue er	105
+月壤	yue rang	471
+悦也	yue ye	11
+云合	yun he	8
+云堇	yun jin	28
+云璃	yun li	54
+云同步	yun tong bu	5500
+云玩	yun wan	46
+云缨	yun ying	1
+咋解决的	za jie jue de	3
+在院	zai yuan	6
+早八	zao ba	5000
+早六	zao liu	2
+早七	zao qi	21
+早十	zao shi	9
+泽禹	ze yu	10
+啫啫煲	ze ze bao	12
+贼离谱	zei li pu	3
+增程	zeng cheng	5000
+扎完了	zha wan le	3
+战灰	zhan hui	46
+战至巅峰	zhan zhi dian feng	1
+涨分	zhang fen	80
+章昊	zhang hao	1
+张闿	zhang kai	2
+账清	zhang qing	1
+涨球	zhang qiu	111
+张晚意	zhang wan yi	9
+张星特	zhang xing te	1
+找宝箱	zhao bao xiang	14
+找搭子	zhao da zi	2
+找领养	zhao ling yang	7
+朝阳站	zhao yang zhan	2
+折叠屏	zhe die ping	6000
+折分	zhe fen	5
+这很难评	zhe hen nan ping	2
+真抽象	zhen chou xiang	2
+振刀	zhen dao	18
+真的会写	zhen de hui xie	2
+真卷	zhen juan	14
+帧率	zhen lv	6000
+真逆天	zhen ni tian	1
+真香	zhen xiang	5500
+真香警告	zhen xiang jing gao	3500
+真有实力	zhen you shi li	16
+赈灾粮	zhen zai liang	26
+整板	zheng ban	67
+整顿职场	zheng dun zhi chang	19
+整活	zheng huo	4500
+正肩	zheng jian	6
+蒸馏	zheng liu	5000
+整懵了	zheng meng le	61
+整破防	zheng po fang	3
+征神	zheng shen	4
+制暴	zhi bao	3
+直播间	zhi bo jian	7000
+知到	zhi dao	50
+至冬	zhi dong	27
+智己	zhi ji	51
+智驾	zhi jia	6500
+质价比	zhi jia bi	4500
+智界	zhi jie	5000
+直面屏	zhi mian ping	17
+智能体	zhi neng ti	7000
+知识库	zhi shi ku	6000
+指性	zhi xing	3
+智选	zhi xuan	6000
+治愈	zhi yu	6500
+制造焦虑	zhi zao jiao lv	122
+种草	zhong cao	5500
+中古店	zhong gu dian	26
+中华娘	zhong hua niang	2
+种门	zhong men	6
+咒回	zhou hui	9
+周生如故	zhou sheng ru gu	13
+周校	zhou xiao	4
+主板	zhu ban	9500
+主包	zhu bao	30
+助播	zhu bo	9
+主打陪伴	zhu da pei ban	3
+主打一个	zhu da yi ge	4500
+朱富贵	zhu fu gui	2
+铸牢	zhu lao	12
+主纱	zhu sha	4
+主套	zhu tao	1
+主体性	zhu ti xing	3500
+逐夏	zhu xia	1
+朱鸢	zhu yuan	1
+转发	zhuan fa	8500
+专精装	zhuan jing zhuang	1
+专卡	zhuan ka	5
+专培	zhuan pei	39
+转融券	zhuan rong quan	14
+转融通	zhuan rong tong	30
+转账	zhuan zhang	10000
+妆教	zhuang jiao	3
+妆造	zhuang zao	105
+壮壮妈	zhuang zhuang ma	2
+追剧	zhui ju	6500
+紫盖	zi gai	7
+自染	zi ran	1
+自提	zi ti	5500
+自印	zi yin	8
+自愿赠与	zi yuan zeng yu	4
+自榨油	zi zha you	9
+总力战	zong li zhan	1
+走格子	zou ge zi	41
+揍哭	zou ku	9
+最离谱的	zui li pu de	351
+尊嘟假嘟	zun du jia du	3000
+尊界	zun jie	4000
+座垫	zuo dian	248

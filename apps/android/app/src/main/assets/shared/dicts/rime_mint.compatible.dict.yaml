@@ -1,0 +1,18 @@
+# Rime dictionary
+# encoding: utf-8
+# 万文 L1 精简多音字兼容表（已与 base 跨表去重，GPL-3.0）
+---
+name: rime_mint.compatible
+version: "2026.12.27"
+sort: by_weight
+use_preset_vocabulary: false
+...
+包扎	bao zha	500
+嗯	en	32000
+发酵	fa xiao	500
+给力	ji li	200
+觉得呢	jue de ne	3000
+嗯	ng	8000
+确凿	que zuo	500
+说服	shui fu	500
+下载	xia zhe	200

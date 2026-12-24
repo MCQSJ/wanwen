@@ -1,0 +1,10 @@
+# 万文拼音默认补丁（保留 rime_mint 方案 ID 兼容既有用户词库）
+#
+# librime 的 script_translator 默认把 max_homophones 设为 1
+# （src/rime/gear/script_translator.h:58），不写这一项，同一音节只会取到 1 个同音字。
+#
+# grammar 段有意不写：它只有在 .gram 模型文件存在时才允许启用，否则
+# librime 部署会报错。模型由 GrammarPluginManager 在启用时写进标记段。
+patch:
+  translator/max_homophones: 8
+  translator/spelling_hints: 8

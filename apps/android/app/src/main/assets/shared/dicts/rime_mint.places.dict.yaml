@@ -1,0 +1,6009 @@
+# Rime dictionary
+# encoding: utf-8
+# 万文 L2 精简地名专题（已跨表去重，权重封顶 800，GPL-3.0）
+---
+name: rime_mint.places
+version: "2026.12.27"
+sort: by_weight
+use_preset_vocabulary: false
+...
+阿城县	a cheng xian	1
+阿处	a chu	19
+阿尔诺河	a er nuo he	1
+阿法州	a fa zhou	4
+阿方宫	a fang gong	1
+阿夫林	a fu lin	0
+阿肯色河	a ken se he	2
+阿拉善旗	a la shan qi	4
+阿拉斯河	a la si he	2
+阿雷格里港	a lei ge li gang	1
+阿勒河	a lei he	2
+阿伦黛尔	a lun dai er	0
+阿母河	a mu he	1
+阿农宫	a nong gong	1
+阿诺河	a nuo he	2
+阿旁宫	a pang gong	16
+阿依河	a yi he	0
+矮处	ai chu	5
+挨处	ai chu	1
+埃迪尔内	ai di er nei	6
+爱古斯河	ai gu si he	1
+艾华斯处	ai hua si chu	1
+埃及西奈半岛	ai ji xi nai ban dao	2
+艾莱岛	ai lai dao	2
+埃雷岛	ai lei dao	1
+爱联	ai lian	2
+艾丘岛	ai qiu dao	1
+艾日克村	ai ri ke cun	0
+艾溪湖东	ai xi hu dong	0
+艾溪湖西	ai xi hu xi	0
+爱贤街	ai xian jie	0
+庵埠镇	an bu zhen	0
+安处	an chu	8
+按处	an chu	5
+安慈宫	an ci gong	1
+安德里北街	an de li bei jie	0
+安第斯地区	an di si di qu	9
+安哥拉政府	an ge la zheng fu	0
+暗鬼馆	an gui guan	1
+安鹤宫	an he gong	8
+安河桥北	an he qiao bei	22
+安环处	an huan chu	1
+安徽理工	an hui li gong	0
+安徽省委	an hui sheng wei	4
+安吉客运站	an ji ke yun zhan	0
+安居镇	an ju zhen	0
+安立路	an li lu	2
+安流镇	an liu zhen	0
+俺鲁省	an lu sheng	1
+安律河	an lv he	1
+安农大	an nong da	10
+安农宫	an nong gong	1
+安浓津县	an nong jin xian	1
+安瑟尔河	an se er he	2
+鞍山新村	an shan xin cun	0
+安提瓜岛	an ti gua dao	1
+安托法加斯塔	an tuo fa jia si ta	0
+安喜县	an xi xian	19
+安西州	an xi zhou	3
+安宜镇	an yi zhen	0
+安远门	an yuan men	14
+安泽县	an ze xian	1
+安贞门	an zhen men	1
+按正港	an zheng gang	1
+昂多乡	ang duo xiang	2
+奥埃诺岛	ao ai nuo dao	1
+奥比岛	ao bi dao	75
+拗处	ao chu	1
+奥德河	ao de he	12
+奥恩河	ao en he	7
+奥尔洪岛	ao er hong dao	1
+奥风区	ao feng qu	1
+奥静岛	ao jing dao	1
+奥卡河	ao ka he	4
+奥克兰港	ao ke lan gang	1
+奥兰岛	ao lan dao	1
+奥里诺科河	ao li nuo ke he	5
+奥露岛	ao lu dao	3
+鳌山卫	ao shan wei	0
+奥什州	ao shen zhou	1
+奥体东	ao ti dong	5
+奧運	ao yun	34
+奥臻岛	ao zhen dao	5
+巴巴多斯岛	ba ba duo si dao	3
+八百桥	ba bai qiao	0
+把槙岛	ba dian dao	3
+把鹅岛	ba e dao	2
+巴葛港	ba ge gang	1
+八鸽岩	ba ge yan	1
+巴沟	ba gou	10
+八九里	ba jiu li	0
+巴里岛	ba li dao	1
+巴伦支	ba lun zhi	0
+巴马州	ba ma zhou	1
+坝美村	ba mei cun	2
+拔摩岛	ba mo dao	2
+巴青县	ba qing xian	1
+巴柔馆	ba rou guan	2
+巴生河	ba sheng he	2
+巴托尼亚	ba tuo ni ya	0
+八一馆	ba yi guan	0
+八一广场	ba yi guang chang	1
+拔作岛	ba zuo dao	1
+白不省	bai bu sheng	1
+百步亭花园路	bai bu ting hua yuan lu	1
+白苍岭	bai cang ling	0
+百草路	bai cao lu	0
+白处	bai chu	1
+百处	bai chu	1
+白佛	bai fu	0
+百鸽笼	bai ge long	0
+白沟镇	bai gou zhen	0
+白果林	bai guo lin	1
+白湖亭	bai hu ting	0
+百花岭	bai hua ling	6
+白碱滩区	bai jian tan qu	1
+白江	bai jiang	2
+摆浪河	bai lang he	1
+白棱河	bai leng he	6
+白连旗	bai lian qi	1
+白鹭湖	bai lu hu	0
+白马井	bai ma jing	0
+白尼罗河	bai ni luo he	9
+白桑乡	bai sang xiang	1
+白石龙	bai shi long	8
+白石桥南	bai shi qiao nan	0
+白水镇	bai shui zhen	0
+白塔村	bai ta cun	0
+白塔河路	bai ta he lu	0
+白塘镇	bai tang zhen	0
+摆陀处	bai tuo chu	2
+白岩村	bai yan cun	0
+白洋	bai yang	9
+白银路	bai yin lu	0
+白云大道北	bai yun da dao bei	0
+白云东平	bai yun dong ping	0
+白云公园	bai yun gong yuan	0
+白云文化广场	bai yun wen hua guang chang	0
+白志河	bai zhi he	2
+柏庄	bai zhuang	2
+班巴河	ban ba he	0
+班伯里	ban bo li	0
+斑处	ban chu	10
+半处	ban chu	2
+办处	ban chu	0
+班丹岛	ban dan dao	1
+坂东镇	ban dong zhen	0
+班戈县	ban ge xian	3
+瓣静处	ban jing chu	1
+班克岛	ban ke dao	3
+版凉宫	ban liang gong	4
+半岩区	ban yan qu	1
+帮处	bang chu	3
+榜罗镇	bang luo zhen	0
+帮辛乡	bang xin xiang	1
+宝安公路	bao an gong lu	0
+保安镇	bao an zhen	0
+宝安中心	bao an zhong xin	2
+抱臂区	bao bi qu	1
+宝博区	bao bo qu	3
+宝昌州	bao chang zhou	1
+褒城县	bao cheng xian	2
+包处	bao chu	4
+保处	bao chu	3
+暴处	bao chu	1
+薄处	bao chu	1
+宝幢	bao chuang	19
+宝带路	bao dai lu	0
+宝带桥南	bao dai qiao nan	0
+抱犊寨	bao du zhai	0
+宝岗大道	bao gang da dao	5
+保工街	bao gong jie	0
+包公园	bao gong yuan	2
+宝国吐乡	bao guo tu xiang	1
+保和岛	bao he dao	1
+保和省	bao he sheng	1
+保和镇	bao he zhen	0
+宝晶宫	bao jing gong	0
+寶琳	bao lin	1
+薄罗宫	bao luo gong	1
+保洛州	bao luo zhou	1
+保农县	bao nong xian	1
+保塞县	bao sai xian	1
+保圣寺	bao sheng si	2
+保寿宫	bao shou gong	1
+保税港	bao shui gang	2
+宝体	bao ti	0
+豹澥	bao xie	0
+保一州	bao yi zhou	1
+宝月楼	bao yue lou	0
+宝蕴楼	bao yun lou	0
+北奥副馆	bei ao fu guan	1
+北碚	bei bei	80
+背崩乡	bei beng xiang	3
+北碧府	bei bi fu	0
+北部汽车站	bei bu qi che zhan	2
+北蔡	bei cai	4
+北辰道	bei chen dao	0
+北辰科技园北	bei chen ke ji yuan bei	0
+北辰三角洲	bei chen san jiao zhou	2
+北池头	bei chi tou	0
+背处	bei chu	7
+卑处	bei chu	4
+悲处	bei chu	2
+北处	bei chu	1
+北大港	bei da gang	2
+被槙岛	bei dian dao	4
+北顿涅茨河	bei dun nie ci he	1
+北方省	bei fang sheng	5
+背方州	bei fang zhou	1
+北高加索地区	bei gao jia suo di qu	3
+北高镇	bei gao zhen	0
+北工大西门	bei gong da xi men	1
+北关区	bei guan qu	1
+北国商城	bei guo shang cheng	1
+北海北	bei hai bei	11
+北海港	bei hai gang	1
+北湖大桥	bei hu da qiao	0
+北华街	bei hua jie	0
+北环城路	bei huan cheng lu	0
+北角	bei jiao	32
+北郊区	bei jiao qu	1
+北京大学东门	bei jing da xue dong men	6
+北京大学附属中学	bei jing da xue fu shu zhong xue	0
+北京民族文化宫	bei jing min zu wen hua gong	2
+北京市人大常委会	bei jing shi ren da chang wei hui	0
+北京市社会科学院	bei jing shi she hui ke xue yuan	0
+贝壳馆	bei ke guan	1
+北客站	bei ke zhan	14
+贝拉港	bei la gang	1
+北兰岛	bei lan dao	1
+北陵公园	bei ling gong yuan	2
+北洛河	bei luo he	3
+北宁公园	bei ning gong yuan	1
+背人处	bei ren chu	1
+北汝河	bei ru he	4
+北三州	bei san zhou	6
+北邵洼	bei shao wa	0
+北太省	bei tai sheng	2
+北亚泰大街	bei ya tai da jie	0
+北洋泾路	bei yang jing lu	0
+北倚河	bei yi he	1
+背荫河	bei yin he	35
+北苑路北	bei yuan lu bei	0
+北运河东	bei yun he dong	0
+北运河西	bei yun he xi	0
+北站西二路	bei zhan xi er lu	0
+北镇县	bei zhen xian	1
+北州岛	bei zhou dao	1
+北竹林	bei zhu lin	0
+北子岛	bei zi dao	3
+奔朗州	ben lang zhou	1
+本外州	ben wai zhou	1
+本溪路	ben xi lu	0
+奔雪州	ben xue zhou	1
+比澳区	bi ao qu	1
+比别州	bi bie zhou	1
+弊处	bi chu	17
+笔处	bi chu	11
+逼处	bi chu	7
+必处	bi chu	2
+毕处	bi chu	2
+避处	bi chu	1
+鼻处	bi chu	1
+比处	bi chu	0
+鼻垫处	bi dian chu	2
+毕都	bi du	0
+笔肚处	bi du chu	1
+比副省	bi fu sheng	1
+比阁区	bi ge qu	1
+笔根处	bi gen chu	1
+俾躬处	bi gong chu	2
+比弓省	bi gong sheng	1
+比官旗	bi guan qi	1
+碧桂路	bi gui lu	0
+碧海湾	bi hai wan	1
+避胡处	bi hu chu	1
+比吉河	bi ji he	3
+碧津	bi jin	0
+比罗宫	bi luo gong	4
+比乔区	bi qiao qu	1
+毕庆堂	bi qing tang	0
+避人处	bi ren chu	1
+碧沙岗	bi sha gang	0
+碧头	bi tou	1
+笔仙处	bi xian chu	1
+比亚河	bi ya he	2
+必游区	bi you qu	1
+必逾河	bi yu he	1
+比余区	bi yu qu	3
+比云虚岛	bi yun xu dao	1
+比主岛	bi zhu dao	4
+编查馆	bian cha guan	1
+变吃省	bian chi sheng	1
+便处	bian chu	3
+遍处	bian chu	3
+边处	bian chu	2
+变鹅岛	bian e dao	1
+边荒集	bian huang ji	0
+贬吉州	bian ji zhou	1
+边境区	bian jing qu	2
+辨奈河	bian nai he	1
+贬峡州	bian xia zhou	1
+卞兴	bian xing	0
+编译馆	bian yi guan	4
+贬英州	bian ying zhou	2
+标处	biao chu	2
+表处	biao chu	1
+表耳处	biao er chu	1
+表冠处	biao guan chu	2
+标黑处	biao hei chu	5
+标蓝处	biao lan chu	2
+标绿处	biao lv chu	2
+表商处	biao shang chu	1
+表正六宫	biao zheng liu gong	2
+标志旗	biao zhi qi	2
+别板区	bie ban qu	1
+别尔江斯克港	bie er jiang si ke gang	1
+滨安路	bin an lu	0
+滨海国际机场	bin hai guo ji ji chang	1
+滨海省	bin hai sheng	4
+滨河公园	bin he gong yuan	1
+滨和路	bin he lu	0
+滨湖会展中心	bin hu hui zhan zhong xin	0
+滨康路	bin kang lu	0
+滨田麻里	bin tian ma li	0
+宾州州立	bin zhou zhou li	0
+病处	bing chu	3
+兵击馆	bing ji guan	1
+兵门旗	bing men qi	1
+冰潜处	bing qian chu	2
+病死他乡	bing si ta xiang	2
+冰峪沟	bing yu gou	0
+丙子铺	bing zi pu	0
+冰渍区	bing zi qu	1
+博尔斯克	bo er si ke	5
+渤海路	bo hai lu	0
+波季港	bo ji gang	1
+博克岛	bo ke dao	0
+博科尼大学	bo ke ni da xue	0
+博莱县	bo lai xian	1
+博覽館	bo lan guan	0
+柏林洪堡	bo lin hong bao	0
+伯南布哥州	bo nan bu ge zhou	0
+博三州	bo san zhou	2
+博山区	bo shan qu	1
+博泰文化	bo tai wen hua	0
+波托西	bo tuo xi	0
+博望镇	bo wang zhen	0
+搏物馆	bo wu guan	1
+波悟馆	bo wu guan	1
+博兴路	bo xing lu	0
+博学路	bo xue lu	1
+不处	bu chu	14
+布处	bu chu	1
+部处	bu chu	1
+布党京省	bu dang jing sheng	1
+布鹅岛	bu e dao	1
+步凤镇	bu feng zhen	0
+不肝省	bu gan sheng	1
+布干维尔岛	bu gan wei er dao	1
+步高宫	bu gao gong	1
+布哈河	bu ha he	1
+布哈里	bu ha li	0
+不恒处	bu heng chu	1
+布吉	bu ji	32
+布吉站	bu ji zhan	0
+布吉镇	bu ji zhen	0
+布莱尔港	bu lai er gang	1
+补浪河	bu lang he	1
+布雷区	bu lei qu	1
+布理渊区	bu li yuan qu	1
+不辖县	bu xia xian	1
+布心	bu xin	0
+布宜诺斯艾利斯省	bu yi nuo si ai li si sheng	1
+布宜诺斯艾利斯市	bu yi nuo si ai li si shi	0
+布衣知县	bu yi zhi xian	1
+不之省	bu zhi sheng	1
+蔡厝港	cai cuo gang	1
+蔡大岭	cai da ling	0
+猜槙岛	cai dian dao	1
+财华社	cai hua she	0
+蔡家	cai jia	50
+蔡桥	cai qiao	0
+彩塘镇	cai tang zhen	0
+采淘港	cai tao gang	2
+才湾镇	cai wan zhen	0
+财务司	cai wu si	0
+采育镇	cai yu zhen	0
+残处	can chu	3
+参处	can chu	0
+沧白路	cang bai lu	1
+藏处	cang chu	3
+藏龙东街	cang long dong jie	0
+漕冲	cao chong	0
+曹处	cao chu	1
+曹甸镇	cao dian zhen	0
+曹岗乡	cao gang xiang	1
+漕河泾开发区	cao he jing kai fa qu	1
+曹家桥	cao jia qiao	0
+曹家湾	cao jia wan	1
+曹路	cao lu	7
+草埔	cao pu	1
+曹秋道	cao qiu dao	0
+草堂北路	cao tang bei lu	5
+曹统区	cao tong qu	1
+漕盈路	cao ying lu	0
+糙志河	cao zhi he	1
+侧颈区	ce jing qu	16
+策讨六县	ce tao liu xian	1
+岑嘉州	cen jia zhou	2
+层处	ceng chu	2
+曾峰馆	ceng feng guan	3
+曾家岩	ceng jia yan	5
+层洋馆	ceng yang guan	1
+曾游处	ceng you chu	1
+查当乡	cha dang xiang	1
+察地港	cha di gang	4
+茶店子客运站	cha dian zi ke yun zhan	1
+插根旗	cha gen qi	2
+茶光	cha guang	0
+岔河镇	cha he zhen	0
+查桥	cha qiao	0
+查务乡	cha wu xiang	1
+察隅河	cha yu he	1
+察院场	cha yuan chang	0
+拆处	chai chu	1
+柴岗乡	chai gang xiang	1
+柴灣	chai wan	0
+浐灞中心	chan ba zhong xin	2
+产豆区	chan dou qu	1
+浐河	chan he	6
+产酒区	chan jiu qu	6
+产铁区	chan tie qu	1
+产铜区	chan tong qu	1
+产业省	chan ye sheng	4
+长城桥	chang cheng qiao	0
+常处	chang chu	6
+场处	chang chu	0
+长春西站	chang chun xi zhan	0
+长春站北	chang chun zhan bei	0
+常府街	chang fu jie	0
+昌岗	chang gang	2
+昌岗站	chang gang zhan	0
+长虹公园	chang hong gong yuan	0
+昌宏西路	chang hong xi lu	0
+昌化县	chang hua xian	1
+昌吉东路	chang ji dong lu	0
+常家镇	chang jia zhen	0
+长江南路	chang jiang nan lu	0
+场界处	chang jie chu	1
+长乐公园	chang le gong yuan	0
+昌凌路	chang ling lu	0
+常码头	chang ma tou	0
+昌宁县	chang ning xian	2
+常宁县	chang ning xian	1
+昌平西山口	chang ping xi shan kou	8
+常青城	chang qing cheng	0
+常青花园	chang qing hua yuan	2
+常青路	chang qing lu	0
+长沙大道	chang sha da dao	0
+长沙火车南站	chang sha huo che nan zhan	0
+长沙路	chang sha lu	0
+昌邑区	chang yi qu	1
+常营	chang ying	37
+昌源中路	chang yuan zhong lu	0
+昌运宫	chang yun gong	1
+场中路	chang zhong lu	1
+朝安	chao an	5
+超处	chao chu	1
+抄得河	chao de he	1
+朝合宫	chao he gong	1
+超玩岛	chao wan dao	1
+潮王路	chao wang lu	0
+朝武宫	chao wu gong	1
+朝鲜劳动党中央	chao xian lao dong dang zhong yang	0
+潮阳县	chao yang xian	1
+车陂	che bei	7
+车城东路	che cheng dong lu	0
+車公廟	che gong miao	0
+车公庄西	che gong zhuang xi	2
+车和省	che he sheng	1
+车家壁	che jia bi	1
+车江乡	che jiang xiang	1
+车帘处	che lian chu	1
+车万区	che wan qu	1
+尘处	chen chu	1
+臣处	chen chu	1
+陈春路	chen chun lu	0
+陈村镇	chen cun zhen	0
+趁槙岛	chen dian dao	1
+陈港港	chen gang gang	1
+琛航岛	chen hang dao	10
+谌家矶	chen jia ji	1
+陈家桥	chen jia qiao	0
+陈莲河	chen lian he	2
+陈连河	chen lian he	1
+陈留县	chen liu xian	3
+陈庆港	chen qing gang	1
+陈塘县	chen tang xian	1
+趁卫宫	chen wei gong	1
+陈屋	chen wu	0
+称处	cheng chu	1
+城川镇	cheng chuan zhen	0
+称此河	cheng ci he	1
+成都东客站	cheng du dong ke zhan	0
+成都行政学院	cheng du xing zheng xue yuan	0
+城高河	cheng gao he	1
+呈贡县	cheng gong xian	1
+城规馆	cheng gui guan	1
+澄海区	cheng hai qu	5
+承和宫	cheng he gong	1
+称怀州	cheng huai zhou	1
+乘灰港	cheng hui gang	1
+城灰民区	cheng hui min qu	1
+城灰区	cheng hui qu	1
+成佳镇	cheng jia zhen	0
+澄江镇	cheng jiang zhen	1
+程江镇	cheng jiang zhen	0
+成林道	cheng lin dao	0
+称灵济宫	cheng ling ji gong	1
+澄迈县	cheng mai xian	1
+称戎州	cheng rong zhou	1
+成寿寺	cheng shou si	0
+澄溪乡	cheng xi xiang	1
+称先岛	cheng xian dao	1
+诚信大道	cheng xin da dao	0
+城星路	cheng xing lu	0
+程学旗	cheng xue qi	3
+城盐州	cheng yan zhou	1
+诚毅广场	cheng yi guang chang	0
+城依河	cheng yi he	1
+成渝立交	cheng yu li jiao	1
+澄月岛	cheng yue dao	1
+城站	cheng zhan	47
+程庄村	cheng zhuang cun	0
+赤宾河	chi bin he	1
+赤草	chi cao	0
+痴处	chi chu	5
+池峰城	chi feng cheng	0
+赤鬼处	chi gui chu	1
+池田港	chi tian gang	1
+赤湾	chi wan	4
+赤尾	chi wei	5
+赤溪县	chi xi xian	2
+赤溪镇	chi xi zhen	0
+赤岩岛	chi yan dao	1
+赤之馆	chi zhi guan	1
+赤珠宫	chi zhu gong	1
+重复区	chong fu qu	3
+崇福镇	chong fu zhen	0
+重光	chong guang	113
+重庆北站北广场	chong qing bei zhan bei guang chang	0
+重庆北站南广场	chong qing bei zhan nan guang chang	0
+崇仁路	chong ren lu	1
+崇仁县	chong ren xian	1
+崇武镇	chong wu zhen	1
+崇训宫	chong xun gong	1
+崇义县	chong yi xian	6
+丑处	chou chu	1
+楚阿县	chu a xian	1
+滁等州	chu deng zhou	1
+楚河汉街	chu he han jie	42
+出浇河	chu jiao he	2
+初进宫	chu jin gong	4
+储酒区	chu jiu qu	3
+出潞州	chu lu zhou	1
+出睦州	chu mu zhou	1
+出前馆	chu qian guan	2
+处仁区	chu ren qu	1
+除由省	chu you sheng	1
+川藏立交	chuan cang li jiao	0
+串场河	chuan chang he	0
+船处	chuan chu	2
+船冈字馆	chuan gang zi guan	1
+船经处	chuan jing chu	1
+船无港	chuan wu gang	1
+穿心鼓楼	chuan xin gu lou	0
+川杨河	chuan yang he	2
+传一旗	chuan yi qi	1
+窗处	chuang chu	4
+创处	chuang chu	2
+疮处	chuang chu	1
+创新中路	chuang xin zhong lu	0
+创艺区	chuang yi qu	2
+春处	chun chu	1
+春江路	chun jiang lu	0
+春融街	chun rong jie	1
+春申路	chun shen lu	4
+春湾镇	chun wan zhen	0
+次处	ci chu	0
+磁浮高铁站	ci fu gao tie zhan	0
+磁浮机场站	ci fu ji chang zhan	0
+磁浮榔梨	ci fu lang li	0
+此佳处	ci jia chu	2
+此六县	ci liu xian	1
+慈庆宫	ci qing gong	2
+次渠	ci qu	5
+次渠南	ci qu nan	0
+磁三州	ci san zhou	1
+慈寿寺	ci shou si	0
+瓷像馆	ci xiang guan	2
+次岩馆	ci yan guan	2
+从晨岛	cong chen dao	1
+从处	cong chu	1
+从槙岛	cong dian dao	1
+从端区	cong duan qu	1
+从恩州	cong en zhou	1
+从方汉州	cong fang han zhou	1
+从和槙岛	cong he dian dao	1
+从虎踏河	cong hu ta he	1
+从化客运站	cong hua ke yun zhan	0
+从灰港	cong hui gang	4
+从甲处	cong jia chu	2
+从奎岛	cong kui dao	1
+从曼璐处	cong man lu chu	1
+从眉省	cong mei sheng	1
+从暖岛	cong nuan dao	1
+从浦岛	cong pu dao	1
+从栖处	cong qi chu	1
+从仁多乡	cong ren duo xiang	1
+从寿禧宫	cong shou xi gong	1
+从水岛	cong shui dao	1
+从索岛	cong suo dao	1
+从塔县	cong ta xian	2
+从塔州	cong ta zhou	1
+从潭门港	cong tan men gang	1
+从藤州	cong teng zhou	2
+从田艳处	cong tian yan chu	2
+从细处	cong xi chu	5
+从夏暮岛	cong xia mu dao	1
+从晓岛	cong xiao dao	1
+从益州	cong yi zhou	1
+从猷州	cong you zhou	1
+从择区	cong ze qu	1
+从稚省	cong zhi sheng	2
+从珠州	cong zhu zhou	1
+粗处	cu chu	2
+簇锦	cu jin	3
+崔辰州	cui chen zhou	1
+崔处	cui chu	1
+翠凤旗	cui feng qi	1
+翠阜新村	cui fu xin cun	0
+翠苑路	cui yuan lu	0
+翠云	cui yun	6
+存板区	cun ban qu	2
+寸处	cun chu	6
+村胶河	cun jiao he	1
+寸滩	cun tan	4
+错埠岭	cuo bu ling	0
+大安镇	da an zhen	0
+大巴山区	da ba shan qu	5
+大板桥	da ban qiao	2
+大葆台	da bao tai	1
+大毕庄	da bi zhuang	0
+达勃河	da bo he	1
+大埔县	da bu xian	2
+大厂回族自治县	da chang hui zu zi zhi xian	2
+大场镇	da chang zhen	3
+打处	da chu	6
+大渡口区	da du kou qu	1
+达尔河	da er he	1
+大芬	da fen	5
+大岗	da gang	5
+大冈镇	da gang zhen	0
+大龟岛	da gui dao	1
+大河乡	da he xiang	0
+大红门南	da hong men nan	0
+大湖地区	da hu di qu	2
+大湖镇	da hu zhen	0
+大花岭	da hua ling	2
+大华三路	da hua san lu	0
+打魂河	da hun he	9
+大极宫	da ji gong	2
+大交路	da jiao lu	0
+大理站	da li zhan	0
+大沥镇	da li zhen	0
+大连北站	da lian bei zhan	3
+大连火车站	da lian huo che zhan	2
+褡裢坡	da lian po	2
+大连实德队	da lian shi de dui	0
+大良镇	da liang zhen	1
+达令河	da ling he	4
+大龙山	da long shan	1
+大龙潭	da long tan	0
+达茂旗	da mao qi	1
+大面铺	da mian pu	0
+大明宫北	da ming gong bei	0
+大明宫西	da ming gong xi	1
+大明路	da ming lu	0
+达木乡	da mu xiang	1
+达纳基尔	da na ji er	5
+大淖河	da nao he	2
+大念处	da nian chu	2
+大坪	da ping	6
+大碶	da qi	0
+大卿桥	da qing qiao	0
+大容山	da rong shan	0
+大沙地	da sha di	3
+大沙东	da sha dong	0
+大驶馆	da shi guan	1
+大石河东	da shi he dong	0
+大树营	da shu ying	0
+大逃港	da tao gang	4
+打特岛	da te dao	1
+大藤峡	da teng xia	0
+答田岛	da tian dao	2
+大天区	da tian qu	8
+搭铁处	da tie chu	2
+大通桥	da tong qiao	2
+大同乡	da tong xiang	2
+大屯路东	da tun lu dong	0
+大托	da tuo	0
+大圍	da wei	0
+大窩口	da wo kou	0
+大吾处	da wu chu	1
+大溪沟	da xi gou	0
+大燮河	da xie he	2
+大新	da xin	2
+大學	da xue	508
+大学城北	da xue cheng bei	0
+大学城路	da xue cheng lu	0
+大堰村	da yan cun	1
+大冶县	da ye xian	1
+大医二院	da yi er yuan	2
+大营门	da ying men	0
+大涌	da yong	6
+大鱼河	da yu he	1
+大渔路	da yu lu	0
+大语区	da yu qu	1
+大豫省	da yu sheng	1
+大元村	da yuan cun	0
+大寨村	da zhai cun	2
+大柘镇	da zhe zhen	0
+达阵区	da zhen qu	21
+大洲岛	da zhou dao	0
+大周镇	da zhou zhen	0
+大珠山	da zhu shan	5
+戴埠镇	dai bu zhen	0
+戴德县	dai de xian	1
+戴恩县	dai en xian	1
+岱山县	dai shan xian	1
+大王基	dai wang ji	0
+大王庄	dai wang zhuang	7
+待议区	dai yi qu	7
+戴征社	dai zheng she	0
+单处	dan chu	32
+淡处	dan chu	2
+但处	dan chu	1
+但槙岛	dan dian dao	1
+丹鹤	dan he	1
+丹河北道	dan he bei dao	0
+丹桓宫	dan huan gong	1
+但凉宫	dan liang gong	1
+但伶州	dan ling zhou	1
+但潞州	dan lu zhou	1
+但洛旗	dan luo qi	1
+淡染区	dan ran qu	1
+丹水池	dan shui chi	0
+但卫宫	dan wei gong	1
+但五岛	dan wu dao	2
+单籼区	dan xian qu	4
+但珠区	dan zhu qu	1
+丹竹头	dan zhu tou	0
+当处	dang chu	1
+档处	dang chu	1
+当槙岛	dang dian dao	1
+党建读物出版社	dang jian du wu chu ban she	0
+当镜州	dang jing zhou	1
+当凉宫	dang liang gong	2
+当六州	dang liu zhou	1
+当乱港	dang luan gang	1
+当木江乡	dang mu jiang xiang	1
+挡水处	dang shui chu	2
+当水岛	dang shui dao	2
+当茵河	dang yin he	2
+倒处	dao chu	2
+导处	dao chu	1
+稻处	dao chu	1
+到春州	dao chun zhou	1
+到汉处	dao han chu	1
+到奎岛	dao kui dao	1
+到岚州	dao lan zhou	1
+到朗州	dao lang zhou	2
+到献宫	dao xian gong	1
+稻香湖路	dao xiang hu lu	0
+道茵区	dao yin qu	4
+德安县	de an xian	1
+德不处	de bu chu	1
+得处	de chu	4
+德都县	de dou xian	2
+德尔河	de er he	4
+德国驻华使馆	de guo zhu hua shi guan	1
+德剑馆	de jian guan	4
+德教处	de jiao chu	1
+德拉河	de la he	1
+德茂	de mao	5
+德谟区	de mo qu	3
+德聂泊尔河	de nie po er he	1
+德涅斯特河	de nie si te he	14
+德平路	de ping lu	1
+德庆县	de qing xian	3
+得饶人处	de rao ren chu	1
+得檀州	de tan zhou	1
+得文岛	de wen dao	1
+德占区	de zhan qu	4
+邓春区	deng chun qu	4
+灯和旗	deng he qi	1
+邓家湾	deng jia wan	21
+等俊河	deng jun he	1
+登良	deng liang	1
+灯尾处	deng wei chu	2
+地八宫	di ba gong	1
+地朝岛	di chao dao	1
+底处	di chu	4
+蒂处	di chu	3
+弟处	di chu	1
+低碘区	di dian qu	1
+帝尔省	di er sheng	3
+蒂芬岛	di fen dao	2
+低氟区	di fu qu	2
+狄格州	di ge zhou	1
+堤角	di jiao	4
+狄卡州	di ka zhou	1
+蒂克岛	di ke dao	2
+地理所	di li suo	0
+第六团	di liu tuan	0
+蒂萨河	di sa he	1
+滴水湖	di shui hu	47
+滴酸处	di suan chu	4
+底特律河	di te lv he	1
+低纬区	di wei qu	2
+迪翁岛	di weng dao	1
+第一城	di yi cheng	57
+低涌	di yong	0
+地游河	di you he	1
+翟庄村	di zhuang cun	0
+店埠镇	dian bu zhen	0
+点处	dian chu	222
+店处	dian chu	4
+电处	dian chu	4
+点翠岛	dian cui dao	1
+滇国	dian guo	0
+点和区	dian he qu	1
+淀山湖大道	dian shan hu da dao	1
+调宾岛	diao bin dao	1
+調景嶺	diao jing ling	0
+调廉州	diao lian zhou	2
+调数州	diao shu zhou	1
+叠衣区	die yi qu	10
+定八州	ding ba zhou	1
+顶处	ding chu	6
+定等州	ding deng zhou	2
+丁公路北	ding gong lu bei	0
+订合处	ding he chu	1
+鼎湖区	ding hu qu	1
+丁青县	ding qing xian	2
+丁叔旗	ding shu qi	1
+丁猪馆	ding zhu guan	1
+丁庄村	ding zhuang cun	0
+丁字湾	ding zi wan	0
+东把河	dong ba he	1
+东宝兴路	dong bao xing lu	1
+东滨路	dong bin lu	0
+动步公园	dong bu gong yuan	0
+东部汽车站	dong bu qi che zhan	5
+东城一路	dong cheng yi lu	0
+动处	dong chu	2
+洞处	dong chu	1
+东大成贤学院	dong da cheng xian xue yuan	1
+东大九龙湖校区	dong da jiu long hu xiao qu	5
+东二十埠	dong er shi bu	0
+东方绿舟	dong fang lv zhou	4
+东方省	dong fang sheng	2
+东方体育中心	dong fang ti yu zhong xin	5
+东方之门	dong fang zhi men	9
+东风北桥	dong feng bei qiao	0
+东风广场	dong feng guang chang	7
+东风南路	dong feng nan lu	0
+东风镇	dong feng zhen	0
+东戈壁省	dong ge bi sheng	1
+东韩	dong han	0
+懂虎区	dong hu qu	1
+东湖渠	dong hu qu	0
+东环城路	dong huan cheng lu	1
+东环南路	dong huan nan lu	0
+冻货区	dong huo qu	1
+东甲岛	dong jia dao	1
+董家口港	dong jia kou gang	0
+董家口火车站	dong jia kou huo che zhan	0
+东交民港	dong jiao min gang	1
+东街村	dong jie cun	0
+洞泾	dong jing	2
+洞井	dong jing	0
+东荆河	dong jing he	0
+东靖路	dong jing lu	0
+洞泾镇	dong jing zhen	0
+东坑镇	dong keng zhen	0
+东拉河	dong la he	3
+东兰路	dong lan lu	0
+东里	dong li	22
+东丽开发区	dong li kai fa qu	0
+东连岛	dong lian dao	3
+东林广场	dong lin guang chang	0
+东陆路	dong lu lu	0
+东鲁武县	dong lu wu xian	1
+冬麦区	dong mai qu	1
+东盟商务区	dong meng shang wu qu	1
+东南湖大路	dong nan hu da lu	0
+东七里	dong qi li	0
+东山口	dong shan kou	18
+东山路	dong shan lu	0
+东盛大街	dong sheng da jie	0
+东升镇	dong sheng zhen	0
+董塘镇	dong tang zhen	0
+洞庭路	dong ting lu	0
+洞头县	dong tou xian	1
+东纬路	dong wei lu	0
+东吴大道	dong wu da dao	0
+东五里井	dong wu li jing	0
+东乌珠穆沁旗	dong wu zhu mu qin qi	1
+东夏园	dong xia yuan	0
+东乡族自治县	dong xiang zu zi zhi xian	1
+洞霄宫	dong xiao gong	1
+东兴路	dong xing lu	0
+冬选县	dong xuan xian	7
+东盐州	dong yan zhou	2
+东阳镇	dong yang zhen	0
+东一街	dong yi jie	0
+东引岛	dong yin dao	1
+冬茵宫	dong yin gong	1
+冬樱宫	dong ying gong	1
+东涌	dong yong	11
+東涌	dong yong	0
+董永处	dong yong chu	1
+动欲区	dong yu qu	3
+东余乡	dong yu xiang	1
+东照宫	dong zhao gong	8
+东中街	dong zhong jie	2
+豆处	dou chu	2
+兜处	dou chu	1
+陡处	dou chu	1
+窦打处	dou da chu	1
+斗界	dou jie	0
+斗帽岛	dou mao dao	2
+斗门区	dou men qu	1
+杜城县	du cheng xian	1
+度处	du chu	3
+度槙岛	du dian dao	1
+杜甫村	du fu cun	0
+杜花路	du hua lu	0
+渡嘉敷岛	du jia fu dao	1
+杜阮镇	du ruan zhen	0
+独墅湖邻里中心	du shu hu lin li zhong xin	0
+独墅湖南	du shu hu nan	0
+度天区	du tian qu	1
+杜衍县	du yan xian	1
+度翼处	du yi chu	1
+断处	duan chu	7
+断桨区	duan jiang qu	1
+断颈处	duan jing chu	5
+断树处	duan shu chu	1
+对处	dui chu	1
+对槙岛	dui dian dao	7
+对纪州	dui ji zhou	1
+对镜州	dui jing zhou	3
+对俊河	dui jun he	1
+对凉宫	dui liang gong	3
+对摩岛	dui mo dao	1
+兑七宫	dui qi gong	1
+对桥区	dui qiao qu	1
+对守河	dui shou he	1
+对思州	dui si zhou	1
+对粟港	dui su gang	1
+对五岛	dui wu dao	1
+对夏暮岛	dui xia mu dao	1
+对跖区	dui zhi qu	3
+遁处	dun chu	1
+吨粮县	dun liang xian	1
+墩祥街	dun xiang jie	0
+沌阳大道	dun yang da dao	0
+夺处	duo chu	1
+多和港	duo he gang	1
+夺火乡	duo huo xiang	1
+舵落口	duo luo kou	0
+多米尼加岛	duo mi ni jia dao	1
+多攒多省	duo zan duo sheng	1
+厄巴岛	e ba dao	1
+恶处	e chu	2
+噩尽岛	e jin dao	0
+俄空军	e kong jun	0
+俄控区	e kong qu	4
+厄兰岛	e lan dao	1
+鹅岭	e ling	34
+俄罗斯国家图书馆	e luo si guo jia tu shu guan	4
+俄罗斯内务部	e luo si nei wu bu	0
+额敏河	e min he	2
+鄂嫩河	e nen he	4
+俄尼岛	e ni dao	1
+俄热乡	e re xiang	1
+俄塔社	e ta she	0
+额头湾	e tou wan	0
+鄂温克族自治旗	e wen ke zu zi zhi qi	1
+恶系岛	e xi dao	1
+鄂豫陕	e yu shan	0
+恩和乡	en he xiang	3
+恩加省	en jia sheng	2
+恩平湖	en ping hu	0
+而卑县	er bei xian	1
+而处	er chu	9
+尔处	er chu	1
+耳处	er chu	1
+而槙岛	er dian dao	5
+而阁区	er ge qu	1
+耳和区	er he qu	1
+珥季路	er ji lu	0
+而镜州	er jing zhou	2
+而君岛	er jun dao	1
+而玛代拉河	er ma dai la he	1
+而奈河	er nai he	1
+而暖宫	er nuan gong	1
+而暖区	er nuan qu	1
+二七小路	er qi xiao lu	0
+而守河	er shou he	1
+而水岛	er shui dao	1
+而粟港	er su gang	1
+二塘	er tang	2
+二纬路	er wei lu	0
+而五岛	er wu dao	1
+而游处	er you chu	1
+而雨宫	er yu gong	1
+发处	fa chu	1
+法处	fa chu	1
+法尔斯省	fa er si sheng	1
+法法岛	fa fa dao	1
+发规处	fa gui chu	1
+发界处	fa jie chu	1
+法马利康	fa ma li kang	0
+法念处	fa nian chu	1
+发人省	fa ren sheng	3
+发送缓冲区	fa song huan chong qu	2
+发隐宫	fa yin gong	1
+法占区	fa zhan qu	5
+翻处	fan chu	2
+范湖	fan hu	3
+凡教旗	fan jiao qi	1
+樊乐处	fan le chu	1
+梵木区	fan mu qu	1
+繁荣路	fan rong lu	1
+反万旗	fan wan qi	1
+凡五馆	fan wu guan	2
+凡言省	fan yan sheng	1
+凡由省	fan you sheng	1
+翻云旗	fan yun qi	1
+凡筑河	fan zhu he	1
+范庄村	fan zhuang cun	0
+方处	fang chu	1
+方汉州	fang han zhou	5
+房山城关	fang shan cheng guan	0
+放首省	fang shou sheng	1
+芳田乡	fang tian xiang	1
+放衣区	fang yi qu	2
+方州广场	fang zhou guang chang	0
+废北三州	fei bei san zhou	1
+非蚕乡	fei can xiang	1
+非处	fei chu	25
+废处	fei chu	2
+肥处	fei chu	1
+非川省	fei chuan sheng	1
+飞鹅岭	fei e ling	0
+非航区	fei hang qu	2
+非魁省	fei kui sheng	2
+飞鸾宫	fei luan gong	5
+非尼河	fei ni he	1
+菲涅耳区	fei nie er qu	2
+菲诺港	fei nuo gang	1
+飞沙角	fei sha jiao	0
+腓特列港	fei te lie gang	1
+飞天路	fei tian lu	2
+飞翔公园	fei xiang gong yuan	0
+费信岛	fei xin dao	1
+肺野处	fei ye chu	1
+非遗博览园	fei yi bo lan yuan	1
+非一州	fei yi zhou	1
+非正州	fei zheng zhou	1
+分处	fen chu	29
+粉处	fen chu	1
+分和省	fen he sheng	1
+分洪区	fen hong qu	34
+汾湖路	fen hu lu	0
+分就区	fen jiu qu	1
+粉嶺	fen ling	0
+分掌区	fen zhang qu	1
+分证处	fen zheng chu	1
+封八县	feng ba xian	1
+封保州	feng bao zhou	1
+俸伯	feng bo	7
+丰产河	feng chan he	0
+凤城九路	feng cheng jiu lu	0
+凤城十二路	feng cheng shi er lu	0
+凤城五路	feng cheng wu lu	7
+缝处	feng chu	13
+峰处	feng chu	7
+风处	feng chu	3
+峰峰矿区	feng feng kuang qu	1
+凤和宫	feng he gong	10
+丰和小县	feng he xiao xian	1
+凤凰大街	feng huang da jie	0
+凤凰山公园	feng huang shan gong yuan	0
+凤凰山路	feng huang shan lu	1
+凤凰新村	feng huang xin cun	0
+冯家镇	feng jia zhen	0
+封连四州	feng lian si zhou	2
+凤岭	feng ling	0
+奉明县	feng ming xian	1
+奉浦大道	feng pu da dao	0
+凤栖原	feng qi yuan	2
+枫桥路	feng qiao lu	0
+枫桥镇	feng qiao zhen	0
+冯瑞河	feng rui he	1
+凤山县	feng shan xian	1
+丰台东大街	feng tai dong da jie	0
+丰台科技园	feng tai ke ji yuan	9
+丰台南路	feng tai nan lu	0
+丰潭路	feng tan lu	0
+凤溪河	feng xi he	0
+枫下	feng xia	0
+奉贤新城	feng xian xin cheng	5
+冯翊县	feng yi xian	2
+丰庄	feng zhuang	2
+冯庄村	feng zhuang cun	0
+佛祖岭	fo zu ling	0
+富奥区	fu ao qu	1
+富陂县	fu bei xian	1
+附城镇	fu cheng zhen	0
+拂处	fu chu	2
+浮处	fu chu	1
+腹处	fu chu	1
+佛处	fu chu	0
+福德	fu de	228
+浮而嘎河	fu er ga he	1
+妇儿中心	fu er zhong xin	1
+服高宫	fu gao gong	1
+富国街	fu guo jie	0
+伏见区	fu jian qu	3
+福建园	fu jian yuan	0
+富锦路	fu jin lu	1
+付款处	fu kuan chu	3
+弗莱河	fu lai he	1
+富力队	fu li dui	0
+复立汉旗	fu li han qi	1
+富林镇	fu lin zhen	0
+福留岛	fu liu dao	1
+复六宫	fu liu gong	1
+伏陆县	fu lu xian	2
+福明路	fu ming lu	0
+阜姆港	fu mu gang	2
+福宁殿	fu ning dian	0
+富宁县	fu ning xian	11
+福宁州	fu ning zhou	1
+妇女部	fu nv bu	0
+福庆北路	fu qing bei lu	0
+府青路	fu qing lu	1
+芙蓉广场	fu rong guang chang	2
+芙蓉桥	fu rong qiao	0
+抚三州	fu san zhou	2
+阜沙镇	fu sha zhen	0
+浮山所	fu shan suo	2
+浮山县	fu shan xian	2
+抚松路	fu song lu	0
+富糖区	fu tang qu	1
+福田口岸	fu tian kou an	17
+阜通	fu tong	2
+佛图关	fu tu guan	7
+富文乡	fu wen xiang	1
+傅物馆	fu wu guan	1
+富翔路	fu xiang lu	0
+俯协河	fu xie he	1
+福永	fu yong	25
+富元路	fu yuan lu	1
+福元路	fu yuan lu	0
+福圆美里	fu yuan mei li	0
+滏镇省	fu zhen sheng	1
+福祉路	fu zhi lu	0
+福州火车南站	fu zhou huo che nan zhan	1
+福州火车站	fu zhou huo che zhan	0
+佛子岭	fu zi ling	1
+改彬州	gai bin zhou	1
+盖尝泰处	gai chang tai chu	1
+改处	gai chu	1
+盖二州	gai er zhou	4
+改合州	gai he zhou	2
+改葭县	gai jia xian	1
+盖姆处	gai mu chu	1
+改其县	gai qi xian	1
+改舒州	gai shu zhou	1
+改献州	gai xian zhou	1
+改真州	gai zhen zhou	1
+盖孜河	gai zi he	3
+杆处	gan chu	4
+干处	gan chu	1
+肝处	gan chu	1
+赣几省	gan ji sheng	1
+甘井镇	gan jing zhen	0
+干身区	gan shen qu	4
+甘微河	gan wei he	1
+感巫州	gan wu zhou	1
+甘溪镇	gan xi zhen	0
+干阳区	gan yang qu	1
+冈比亚河	gang bi ya he	3
+港城路	gang cheng lu	2
+刚处	gang chu	2
+岗顶	gang ding	11
+钢管公司	gang guan gong si	0
+岗尼乡	gang ni xiang	1
+岗厦	gang sha	3
+岗厦北	gang sha bei	1
+港上镇	gang shang zhen	0
+港叔港	gang shu gang	1
+港湾广场	gang wan guang chang	0
+岗子村	gang zi cun	0
+高堡湖	gao bao hu	0
+高宝宁据州	gao bao ning ju zhou	1
+高车	gao che	29
+髙处	gao chu	1
+高淳	gao chun	23
+高登岛	gao deng dao	1
+高虎城	gao hu cheng	0
+高家冲	gao jia chong	0
+皋兰县	gao lan xian	2
+高里区	gao li qu	2
+高联拿省	gao lian na sheng	1
+高蒙河	gao meng he	5
+高米店北	gao mi dian bei	0
+高庙村	gao miao cun	1
+高庙路	gao miao lu	1
+高明区	gao ming qu	1
+高扭区	gao niu qu	1
+高朋大道	gao peng da dao	2
+高平镇	gao ping zhen	0
+高埔镇	gao pu zhen	0
+高崎	gao qi	26
+高桥西	gao qiao xi	0
+高青路	gao qing lu	1
+高沙路	gao sha lu	0
+高湿区	gao shi qu	2
+高税区	gao shui qu	1
+高塘石	gao tang shi	0
+高塘镇	gao tang zhen	0
+高铁苏州北站	gao tie su zhou bei zhan	0
+高王	gao wang	1
+高新大道	gao xin da dao	1
+高新园	gao xin yuan	19
+高义口	gao yi kou	0
+高邑县	gao yi xian	1
+高引区	gao yin qu	1
+皋虞	gao yu	0
+高圆宫	gao yuan gong	2
+高原区	gao yuan qu	3
+高增	gao zeng	25
+戈埃尔	ge ai er	0
+个处	ge chu	1
+格处	ge chu	1
+歌处	ge chu	1
+隔处	ge chu	1
+戈达岛	ge da dao	1
+葛大店	ge da dian	0
+格尔河	ge er he	1
+戈公省	ge gong sheng	2
+葛沽镇	ge gu zhen	0
+割喉岛	ge hou dao	1
+哥雷岛	ge lei dao	1
+戈雷岛	ge lei dao	1
+葛理安河	ge li an he	8
+格林河	ge lin he	17
+哥伦比亚河	ge lun bi ya he	13
+戈梅利	ge mei li	0
+隔绵州	ge mian zhou	1
+各莫乡	ge mo xiang	1
+各叛州	ge pan zhou	1
+格什姆岛	ge shen mu dao	3
+格胜河	ge sheng he	1
+葛饰区	ge shi qu	3
+葛塘	ge tang	1
+哥勿州	ge wu zhou	2
+戈亚斯	ge ya si	0
+戈亚斯州	ge ya si zhou	0
+阁皂山	ge zao shan	0
+个主岛	ge zhu dao	3
+根处	gen chu	8
+跟鹅岛	gen e dao	1
+跟晓岛	gen xiao dao	1
+更北处	geng bei chu	2
+更处	geng chu	0
+耿达乡	geng da xiang	1
+耿耿星河	geng geng xing he	4
+更青处	geng qing chu	2
+耿庄村	geng zhuang cun	0
+公滨路	gong bin lu	0
+公常路	gong chang lu	0
+公处	gong chu	3
+共春旗	gong chun qi	2
+工代会	gong dai hui	0
+恭二州	gong er zhou	2
+宫发省	gong fa sheng	1
+攻汾州	gong fen zhou	1
+共富新村	gong fu xin cun	0
+弓根处	gong gen chu	3
+宫宫宫	gong gong gong	3
+工共公宫	gong gong gong gong	1
+巩华城	gong hua cheng	0
+龚家湾	gong jia wan	0
+共康路	gong kang lu	0
+贡口湾	gong kou wan	0
+攻潞州	gong lu zhou	2
+弓闾河	gong lv he	2
+攻茂州	gong mao zhou	1
+巩乃斯河	gong nai si he	5
+工农广场	gong nong guang chang	0
+工农区	gong nong qu	8
+弓忒岛	gong te dao	2
+攻卫州	gong wei zhou	1
+工业四路	gong ye si lu	0
+工业展览馆	gong ye zhan lan guan	1
+公园道路	gong yuan dao lu	0
+攻沅州	gong yuan zhou	1
+攻镇州	gong zhen zhou	1
+沟岔处	gou cha chu	1
+沟处	gou chu	7
+狗和鹅岛	gou he e dao	1
+沟壑区	gou he qu	0
+狗尿馆	gou niao guan	5
+购物公园	gou wu gong yuan	11
+钩弋宫	gou yi gong	3
+古处	gu chu	2
+故处	gu chu	2
+孤处	gu chu	1
+固东镇	gu dong zhen	0
+顾家荡	gu jia dang	0
+古林镇	gu lin zhen	0
+谷陇镇	gu long zhen	0
+姑墨州	gu mo zhou	1
+固戍	gu shu	7
+顾唐路	gu tang lu	1
+古田四路	gu tian si lu	1
+古田一路	gu tian yi lu	0
+谷偷岛	gu tou dao	1
+故营旗	gu ying qi	2
+古镇口	gu zhen kou	3
+瓜达尔基维尔河	gua da er ji wei er he	9
+瓜德罗普岛	gua de luo pu dao	3
+挂犁处	gua li chu	1
+瓜沥镇	gua li zhen	0
+拐处	guai chu	2
+关八州	guan ba zhou	1
+冠宠六宫	guan chong liu gong	1
+管处	guan chu	8
+官湖	guan hu	5
+关虎屯	guan hu tun	0
+官林镇	guan lin zhen	0
+关梦河	guan meng he	5
+灌南县	guan nan xian	0
+官任	guan ren	7
+观山湖公园	guan shan hu gong yuan	0
+关圣宫	guan sheng gong	1
+关守河	guan shou he	1
+觀塘	guan tang	8
+关卫省	guan wei sheng	1
+管彦岛	guan yan dao	2
+观演区	guan yan qu	4
+官由州	guan you zhou	1
+官语区	guan yu qu	1
+观月路	guan yue lu	0
+关庄	guan zhuang	0
+关庄村	guan zhuang cun	0
+官庄村	guan zhuang cun	0
+官庄镇	guan zhuang zhen	0
+光达	guang da	32
+光电园	guang dian yuan	3
+广都	guang dou	10
+广福	guang fu	4
+广福村	guang fu cun	0
+光福寺	guang fu si	0
+光福县	guang fu xian	1
+广福镇	guang fu zhen	0
+光谷大道	guang gu da dao	7
+光谷广场	guang gu guang chang	11
+光谷火车站	guang gu huo che zhan	1
+光谷六路	guang gu liu lu	0
+光谷七路	guang gu qi lu	0
+光谷生物园	guang gu sheng wu yuan	0
+光谷四路	guang gu si lu	1
+光谷同济医院	guang gu tong ji yi yuan	0
+光谷五路	guang gu wu lu	0
+光寒处	guang han chu	1
+广和港	guang he gang	1
+光华公园	guang hua gong yuan	0
+广济河	guang ji he	1
+光机路	guang ji lu	0
+广济南路	guang ji nan lu	1
+广济县	guang ji xian	1
+广建宫	guang jian gong	1
+广金岛	guang jin dao	6
+广开四马路	guang kai si ma lu	1
+广六州	guang liu zhou	1
+广隆	guang long	7
+广鹿岛	guang lu dao	0
+光门处	guang men chu	1
+光明港	guang ming gang	0
+广南县	guang nan xian	1
+光侨路	guang qiao lu	0
+广渠门内	guang qu men nei	0
+广渠门外	guang qu men wai	2
+广卅港	guang sa gang	1
+光射处	guang she chu	4
+广泰门	guang tai men	1
+广通路	guang tong lu	0
+广西军区	guang xi jun qu	0
+光熙门	guang xi men	1
+广阳城	guang yang cheng	0
+广源州	guang yuan zhou	1
+光之河	guang zhi he	1
+广州北站	guang zhou bei zhan	2
+广州宾馆	guang zhou bin guan	0
+广州南站	guang zhou nan zhan	21
+广州塔	guang zhou ta	73
+光撞岛	guang zhuang dao	1
+桂城	gui cheng	3
+归处	gui chu	115
+贵处	gui chu	1
+轨处	gui chu	1
+归春河	gui chun he	0
+桂二州	gui er zhou	1
+桂芳园	gui fang yuan	0
+鬼佛处	gui fu chu	4
+硅谷大街	gui gu da jie	0
+桂花坪	gui hua ping	0
+桂澜路	gui lan lu	0
+桂离宫	gui li gong	4
+桂林公园	gui lin gong yuan	0
+贵品区	gui pin qu	2
+鬼容区	gui rong qu	2
+桂图旗	gui tu qi	7
+归卫州	gui wei zhou	1
+归歇处	gui xie chu	1
+轨行区	gui xing qu	9
+癸亚岛	gui ya dao	1
+鬼岩岛	gui yan dao	1
+鬼颜岛	gui yan dao	1
+贵阳北站	gui yang bei zhan	7
+贵阳火车站	gui yang huo che zhan	0
+归幽州	gui you zhou	1
+鬼萸区	gui yu qu	2
+贵州省铜仁地区	gui zhou sheng tong ren di qu	1
+桂庄	gui zhuang	0
+过八州	guo ba zhou	1
+国包省	guo bao sheng	1
+国博	guo bo	152
+国博中心	guo bo zhong xin	1
+国博中心北	guo bo zhong xin bei	0
+国博中心南	guo bo zhong xin nan	0
+郭处	guo chu	3
+国创区	guo chuang qu	21
+郭店楚墓	guo dian chu mu	0
+虢二州	guo er zhou	1
+国际港务区	guo ji gang wu qu	2
+国际客运中心	guo ji ke yun zhong xin	4
+国际生态会议中心	guo ji sheng tai hui yi zhong xin	1
+国际小行星中心	guo ji xiao xing xing zhong xin	2
+郭家河	guo jia he	1
+郭家镇	guo jia zhen	0
+过六宫	guo liu gong	1
+国旅总社	guo lv zong she	0
+过奈河	guo nai he	1
+过旗津岛	guo qi jin dao	1
+过其县	guo qi xian	1
+过秋岛	guo qiu dao	1
+国山路	guo shan lu	0
+果特兰岛	guo te lan dao	1
+国体中心	guo ti zhong xin	0
+郭巷	guo xiang	0
+国训馆	guo xun guan	2
+过应州	guo ying zhou	1
+郭苑路	guo yuan lu	0
+果园乡	guo yuan xiang	0
+果园镇	guo yuan zhen	0
+国占区	guo zhan qu	1
+郭庄镇	guo zhuang zhen	0
+郭庄子	guo zhuang zi	0
+蛤地	ha di	0
+哈尔滨东站	ha er bin dong zhan	2
+哈尔滨南站	ha er bin nan zhan	0
+哈尔滨西站	ha er bin xi zhan	0
+哈剌火州	ha la huo zhou	10
+哈萨河	ha sa he	1
+哈通社	ha tong she	0
+哈西大街	ha xi da jie	0
+哈医大二院	ha yi da er yuan	0
+哈医大一院	ha yi da yi yuan	0
+海安路	hai an lu	3
+海傍	hai bang	0
+海表处	hai biao chu	1
+海昌路	hai chang lu	1
+海澄县	hai cheng xian	3
+海城镇	hai cheng zhen	0
+海处	hai chu	1
+还处	hai chu	1
+海川路	hai chuan lu	1
+海淀五路居	hai dian wu lu ju	0
+海对河	hai dui he	1
+海和岛	hai he dao	1
+海亨港	hai heng gang	1
+海户屯	hai hu tun	1
+还立旗	hai li qi	1
+海林镇	hai lin zhen	0
+海南区	hai nan qu	1
+海南特区	hai nan te qu	4
+海祁岛	hai qi dao	2
+海祈岛	hai qi dao	2
+海棠溪	hai tang xi	3
+海天三路	hai tian san lu	2
+海峡路	hai xia lu	0
+海咸河	hai xian he	2
+海鲜楼	hai xian lou	0
+海秀路	hai xiu lu	0
+海晏北路	hai yan bei lu	0
+海洋大学	hai yang da xue	98
+海洋公園	hai yang gong yuan	2
+海怡半島	hai yi ban dao	0
+海游馆	hai you guan	14
+海游路	hai you lu	0
+海珠广场	hai zhu guang chang	1
+海子边	hai zi bian	0
+汉北河	han bei he	1
+韩处	han chu	5
+酣处	han chu	4
+寒处	han chu	1
+韩都岛	han dou dao	1
+汉画馆	han hua guan	1
+汉口北	han kou bei	1
+含龙旗	han long qi	1
+汉普敦	han pu dun	0
+汉普敦宫	han pu dun gong	1
+涵秋馆	han qiu guan	1
+韩三州	han san zhou	1
+汉寿县	han shou xian	1
+韩松洞	han song dong	0
+汉西一路	han xi yi lu	1
+汉溪长隆	han xi zhang long	0
+汉阳火车站	han yang huo che zhan	1
+汉阳客运站	han yang ke yun zhan	0
+韩影宫	han ying gong	1
+汉战处	han zhan chu	1
+杭爱省	hang ai sheng	5
+航都大街	hang dou da jie	0
+杭二州	hang er zhou	1
+杭发厂	hang fa chang	0
+航津路	hang jin lu	0
+航空总部	hang kong zong bu	1
+航理河	hang li he	2
+航两岛	hang liang dao	1
+航落区	hang luo qu	2
+杭四州	hang si zhou	1
+航天大道	hang tian da dao	1
+航天东路	hang tian dong lu	0
+航天新城	hang tian xin cheng	0
+航头东	hang tou dong	0
+杭甬运河	hang yong yun he	0
+航中路	hang zhong lu	0
+郝家府	hao jia fu	0
+濠江区	hao jiang qu	3
+号门处	hao men chu	2
+郝振省	hao zhen sheng	2
+毫之省	hao zhi sheng	1
+好座区	hao zuo qu	1
+和安街	he an jie	0
+荷坳	he ao	0
+河北乡	he bei xiang	1
+荷处	he chu	2
+合处	he chu	1
+核处	he chu	1
+合德镇	he de zhen	0
+河等州	he deng zhou	2
+和槙岛	he dian dao	10
+河定桥	he ding qiao	0
+鹤洞	he dong	1
+河东村	he dong cun	0
+河二州	he er zhou	1
+合肥火车站	he fei huo che zhan	0
+合肥南站	he fei nan zhan	8
+合工大南区	he gong da nan qu	0
+和俊河	he jun he	1
+赫科岛	he ke dao	2
+合剌和州	he la he zhou	1
+和莱岛	he lai dao	1
+和凉州	he liang zhou	4
+河埒口	he lie kou	0
+合六州	he liu zhou	1
+河洛镇	he luo zhen	1
+赫梅利尼茨基	he mei li ni ci ji	0
+赫梅米姆	he mei mi mu	0
+和睦路	he mu lu	0
+河南建业队	he nan jian ye dui	0
+鹤年堂	he nian tang	0
+贺牛州	he niu zhou	2
+和平里北街	he ping li bei jie	3
+和平医院	he ping yi yuan	0
+合庆镇	he qing zhen	0
+鹤沙航城	he sha hang cheng	0
+河水库	he shui ku	1
+何棠下	he tang xia	0
+和阗河	he tian he	1
+赫瓦省	he wa sheng	1
+和湾省	he wan sheng	3
+河洧河	he wei he	1
+河西村	he xi cun	0
+河西乡	he xi xiang	0
+和辖县	he xia xian	1
+荷仙馆	he xian guan	2
+和献河	he xian he	2
+和献州	he xian zhou	1
+合信岛	he xin dao	3
+和兴路	he xing lu	1
+何兴区	he xing qu	1
+和央拉河	he yang la he	1
+和义	he yi	44
+何毅亭	he yi ting	0
+黑贝街	hei bei jie	0
+黑处	hei chu	28
+黑和旗	hei he qi	2
+黑魂区	hei hun qu	1
+黑龙河	hei long he	1
+黑牛城道	hei niu cheng dao	0
+黑山县	hei shan xian	1
+黑石子	hei shi zi	6
+黑死馆	hei si guan	11
+黑斯区	hei si qu	1
+黑甜乡	hei tian xiang	1
+黑曜馆	hei yao guan	2
+黑源河	hei yuan he	1
+黑月岛	hei yue dao	6
+黑泽处	hei ze chu	1
+恆安	heng an	1
+恒处	heng chu	1
+横处	heng chu	1
+横岗	heng gang	9
+恒功区	heng gong qu	1
+横栏镇	heng lan zhen	0
+横林镇	heng lin zhen	0
+恒扭区	heng niu qu	2
+横沙	heng sha	0
+横沙乡	heng sha xiang	0
+横尾馆	heng wei guan	3
+衡阳县	heng yang xian	1
+洪安镇	hong an zhen	0
+红八军	hong ba jun	0
+红半区	hong ban qu	2
+虹漕路	hong cao lu	1
+洪城路	hong cheng lu	0
+红处	hong chu	4
+红二军团	hong er jun tuan	0
+鸿福路	hong fu lu	1
+虹港路	hong gang lu	0
+洪河	hong he	93
+洪湖东路	hong hu dong lu	0
+洪湖里	hong hu li	0
+弘徽殿	hong hui dian	20
+宏济堂	hong ji tang	0
+虹锦路	hong jin lu	0
+红军总政治部	hong jun zong zheng zhi bu	0
+紅磡	hong kan	5
+虹口乡	hong kou xiang	2
+洪浪北	hong lang bei	1
+红岭北	hong ling bei	1
+红六军	hong liu jun	0
+红六军团	hong liu jun tuan	0
+洪梅镇	hong mei zhen	0
+红膜馆	hong mo guan	2
+红旗南路	hong qi nan lu	0
+红旗西路	hong qi xi lu	0
+虹桥火车站	hong qiao huo che zhan	34
+虹桥镇	hong qiao zhen	4
+洪山广场	hong shan guang chang	5
+虹莘路	hong shen lu	0
+红石公园	hong shi gong yuan	4
+红树湾南	hong shu wan nan	1
+红塘湾	hong tang wan	0
+洪塘镇	hong tang zhen	0
+宏图大道	hong tu da dao	0
+红卫	hong wei	50
+红卫村	hong wei cun	0
+鸿玮澜山	hong wei lan shan	0
+弘孝馆	hong xiao guan	1
+红星村	hong xing cun	0
+弘训宫	hong xun gong	2
+弘义宫	hong yi gong	7
+宏运大道	hong yun da dao	0
+洪札河	hong zha he	1
+红庄	hong zhuang	0
+红嘴子	hong zui zi	0
+后白镇	hou bai zhen	0
+侯本旗	hou ben qi	1
+厚冰区	hou bing qu	1
+候餐区	hou can qu	8
+厚处	hou chu	1
+后处	hou chu	1
+猴处	hou chu	1
+后范县	hou fan xian	1
+后湖大道	hou hu da dao	0
+后虎旗	hou hu qi	1
+后瑞	hou rui	3
+后沙峪	hou sha yu	1
+吼头港	hou tou gang	1
+后湾村	hou wan cun	0
+后卫寨	hou wei zhai	1
+后溪镇	hou xi zhen	0
+后盐	hou yan	0
+后营村	hou ying cun	0
+后苑区	hou yuan qu	1
+侯庄村	hou zhuang cun	0
+湖贝	hu bei	4
+湖滨东路	hu bin dong lu	0
+互处	hu chu	2
+湖处	hu chu	2
+胡埭镇	hu dai zhen	0
+呼得省	hu de sheng	1
+胡根处	hu gen chu	1
+湖工大	hu gong da	9
+湖光路	hu guang lu	0
+沪汉蓉	hu han rong	4
+湖和河	hu he he	2
+胡家园	hu jia yuan	0
+呼兰路	hu lan lu	0
+壶流河	hu liu he	8
+胡卢河	hu lu he	1
+葫芦阵	hu lu zhen	0
+虎门火车站	hu men huo che zhan	1
+湖南镇	hu nan zhen	0
+胡齐斯坦省	hu qi si tan sheng	1
+沪瑞线	hu rui xian	1
+呼图壁县	hu tu bi xian	2
+呼沱河	hu tuo he	3
+虎溪	hu xi	0
+湖西桥	hu xi qiao	0
+湖霞街	hu xia jie	0
+湖阳港	hu yang gang	13
+湖洋镇	hu yang zhen	0
+胡永处	hu yong chu	1
+胡玉亭	hu yu ting	0
+弧柱区	hu zhu qu	1
+胡庄村	hu zhuang cun	0
+花岙岛	hua ao dao	1
+华北集团	hua bei ji tuan	5
+华北路	hua bei lu	0
+花博园	hua bo yuan	0
+华埠镇	hua bu zhen	0
+花城大道	hua cheng da dao	2
+花城路	hua cheng lu	0
+滑处	hua chu	1
+花处	hua chu	0
+华帝区	hua di qu	1
+花都广场	hua dou guang chang	0
+花都汽车城	hua dou qi che cheng	0
+华府大道	hua fu da dao	5
+花港	hua gang	0
+化工园	hua gong yuan	2
+花果山公园	hua guo shan gong yuan	0
+花梨坎	hua li kan	2
+化龙桥	hua long qiao	1
+华楼山路	hua lou shan lu	0
+华南北	hua nan bei	0
+华南城西	hua nan cheng xi	0
+华南广场	hua nan guang chang	0
+华宁路	hua ning lu	3
+华鹏路	hua peng lu	0
+华强路	hua qiang lu	1
+华强南	hua qiang nan	3
+花桥	hua qiao	25
+华桥外院	hua qiao wai yuan	0
+华侨之乡	hua qiao zhi xiang	1
+华清大桥	hua qing da qiao	0
+华庆路	hua qing lu	0
+华荣路	hua rong lu	0
+华山里	hua shan li	0
+华师	hua shi	800
+桦树街	hua shu jie	0
+花水湾	hua shui wan	0
+华颂馆	hua song guan	1
+花溪	hua xi	32
+华西坝	hua xi ba	14
+华夏东路	hua xia dong lu	0
+华夏西路	hua xia xi lu	0
+华夏中路	hua xia zhong lu	0
+华新	hua xin	16
+华新街	hua xin jie	0
+华兴	hua xing	206
+华阳	hua yang	166
+华苑	hua yuan	7
+花照壁	hua zhao bi	1
+槐安桥	huai an qiao	0
+淮海公园	huai hai gong yuan	1
+淮河道	huai he dao	0
+换半区	huan ban qu	1
+缓冲地区	huan chong di qu	3
+环处	huan chu	2
+涣处	huan chu	1
+缓处	huan chu	1
+环村路	huan cun lu	0
+欢乐谷景区	huan le gu jing qu	0
+幻灵岛	huan ling dao	2
+环牛岛	huan niu dao	2
+环山公园	huan shan gong yuan	0
+患牙区	huan ya qu	1
+遑安处	huang an chu	1
+黄边	huang bian	4
+黄处	huang chu	1
+黄村	huang cun	36
+黄村火车站	huang cun huo che zhan	0
+黃大仙	huang da xian	1
+黄埭镇	huang dai zhen	0
+黄等州	huang deng zhou	1
+湟二州	huang er zhou	1
+皇岗村	huang gang cun	0
+黄岗镇	huang gang zhen	0
+黄阁	huang ge	0
+黄阁汽车城	huang ge qi che cheng	0
+黄河南路	huang he nan lu	0
+黄花园	huang hua yuan	4
+黄华镇	huang hua zhen	0
+黄金口	huang jin kou	5
+黄金峡	huang jin xia	0
+黄龙山路	huang long shan lu	0
+黄龙镇	huang long zhen	0
+黄茅坪	huang mao ping	0
+荒漠区	huang mo qu	2
+黄木岗	huang mu gang	0
+黄泥塝	huang ni bang	0
+黄泥川	huang ni chuan	3
+黄陂县	huang pi xian	2
+黃埔	huang pu	5
+黄埔港	huang pu gang	1
+黄浦路	huang pu lu	1
+黄桥镇	huang qiao zhen	0
+黄渠	huang qu	3
+荒石处	huang shi chu	1
+黄湾村	huang wan cun	0
+黄湾镇	huang wan zhen	0
+黄兴公园	huang xing gong yuan	4
+黄兴广场	huang xing guang chang	5
+黄原河	huang yuan he	1
+黄圆旗	huang yuan qi	1
+黃竹坑	huang zhu keng	0
+会处	hui chu	2
+回处	hui chu	1
+汇处	hui chu	1
+灰处	hui chu	1
+回地州	hui di zhou	1
+回翰州	hui han zhou	1
+惠济二路	hui ji er lu	0
+惠济河	hui ji he	1
+慧济寺	hui ji si	0
+回监区	hui jian qu	1
+会江	hui jiang	0
+汇金路	hui jin lu	0
+回冷港	hui leng gang	2
+回龙观东大街	hui long guan dong da jie	0
+惠民河	hui min he	6
+惠南	hui nan	6
+惠南东	hui nan dong	1
+会朋处	hui peng chu	1
+回浦县	hui pu xian	1
+惠庆宫	hui qing gong	1
+回曲处	hui qu chu	1
+惠山区	hui shan qu	1
+回塔县	hui ta xian	1
+汇通路	hui tong lu	1
+惠王陵	hui wang ling	3
+惠新西街北口	hui xin xi jie bei kou	0
+回兴	hui xing	2
+回形岛	hui xing dao	2
+回悬铃宫	hui xuan ling gong	1
+徽语区	hui yu qu	5
+回余区	hui yu qu	2
+汇臻路	hui zhen lu	1
+浑巴什河	hun ba shen he	1
+混处	hun chu	3
+昏界县	hun jie xian	1
+或澄县	huo cheng xian	1
+或处	huo chu	1
+活处	huo chu	1
+豁处	huo chu	1
+或槙岛	huo dian dao	1
+霍夫宫	huo fu gong	1
+火箭万源	huo jian wan yuan	0
+火炬广场	huo ju guang chang	0
+火炬园	huo ju yuan	0
+或康区	huo kang qu	1
+活力岛	huo li dao	1
+获鹿县	huo lu xian	1
+火山区	huo shan qu	6
+霍叔处	huo shu chu	4
+伙头军	huo tou jun	0
+或洋区	huo yang qu	1
+吉安地区	ji an di qu	1
+及八宫	ji ba gong	1
+機場	ji chang	30
+机场北	ji chang bei	10
+机场东	ji chang dong	6
+机场前	ji chang qian	0
+机场中心	ji chang zhong xin	0
+极处	ji chu	26
+脊处	ji chu	3
+迹处	ji chu	2
+集处	ji chu	2
+己处	ji chu	1
+急处	ji chu	1
+机处	ji chu	1
+激处	ji chu	1
+记处	ji chu	1
+即处	ji chu	0
+及处	ji chu	0
+吉达港	ji da gang	2
+吉德港	ji de gang	1
+冀等州	ji deng zhou	1
+基迪岛	ji di dao	1
+集电港	ji dian gang	1
+即多省	ji duo sheng	4
+冀二州	ji er zhou	1
+寄放处	ji fang chu	1
+集富亚州	ji fu ya zhou	1
+即寒处	ji han chu	1
+及汉州	ji han zhou	1
+棘洪滩	ji hong tan	0
+季华园	ji hua yuan	0
+极尖区	ji jian qu	1
+季节河	ji jie he	2
+即居静处	ji ju jing chu	1
+吉柯岛	ji ke dao	2
+吉坑	ji keng	0
+急冷区	ji leng qu	1
+吉林大路	ji lin da lu	0
+冀六州	ji liu zhou	2
+吉鲁岛	ji lu dao	1
+鸡鹿州	ji lu zhou	2
+济泺路	ji luo lu	0
+集美大道	ji mei da dao	0
+集美软件园	ji mei ruan jian yuan	0
+积米崖	ji mi ya	0
+即捺区	ji na qu	1
+吉婆岛	ji po dao	5
+机擎河	ji qing he	1
+集庆门大街	ji qing men da jie	1
+基日岛	ji ri dao	3
+机神城	ji shen cheng	50
+集士港	ji shi gang	0
+集疏港	ji shu gang	1
+技术开发区	ji shu kai fa qu	0
+冀四州	ji si zhou	5
+积粟处	ji su chu	4
+集宿区	ji su qu	2
+及泰区	ji tai qu	1
+鸡田州	ji tian zhou	1
+祭吾之旗	ji wu zhi qi	1
+继希区	ji xi qu	1
+即小县	ji xiao xian	1
+激辛道	ji xin dao	0
+吉印大道	ji yin da dao	0
+基优岛	ji you dao	1
+蓟运河	ji yun he	1
+吉赞省	ji zan sheng	1
+急诊处	ji zhen chu	1
+技装处	ji zhuang chu	1
+贾不处	jia bu chu	1
+佳处	jia chu	12
+甲处	jia chu	2
+加处	jia chu	0
+嘉定北	jia ding bei	5
+嘉定西	jia ding xi	1
+嘉定新城	jia ding xin cheng	12
+加尔河	jia er he	1
+驾寒宫	jia han gong	4
+嘉禾望岗	jia he wang gang	5
+加黑处	jia hei chu	1
+夹江县	jia jiang xian	2
+假魁省	jia kui sheng	1
+加冷河	jia leng he	1
+嘉陵区	jia ling qu	1
+嘉隆河	jia long he	2
+加龙省	jia long sheng	1
+加鲁岛	jia lu dao	1
+加卢佐区	jia lu zuo qu	1
+贾洛乡	jia luo xiang	1
+甲玛乡	jia ma xiang	1
+加那利	jia na li	0
+贾尼岛	jia ni dao	1
+夹皮沟	jia pi gou	0
+嘉善路	jia shan lu	11
+嘉松中路	jia song zhong lu	0
+贾西	jia xi	19
+加亚岛	jia ya dao	17
+加雅岛	jia ya dao	16
+夹一河	jia yi he	1
+佳园里	jia yuan li	0
+佳园路	jia yuan lu	0
+甲扎岗噶河	jia zha gang ga he	2
+嘉州路	jia zhou lu	0
+夹珠旗	jia zhu qi	1
+夹装区	jia zhuang qu	1
+建安街	jian an jie	0
+兼播区	jian bo qu	1
+监察处	jian cha chu	1
+建昌道	jian chang dao	0
+尖处	jian chu	11
+键处	jian chu	5
+建处	jian chu	3
+肩处	jian chu	2
+腱处	jian chu	2
+剑处	jian chu	1
+监处	jian chu	1
+剑川路	jian chuan lu	3
+剑川县	jian chuan xian	4
+尖顶坡	jian ding po	0
+尖東	jian dong	0
+建二旗	jian er qi	2
+见法处	jian fa chu	1
+建港	jian gang	8
+监管区	jian guan qu	0
+建国北路	jian guo bei lu	2
+建国道	jian guo dao	0
+简和绞河	jian he jiao he	1
+剑河县	jian he xian	0
+建井处	jian jing chu	1
+堅尼地城	jian ni di cheng	0
+尖沙咀	jian sha ju	186
+建设广场	jian she guang chang	0
+建设三路	jian she san lu	0
+建设一路	jian she yi lu	0
+坚倭旗	jian wo qi	1
+见无旗	jian wu qi	1
+柬政府	jian zheng fu	0
+简支梁桥	jian zhi liang qiao	0
+健至州	jian zhi zhou	1
+江八县	jiang ba xian	4
+江北城	jiang bei cheng	1
+江城大道	jiang cheng da dao	0
+江城区	jiang cheng qu	2
+降处	jiang chu	7
+蒋处	jiang chu	2
+江村大墓	jiang cun da mu	0
+江高镇	jiang gao zhen	0
+将汉旗	jiang han qi	1
+江华县	jiang hua xian	1
+将济河	jiang ji he	1
+江锦路	jiang jin lu	0
+將軍澳	jiang jun ao	1
+江辽省	jiang liao sheng	1
+江陵路	jiang ling lu	6
+江陵西路	jiang ling xi lu	0
+江绵乡	jiang mian xiang	1
+江南客运站	jiang nan ke yun zhan	0
+江南镇	jiang nan zhen	0
+江浦公园	jiang pu gong yuan	0
+江厦桥东	jiang sha qiao dong	0
+将慎岛	jiang shen dao	1
+江神二岛	jiang shen er dao	1
+将台	jiang tai	0
+江泰路	jiang tai lu	0
+蒋王庙	jiang wang miao	1
+降王旗	jiang wang qi	1
+江尾乡	jiang wei xiang	1
+江夏客厅	jiang xia ke ting	0
+江兴西路	jiang xing xi lu	0
+江杨北路	jiang yang bei lu	1
+江月路	jiang yue lu	1
+江镇河	jiang zhen he	1
+蒋庄村	jiang zhuang cun	0
+江滋县	jiang zi xian	1
+叫巴岛	jiao ba dao	1
+角镖处	jiao biao chu	1
+角处	jiao chu	10
+焦处	jiao chu	7
+脚处	jiao chu	5
+郊处	jiao chu	1
+叫处	jiao chu	0
+叫槙岛	jiao dian dao	1
+叫梗河	jiao geng he	1
+焦家湾	jiao jia wan	0
+交介处	jiao jie chu	1
+教科文卫委员会	jiao ke wen wei wei yuan hui	0
+滘口	jiao kou	2
+较亮区	jiao liang qu	1
+交龙旗	jiao long qi	1
+角美镇	jiao mei zhen	0
+角门东	jiao men dong	5
+角门西	jiao men xi	0
+胶南县	jiao nan xian	1
+叫浦岛	jiao pu dao	1
+交三桥	jiao san qiao	0
+交三州	jiao san zhou	3
+叫书旗	jiao shu qi	1
+叫檀州	jiao tan zhou	1
+脚腿处	jiao tui chu	1
+蕉溪镇	jiao xi zhen	0
+叫亚区	jiao ya qu	1
+交影处	jiao ying chu	1
+角徵宫	jiao zheng gong	1
+焦庄村	jiao zhuang cun	0
+接处	jie chu	6
+节处	jie chu	4
+界处	jie chu	3
+结处	jie chu	2
+姐处	jie chu	1
+截处	jie chu	1
+解处	jie chu	1
+解德河	jie de he	6
+解等州	jie deng zhou	1
+解幡旗	jie fan qi	1
+解放大路	jie fang da lu	0
+解放军报社	jie fang jun bao she	0
+解放军总政治部	jie fang jun zong zheng zhi bu	0
+结古镇	jie gu zhen	0
+结桂旗	jie gui qi	1
+解良县	jie liang xian	2
+解潞州	jie lu zhou	2
+借山馆	jie shan guan	1
+借山吟馆	jie shan yin guan	1
+接收缓冲区	jie shou huan chong qu	4
+杰斯纳河	jie si na he	1
+阶四州	jie si zhou	1
+街尾处	jie wei chu	1
+接卫河	jie wei he	1
+介稳区	jie wen qu	1
+揭西县	jie xi xian	2
+接雪区	jie xue qu	1
+解浔州	jie xun zhou	1
+接豫省	jie yu sheng	1
+芥园西道	jie yuan xi dao	0
+借云馆	jie yun guan	1
+姐真岛	jie zhen dao	1
+金安桥	jin an qiao	2
+进板区	jin ban qu	4
+近壁区	jin bi qu	1
+近场区	jin chang qu	5
+近城处	jin cheng chu	1
+锦城广场	jin cheng guang chang	3
+今赤馆	jin chi guan	2
+进处	jin chu	1
+近蒂处	jin di chu	1
+金斗公园	jin dou gong yuan	0
+进端区	jin duan qu	3
+金峰	jin feng	14
+金枫路	jin feng lu	0
+尽复州	jin fu zhou	2
+金复州	jin fu zhou	1
+金谷路	jin gu lu	0
+金匮公园	jin gui gong yuan	1
+尽归之省	jin gui zhi sheng	1
+进和宫	jin he gong	0
+金湖广场	jin hu guang chang	0
+金滹沱	jin hu tuo	0
+金华寺东路	jin hua si dong lu	0
+金吉路	jin ji lu	0
+晋冀豫	jin ji yu	0
+金家渡	jin jia du	0
+金家街	jin jia jie	1
+禁建区	jin jian qu	2
+近江	jin jiang	96
+锦江宾馆	jin jiang bin guan	7
+晋江县	jin jiang xian	1
+金京路	jin jing lu	0
+金科北路	jin ke bei lu	0
+金科路	jin ke lu	5
+进口港	jin kou gang	1
+金口河区	jin kou he qu	1
+锦里	jin li	183
+晋六省	jin liu sheng	1
+晋潞州	jin lu zhou	1
+今略区	jin lve qu	1
+金马路	jin ma lu	0
+金马寺	jin ma si	0
+金茂湾	jin mao wan	0
+金茂逸墅	jin mao yi shu	0
+今蒙公乡	jin meng gong xiang	1
+金明馆	jin ming guan	12
+近膜区	jin mo qu	2
+金牛湖	jin niu hu	4
+金平路	jin ping lu	1
+进秦宫	jin qin gong	1
+晋卿岛	jin qing dao	2
+锦秋路	jin qiu lu	0
+金雀山	jin que shan	1
+金融港北	jin rong gang bei	0
+金融高新区	jin rong gao xin qu	0
+金瑞镇	jin rui zhen	0
+金沙博物馆	jin sha bo wu guan	19
+金沙湖	jin sha hu	9
+金沙江西路	jin sha jiang xi lu	0
+金尚路	jin shang lu	1
+錦上路	jin shang lu	0
+锦尚镇	jin shang zhen	0
+进舍区	jin she qu	1
+金狮桥	jin shi qiao	0
+锦水河	jin shui he	0
+金台	jin tai	29
+锦泰广场	jin tai guang chang	1
+金台夕照	jin tai xi zhao	7
+金潭路	jin tan lu	0
+浸潭镇	jin tan zhen	0
+津塘路	jin tang lu	0
+金塘镇	jin tang zhen	0
+金田河	jin tian he	1
+金童路	jin tong lu	1
+津湾广场	jin wan guang chang	7
+金象	jin xiang	40
+今新省	jin xin sheng	1
+进雪区	jin xue qu	1
+进洋馆	jin yang guan	1
+金银湖	jin yin hu	1
+金银湖公园	jin yin hu gong yuan	0
+金银潭	jin yin tan	5
+仅英港	jin ying gang	1
+近用区	jin yong qu	3
+禁游处	jin you chu	1
+金渝	jin yu	2
+晋语区	jin yu qu	11
+金援旗	jin yuan qi	1
+金月湾	jin yue wan	0
+金运路	jin yun lu	1
+金枕宫	jin zhen gong	2
+尽枕河	jin zhen he	1
+进阵区	jin zhen qu	1
+锦之宫	jin zhi gong	1
+金芝河	jin zhi he	1
+金鐘	jin zhong	3
+金钟河大街	jin zhong he da jie	0
+金钟街	jin zhong jie	0
+金洲	jin zhou	16
+金周路	jin zhou lu	0
+金竹	jin zhu	5
+井岸镇	jing an zhen	0
+警保处	jing bao chu	1
+经参处	jing can chu	2
+精察处	jing cha chu	5
+经产省	jing chan sheng	2
+静处	jing chu	19
+颈处	jing chu	7
+京处	jing chu	2
+经处	jing chu	2
+井处	jing chu	1
+净处	jing chu	1
+京当乡	jing dang xiang	1
+景德路	jing de lu	0
+靖二州	jing er zhou	2
+景芳	jing fang	5
+竞放馆	jing fang guan	1
+经扶县	jing fu xian	1
+井冈山革命博物馆	jing gang shan ge ming bo wu guan	0
+井岗镇	jing gang zhen	0
+靖海	jing hai	9
+经海路	jing hai lu	6
+径河	jing he	0
+景宏岛	jing hong dao	1
+靖江路	jing jiang lu	0
+静乐县	jing le xian	1
+景明佳园	jing ming jia yuan	0
+景宁畲族自治县	jing ning she zu zi zhi xian	1
+镜泊路	jing po lu	0
+京师大学堂师范馆	jing shi da xue tang shi fan guan	2
+经四路	jing si lu	0
+靖绥区	jing sui qu	1
+经汤岛	jing tang dao	1
+警体馆	jing ti guan	1
+景田	jing tian	21
+镜托处	jing tuo chu	1
+京溪街	jing xi jie	1
+京溪南方医院	jing xi nan fang yi yuan	0
+井陉矿区	jing xing kuang qu	1
+敬修堂	jing xiu tang	0
+净选盟	jing xuan meng	0
+景阳广场	jing yang guang chang	0
+景佑宫	jing you gong	3
+净月公园	jing yue gong yuan	0
+景忠山	jing zhong shan	0
+酒埠江	jiu bu jiang	0
+久处	jiu chu	36
+酒处	jiu chu	3
+旧处	jiu chu	2
+九都	jiu du	0
+九公里	jiu gong li	5
+九和路	jiu he lu	0
+酒颈处	jiu jing chu	1
+救镜州	jiu jing zhou	1
+九里堤	jiu li di	16
+九里河公园	jiu li he gong yuan	0
+九连城	jiu lian cheng	1
+九联圩	jiu lian wei	0
+九龍	jiu long	12
+九龙湖南	jiu long hu nan	0
+九龍塘	jiu long tang	3
+九龍灣	jiu long wan	0
+酒绿处	jiu lv chu	1
+九女峰	jiu nv feng	1
+九曲河	jiu qu he	0
+九亭	jiu ting	14
+酒吞一馆	jiu tun yi guan	1
+九襄镇	jiu xiang zhen	0
+纠豫省	jiu yu sheng	1
+聚宝山	ju bao shan	1
+聚处	ju chu	3
+橘处	ju chu	2
+具处	ju chu	1
+局处	ju chu	1
+距处	ju chu	1
+居发区	ju fa qu	1
+据恒州	ju heng zhou	6
+菊花岛	ju hua dao	0
+巨济岛	ju ji dao	7
+巨角河	ju jiao he	5
+巨巨省	ju ju sheng	1
+据朗州	ju lang zhou	2
+巨陵乡	ju ling xiang	1
+巨龙大道	ju long da dao	0
+巨木旗	ju mu qi	2
+举七县	ju qi xian	1
+举人坝	ju ren ba	0
+居仁堂	ju ren tang	0
+菊树	ju shu	1
+举铁区	ju tie qu	1
+居桐宫	ju tong gong	1
+巨文岛	ju wen dao	2
+聚贤堂	ju xian tang	0
+居延县	ju yan xian	1
+居夷处	ju yi chu	1
+居一宫	ju yi gong	2
+居一县	ju yi xian	2
+举一州	ju yi zhou	2
+卷处	juan chu	2
+镌云宫	juan yun gong	1
+绝六宫	jue liu gong	1
+绝险处	jue xian chu	4
+均安镇	jun an zhen	2
+君处	jun chu	6
+君峰路	jun feng lu	0
+郡汉州	jun han zhou	1
+军和区	jun he qu	1
+郡剑州	jun jian zhou	1
+郡九县	jun jiu xian	1
+军粮城	jun liang cheng	1
+军民村	jun min cun	0
+军普区	jun pu qu	1
+郡七县	jun qi xian	1
+军史馆	jun shi guan	1
+军戍处	jun shu chu	1
+郡秀州	jun xiu zhou	1
+卡迭石	ka die shi	20
+卡尔洛维	ka er luo wei	7
+卡尔塔	ka er ta	0
+卡芬堡	ka fen bao	0
+咖灰馆	ka hui guan	1
+喀勒沁旗	ka lei qin qi	1
+咖那岛	ka na dao	1
+卡齐尔河	ka qi er he	3
+卡恰省	ka qia sheng	1
+卡若区	ka ruo qu	0
+卡氏区	ka shi qu	3
+卡坦岛	ka tan dao	30
+喀托岛	ka tuo dao	1
+开处	kai chu	7
+凯尔盖朗	kai er gai lang	8
+开发大道	kai fa da dao	0
+开福区政府	kai fu qu zheng fu	0
+凯里尼亚	kai li ni ya	9
+开普省	kai pu sheng	4
+开棋馆	kai qi guan	1
+凯盛源广场	kai sheng yuan guang chang	0
+凯斯西储	kai si xi chu	0
+开榫处	kai sun chu	1
+开五馆	kai wu guan	2
+开赢馆	kai ying guan	1
+开远门	kai yuan men	6
+开州区	kai zhou qu	0
+看镖旗	kan biao qi	1
+看布宫	kan bu gong	1
+看蒂处	kan di chu	1
+看红处	kan hong chu	1
+看凉宫	kan liang gong	2
+看陇港	kan long gang	1
+坎纳港	kan na gang	3
+看秋河	kan qiu he	2
+看藤岛	kan teng dao	1
+看兔区	kan tu qu	2
+看卫宫	kan wei gong	1
+看文区	kan wen qu	1
+看文脏区	kan wen zang qu	1
+坎一宫	kan yi gong	1
+看泽河	kan ze he	1
+康安路	kang an lu	0
+康柏拜区	kang bai bai qu	3
+康华路	kang hua lu	0
+康乐县	kang le xian	1
+康涅狄格河	kang nie di ge he	10
+康平湖	kang ping hu	0
+康陶处	kang tao chu	1
+康铁县	kang tie xian	1
+康新公路	kang xin gong lu	1
+抗芝馆	kang zhi guan	1
+考爱岛	kao ai dao	1
+考六省	kao liu sheng	1
+柯艾岛	ke ai dao	2
+柯柏河	ke bai he	1
+克邠州	ke bin zhou	1
+科博馆	ke bo guan	1
+可超宫	ke chao gong	1
+可处	ke chu	35
+克处	ke chu	2
+科迪亚克岛	ke di ya ke dao	2
+克东县	ke dong xian	1
+科尔多瓦省	ke er duo wa sheng	1
+科丰路	ke feng lu	0
+科弗岛	ke fu dao	1
+课和省	ke he sheng	1
+刻桓宫	ke huan gong	1
+科技路	ke ji lu	3
+克开州	ke kai zhou	1
+克莱德河	ke lai de he	1
+克兰河	ke lan he	1
+可留港	ke liu gang	3
+克略省	ke lve sheng	1
+克麦罗沃州	ke mai luo wo zhou	2
+克魔岛	ke mo dao	1
+柯木塱	ke mu lang	0
+科尼岛	ke ni dao	11
+科钦港	ke qin gang	7
+克容州	ke rong zhou	1
+科森扎	ke sen zha	0
+克山县	ke shan xian	1
+柯士甸	ke shi dian	4
+可视区	ke shi qu	1
+科斯岛	ke si dao	1
+柯坦镇	ke tan zhen	0
+克滕旗	ke teng qi	1
+可辖县	ke xia xian	1
+科学园区	ke xue yuan qu	2
+科研区	ke yan qu	5
+可洋州	ke yang zhou	1
+科怡路	ke yi lu	0
+客语区	ke yu qu	5
+客运处	ke yun chu	0
+克孜勒河	ke zi lei he	3
+坑贝	keng bei	0
+坑处	keng chu	2
+孔处	kong chu	7
+孔从州	kong cong zhou	1
+空港广场	kong gang guang chang	0
+空港经济区	kong gang jing ji qu	1
+空港新城江宁	kong gang xin cheng jiang ning	0
+空港新城溧水	kong gang xin cheng li shui	0
+空冷岛	kong leng dao	1
+孔目湖	kong mu hu	1
+孔浦	kong pu	0
+寇并州	kou bing zhou	2
+口处	kou chu	43
+扣合处	kou he chu	3
+寇泾州	kou jing zhou	8
+寇廉州	kou lian zhou	1
+寇凉州	kou liang zhou	5
+寇茂州	kou mao zhou	2
+寇西会州	kou xi hui zhou	1
+扣弦处	kou xian chu	2
+寇幽州	kou you zhou	1
+库班河	ku ban he	2
+库尔河	ku er he	1
+裤挂区	ku gua qu	10
+库角处	ku jiao chu	1
+库库塔	ku ku ta	0
+库拉河	ku la he	4
+库雷岛	ku lei dao	1
+库斯科省	ku si ke sheng	3
+枯桃	ku tao	0
+库叶岛	ku ye dao	2
+跨膜区	kua mo qu	3
+快处	kuai chu	2
+会计处	kuai ji chu	1
+宽处	kuan chu	5
+髋处	kuan chu	1
+宽平桥	kuan ping qiao	0
+宽线区	kuan xian qu	2
+框处	kuang chu	4
+矿处	kuang chu	3
+况其县	kuang qi xian	2
+亏处	kui chu	1
+奎岛岛	kui dao dao	2
+葵芳	kui fang	0
+溃缩区	kui suo qu	13
+魁汀河	kui ting he	1
+奎屯河	kui tun he	6
+葵興	kui xing	0
+昆布冰川	kun bu bing chuan	0
+昆明火车站	kun ming huo che zhan	12
+昆明南火车站	kun ming nan huo che zhan	0
+昆阳镇	kun yang zhen	0
+阔处	kuo chu	3
+廓十州	kuo shi zhou	2
+拉贝河	la bei he	1
+拉克河	la ke he	2
+拉鲁岛	la lu dao	1
+拉哇岛	la wa dao	1
+拉瓦河	la wa he	1
+拉央岛	la yang dao	1
+拉央拉央岛	la yang la yang dao	1
+来爱岛	lai ai dao	1
+来大馆	lai da guan	1
+赖德处	lai de chu	1
+莱法州	lai fa zhou	0
+赖家桥	lai jia qiao	1
+来魁省	lai kui sheng	1
+来来区	lai lai qu	1
+来鹭宫	lai lu gong	1
+来罗岛	lai luo dao	1
+来曼省	lai man sheng	5
+莱梦河	lai meng he	1
+来犬岛	lai quan dao	1
+来卫州	lai wei zhou	1
+莱阳县	lai yang xian	0
+莱因河	lai yin he	1
+赖源河	lai yuan he	1
+蓝半区	lan ban qu	1
+兰池宫	lan chi gong	1
+栏处	lan chu	2
+篮处	lan chu	1
+兰河公园	lan he gong yuan	0
+兰花塘	lan hua tang	0
+拦江路	lan jiang lu	0
+兰巨乡	lan ju xiang	1
+蓝兰岛	lan lan dao	1
+懒如区	lan ru qu	1
+蓝色硅谷	lan se gui gu	0
+澜石	lan shi	0
+蓝滕宫	lan teng gong	1
+藍田	lan tian	3
+兰寨	lan zhai	0
+埌东客运站	lang dong ke yun zhan	0
+榔科和区	lang ke he qu	1
+朗屏	lang ping	0
+浪速区	lang su qu	2
+劳宾岛	lao bin dao	1
+老察和省	lao cha he sheng	1
+老处	lao chu	4
+劳改队	lao gai dui	0
+老关村	lao guan cun	0
+老虎沟	lao hu gou	0
+老隆镇	lao long zhen	0
+老人河	lao ren he	2
+老商区	lao shang qu	1
+乐亭县	lao ting xian	1
+老湾塘	lao wan tang	0
+老舞区	lao wu qu	1
+老寨村	lao zhai cun	0
+乐处	le chu	6
+樂富	le fu	0
+乐桥	le qiao	7
+乐园道	le yuan dao	0
+礌岗	lei gang	0
+擂鼓台	lei gu tai	0
+雷镕旗	lei rong qi	1
+勒塞之河	lei sai zhi he	1
+雷特河	lei te he	1
+雷瓦岛	lei wa dao	5
+雷王岛	lei wang dao	1
+类型区	lei xing qu	0
+冷残河	leng can he	4
+棱处	leng chu	2
+冷寒宫	leng han gong	1
+冷面馆	leng mian guan	3
+利处	li chu	27
+李处	li chu	8
+理处	li chu	1
+立处	li chu	1
+李村	li cun	30
+李村公园	li cun gong yuan	2
+利東	li dong	0
+黎二州	li er zhou	2
+立幡旗	li fan qi	4
+利菲河	li fei he	2
+利丰港	li feng gang	0
+离公区	li gong qu	1
+利哈依河	li ha yi he	2
+离汉处	li han chu	1
+利济北路	li ji bei lu	0
+李集村	li ji cun	0
+礼嘉	li jia	2
+礼嘉镇	li jia zhen	0
+沥滘	li jiao	1
+利津县	li jin xian	1
+荔景	li jing	5
+鲤景湾	li jing wan	0
+李君河	li jun he	2
+利尻岛	li kao dao	3
+蠡口	li kou	3
+里奎岛	li kui dao	1
+李坤城	li kun cheng	0
+李楼	li lou	1
+黎乱港	li luan gang	1
+李岷城	li min cheng	0
+黎明村	li ming cun	0
+黎明广场	li ming guang chang	0
+黎木县	li mu xian	1
+黎平县	li ping xian	1
+利珀河	li po he	1
+里秋岛	li qiu dao	1
+利群岛	li qun dao	1
+里仁村	li ren cun	0
+里仁乡	li ren xiang	1
+黎刹公园	li sha gong yuan	1
+栎社	li she	2
+栎社国际机场	li she guo ji ji chang	0
+离圣区	li sheng qu	1
+丽士岛	li shi dao	1
+立十旗	li shi qi	2
+黎世州	li shi zhou	1
+蠡墅	li shu	5
+立水桥南	li shui qiao nan	0
+礼思河	li si he	1
+立四旗	li si qi	2
+离惕河	li ti he	1
+李廷镇	li ting zhen	0
+立吞区	li tun qu	1
+丽娃河	li wa he	6
+里下河	li xia he	5
+历下亭	li xia ting	0
+李潇河	li xiao he	1
+利亚州	li ya zhou	1
+李义河	li yi he	1
+鲤鱼池	li yu chi	0
+里雨宫	li yu gong	1
+丽园南路	li yuan nan lu	0
+栗园庄	li yuan zhuang	0
+里运河	li yun he	2
+离泽宫	li ze gong	1
+笠泽路	li ze lu	0
+荔枝角	li zhi jiao	2
+李仲云处	li zhong yun chu	1
+李子园	li zi yuan	5
+莲坂	lian ban	0
+连昌宫	lian chang gong	1
+连城县	lian cheng xian	1
+怜处	lian chu	1
+联大街	lian da jie	0
+连槙岛	lian dian dao	3
+莲都区	lian dou qu	2
+联航路	lian hang lu	0
+联合路	lian he lu	0
+莲花北	lian hua bei	0
+莲花路口	lian hua lu kou	0
+莲花西	lian hua xi	1
+连克沂州	lian ke yi zhou	1
+廉凉河	lian liang he	1
+练龙旗	lian long qi	1
+莲麻村	lian ma cun	0
+连棋馆	lian qi guan	1
+练人旗	lian ren qi	1
+连山坡	lian shan po	0
+恋声馆	lian sheng guan	3
+练塘镇	lian tang zhen	0
+连文区	lian wen qu	1
+莲溪路	lian xi lu	0
+炼虚合道	lian xu he dao	0
+莲洲	lian zhou	0
+廉州镇	lian zhou zhen	0
+联组会	lian zu hui	0
+亮处	liang chu	47
+凉处	liang chu	1
+良处	liang chu	1
+良德县	liang de xian	0
+梁恩河	liang en he	1
+凉二州	liang er zhou	8
+梁二州	liang er zhou	1
+两河镇	liang he zhen	0
+梁家河	liang jia he	4
+两控区	liang kong qu	1
+梁弄镇	liang nong zhen	0
+梁泉县	liang quan xian	1
+两熟区	liang shu qu	1
+梁溪大桥	liang xi da qiao	0
+良乡大学城北	liang xiang da xue cheng bei	0
+良乡大学城西	liang xiang da xue cheng xi	0
+良乡南关	liang xiang nan guan	0
+两英镇	liang ying zhen	0
+梁园镇	liang yuan zhen	0
+粮运县	liang yun xian	2
+辽北省	liao bei sheng	1
+廖公庄	liao gong zhuang	0
+辽河北道	liao he bei dao	0
+辽灵省	liao ling sheng	1
+寮厦	liao sha	0
+辽师大	liao shi da	18
+辽阳东路	liao yang dong lu	1
+劣处	lie chu	6
+裂处	lie chu	1
+猎德	lie de	6
+列解区	lie jie qu	1
+林波波河	lin bo bo he	1
+临沧地区	lin cang di qu	3
+林城西路	lin cheng xi lu	0
+临城镇	lin cheng zhen	0
+林萃桥	lin cui qiao	0
+临顿路	lin dun lu	4
+临港大道	lin gang da dao	1
+林光宫	lin guang gong	3
+临河里	lin he li	0
+临鹤州	lin he zhou	1
+临江镇	lin jiang zhen	1
+临津江	lin jin jiang	3
+临乐馆	lin le guan	1
+临澧县	lin li xian	2
+临平路	lin ping lu	0
+林颂河	lin song he	1
+林小楼	lin xiao lou	0
+林茵处	lin yin chu	1
+霖雨桥	lin yu qiao	0
+临榆县	lin yu xian	1
+领包区	ling bao qu	2
+岭北行省	ling bei xing sheng	13
+凌宾路	ling bin lu	0
+令察省	ling cha sheng	1
+另处	ling chu	1
+零处	ling chu	1
+领处	ling chu	1
+领丹州	ling dan zhou	1
+令鹅岛	ling e dao	1
+令二旗	ling er qi	1
+灵芬馆	ling fen guan	1
+令高旗	ling gao qi	1
+菱角湖	ling jiao hu	1
+凌空路	ling kong lu	1
+陵兰岛	ling lan dao	1
+灵山卫	ling shan wei	1
+领宋州	ling song zhou	1
+灵汤馆	ling tang guan	1
+陵西	ling xi	1
+领香处	ling xiang chu	1
+灵岩南路	ling yan nan lu	0
+领一州	ling yi zhou	2
+铃羽处	ling yu chu	1
+凌云宫	ling yun gong	0
+凌云县	ling yun xian	1
+令诸乡	ling zhu xiang	1
+领字处	ling zi chu	2
+凌总旗	ling zong qi	1
+流处	liu chu	6
+刘处	liu chu	1
+刘翠青处	liu cui qing chu	1
+留村	liu cun	4
+柳芳	liu fang	4
+留耕堂	liu geng tang	0
+刘浩乡	liu hao xiang	1
+六合开发区	liu he kai fa qu	0
+留和路	liu he lu	3
+柳鹤亭	liu he ting	0
+浏河镇	liu he zhen	0
+流虹路	liu hong lu	0
+榴花公园	liu hua gong yuan	0
+流花路	liu hua lu	1
+刘家坝	liu jia ba	0
+刘家港	liu jia gang	10
+流晶河	liu jing he	2
+琉璃场	liu li chang	0
+六里桥东	liu li qiao dong	0
+柳密处	liu mi chu	3
+刘森河	liu sen he	1
+柳树镇	liu shu zhen	0
+刘潭	liu tan	8
+刘统区	liu tong qu	1
+留仙洞	liu xian dong	3
+流小破县	liu xiao po xian	1
+刘行	liu xing	2
+流雪区	liu xue qu	2
+流炎岛	liu yan dao	1
+流银宫	liu yin gong	1
+留余堂	liu yu tang	0
+刘园	liu yuan	0
+六约	liu yue	0
+刘寨村	liu zhai cun	0
+刘占省	liu zhan sheng	2
+流折处	liu zhe chu	1
+柳洲东路	liu zhou dong lu	0
+龙城广场	long cheng guang chang	2
+龙道浜	long dao bang	0
+隆德路	long de lu	0
+隆恩殿	long en dian	0
+龙凤溪	long feng xi	0
+龙宫洞	long gong dong	0
+龙归	long gui	5
+龙归镇	long gui zhen	0
+陇海东路	long hai dong lu	0
+龙湖区	long hu qu	1
+龙华路	long hua lu	1
+龙华中路	long hua zhong lu	9
+龙昆南	long kun nan	0
+龙马潭区	long ma tan qu	1
+龙门县	long men xian	2
+龙眠大道	long mian da dao	2
+龙平路	long ping lu	0
+龙桥路	long qiao lu	0
+龙胜	long sheng	4
+龙首原	long shou yuan	10
+龙头街	long tou jie	0
+龙头寺	long tou si	2
+龙头寺公园	long tou si gong yuan	1
+龙王潭公园	long wang tan gong yuan	3
+龙王塘	long wang tang	1
+龙溪路	long xi lu	0
+龙仙镇	long xian zhen	0
+龙霄宫	long xiao gong	18
+隆雪华堂	long xue hua tang	0
+龙阳村	long yang cun	0
+龙耀路	long yao lu	1
+龙隐镇	long yin zhen	0
+龙泽	long ze	8
+龙爪堰	long zhao yan	0
+龙洲湾	long zhou wan	0
+楼处	lou chu	7
+漏处	lou chu	3
+楼角处	lou jiao chu	1
+卢邦岛	lu bang dao	10
+芦苞镇	lu bao zhen	0
+路边公园	lu bian gong yuan	0
+陆埠镇	lu bu zhen	0
+鹿城区	lu cheng qu	1
+陆处	lu chu	5
+卤处	lu chu	2
+鹿丹村	lu dan cun	0
+卢尔德	lu er de	0
+潞二州	lu er zhou	3
+卢佛宫	lu fu gong	1
+路府州	lu fu zhou	1
+芦港	lu gang	0
+胪岗镇	lu gang zhen	0
+芦恒路	lu heng lu	1
+麓湖	lu hu	28
+陆家嘴金融贸易区	lu jia zui jin rong mao yi qu	0
+禄口机场	lu kou ji chang	9
+胪雷	lu lei	0
+陆连岛	lu lian dao	2
+路林	lu lin	1
+鹿灵岛	lu ling dao	1
+鲁麻河	lu ma he	1
+鹿鸣馆	lu ming guan	16
+陆慕	lu mu	8
+禄劝县	lu quan xian	1
+露萨港	lu sa gang	1
+鲁塞港	lu sai gang	1
+鲁塞尼亚	lu sai ni ya	0
+鲁塞州	lu sai zhou	1
+鹿山	lu shan	12
+庐山管理局	lu shan guan li ju	0
+庐山南大道	lu shan nan da dao	2
+露碳处	lu tan chu	1
+卢瓦河	lu wa he	8
+录外州	lu wai zhou	1
+路务处	lu wu chu	1
+芦溪县	lu xi xian	1
+芦溪镇	lu xi zhen	0
+麓云路	lu yun lu	0
+芦芝乡	lu zhi xiang	1
+潞州区	lu zhou qu	0
+卵处	luan chu	1
+栾景河	luan jing he	2
+乱浪区	luan lang qu	1
+沦处	lun chu	1
+轮拱处	lun gong chu	1
+罗博克河	luo bo ke he	1
+落处	luo chu	6
+罗处	luo chu	2
+裸处	luo chu	1
+洛带镇	luo dai zhen	4
+落弹区	luo dan qu	3
+罗德港	luo de gang	2
+罗得港	luo de gang	1
+洛帝尔省	luo di er sheng	0
+落槙岛	luo dian dao	1
+罗伏州	luo fu zhou	2
+骆岗	luo gang	0
+洛古河	luo gu he	2
+落归处	luo gui chu	1
+羅湖	luo hu	0
+罗家港	luo jia gang	0
+罗家镇	luo jia zhen	0
+罗家庄	luo jia zhuang	0
+落箭区	luo jian qu	1
+洛交县	luo jiao xian	3
+罗泾镇	luo jing zhen	0
+落馬洲	luo ma zhou	0
+罗门岛	luo men dao	1
+罗南新村	luo nan xin cun	1
+罗尼河	luo ni he	1
+洛碛镇	luo qi zhen	0
+罗萨斯	luo sa si	0
+罗山路	luo shan lu	1
+罗斯岛	luo si dao	6
+洛斯里克	luo si li ke	0
+罗塔岛	luo ta dao	8
+洛韦区	luo wei qu	1
+洛溪	luo xi	0
+罗溪镇	luo xi zhen	0
+罗先港	luo xian gang	1
+珞雄路	luo xiong lu	1
+罗亚尔港	luo ya er gang	2
+罗伊河	luo yi he	1
+裸游馆	luo you guan	3
+洛语区	luo yu qu	1
+洛泽河	luo ze he	1
+洛州河	luo zhou he	1
+绿博园	lv bo yuan	3
+绿城队	lv cheng dui	0
+绿城广场	lv cheng guang chang	0
+率处	lv chu	1
+绿地区	lv di qu	1
+绿点区	lv dian qu	1
+吕根岛	lv gen dao	5
+绿华镇	lv hua zhen	0
+绿涟河	lv lian he	1
+绿幕区	lv mu qu	1
+旅顺新港	lv shun xin gang	2
+吕艺镇	lv yi zhen	0
+绿茵路	lv yin lu	1
+略处	lve chu	7
+馬鞍山	ma an shan	1
+马安山	ma an shan	0
+马鞍山公园	ma an shan gong yuan	0
+马安镇	ma an zhen	0
+马灿区	ma can qu	1
+马厂	ma chang	11
+马厂坝	ma chang ba	0
+马超西路	ma chao xi lu	1
+码处	ma chu	32
+妈处	ma chu	1
+麻村	ma cun	0
+玛代拉河	ma dai la he	1
+马代选岛	ma dai xuan dao	4
+马恩河	ma en he	22
+马洪港	ma hong gang	2
+马霍卡岛	ma huo ka dao	1
+马吉卜河	ma ji bo he	1
+马家堡	ma jia bao	6
+马家岩	ma jia yan	1
+马卡斯城	ma ka si cheng	0
+马拉若岛	ma la ruo dao	2
+马兰村	ma lan cun	0
+马栏广场	ma lan guang chang	0
+马雷岛	ma lei dao	1
+马沥	ma li	0
+孖岭	ma ling	0
+麻柳村	ma liu cun	0
+马骡圩	ma luo wei	0
+玛纳岛	ma na dao	1
+玛纳斯县	ma na si xian	1
+马泉营	ma quan ying	1
+玛荣乡	ma rong xiang	1
+玛如乡	ma ru xiang	1
+马赛港	ma sai gang	5
+马塘镇	ma tang zhen	0
+码头潭公园	ma tou tan gong yuan	0
+码头镇	ma tou zhen	1
+马头镇	ma tou zhen	0
+马王场	ma wang chang	1
+马西亚夫	ma xi ya fu	0
+马啸乡	ma xiao xiang	1
+马逊河	ma xun he	1
+马鹦路	ma ying lu	0
+马约特岛	ma yue te dao	1
+马仲河	ma zhong he	2
+马鬃岭	ma zong ling	0
+马祖岛	ma zu dao	1
+埋经处	mai jing chu	1
+麦凯岛	mai kai dao	2
+迈凯督省	mai kai du sheng	1
+麦世宏处	mai shi hong chu	1
+麦宿河	mai su he	1
+漫坝河	man ba he	1
+慢处	man chu	3
+蔓处	man chu	1
+漫川关	man chuan guan	0
+曼狄尔岛	man di er dao	1
+曼督斯处	man du si chu	1
+漫画馆	man hua guan	1
+满六宫	man liu gong	2
+漫文区	man wen qu	1
+猫处	mao chu	1
+茂二州	mao er zhou	6
+猫和鹅岛	mao he e dao	1
+毛累河	mao lei he	1
+锚头区	mao tou qu	1
+猫藓处	mao xian chu	9
+没拜县	mei bai xian	1
+没板区	mei ban qu	1
+梅城镇	mei cheng zhen	0
+没处	mei chu	146
+眉处	mei chu	1
+美处	mei chu	1
+梅川镇	mei chuan zhen	0
+梅村	mei cun	16
+梅蒂河	mei di he	1
+每地州	mei di zhou	1
+美孚	mei fu	69
+眉公河	mei gong he	1
+梅关	mei guan	0
+美国国家档案馆	mei guo guo jia dang an guan	4
+美亥俄州	mei hai e zhou	1
+美亥美河	mei hai mei he	1
+美亥美州	mei hai mei zhou	3
+美和港	mei he gang	1
+梅江道	mei jiang dao	0
+梅江公园	mei jiang gong yuan	0
+梅江会展中心	mei jiang hui zhan zhong xin	1
+梅江镇	mei jiang zhen	0
+眉角处	mei jiao chu	2
+梅景	mei jing	1
+梅林路	mei lin lu	0
+美乃岛	mei nai dao	1
+美泉区	mei quan qu	1
+美瑞州	mei rui zhou	1
+梅山镇	mei shan zhen	0
+梅韶惠河	mei shao hui he	1
+梅溪湖东	mei xi hu dong	0
+梅溪湖西	mei xi hu xi	0
+梅溪镇	mei xi zhen	0
+梅仙镇	mei xian zhen	0
+美新社	mei xin she	0
+没寻处	mei xun chu	1
+美因河	mei yin he	21
+美茵河	mei yin he	4
+梅园开原寺	mei yuan kai yuan si	0
+梅苑小区	mei yuan xiao qu	0
+美占区	mei zhan qu	4
+门处	men chu	3
+门托河	men tuo he	1
+蒙巴萨港	meng ba sa gang	1
+孟北	meng bei	0
+盟部旗	meng bu qi	1
+萌处	meng chu	1
+蒙东	meng dong	0
+孟葑乡	meng feng xiang	1
+蒙古政府	meng gu zheng fu	0
+梦归处	meng gui chu	12
+萌虎旗	meng hu qi	1
+孟家铺	meng jia pu	0
+蒙江县	meng jiang xian	2
+盟民木旗	meng min mu qi	1
+梦腾宫	meng teng gong	1
+蒙自县	meng zi xian	1
+米处	mi chu	353
+密处	mi chu	7
+觅处	mi chu	3
+秘处	mi chu	1
+密等州	mi deng zhou	1
+米尔岛	mi er dao	1
+米公祠	mi gong ci	0
+米角区	mi jiao qu	1
+迷镜宫	mi jing gong	1
+蜜酒河	mi jiu he	6
+米洛斯岛	mi luo si dao	1
+弥牟镇	mi mou zhen	0
+泌酸腺区	mi suan xian qu	1
+迷雾山脉	mi wu shan mai	0
+米系旗	mi xi qi	1
+靡云旗	mi yun qi	1
+面池区	mian chi qu	2
+面处	mian chu	8
+面检处	mian jian chu	1
+面龙旗	mian long qi	1
+冕宁县	mian ning xian	3
+棉桥河	mian qiao he	1
+眠山	mian shan	4
+苗侗之州	miao dong zhi zhou	1
+苗栗路	miao li lu	2
+苗岭路	miao ling lu	0
+苗圃场	miao pu chang	0
+庙前街	miao qian jie	1
+庙石	miao shi	0
+民安大道	min an da dao	0
+民丹岛	min dan dao	0
+闽东地区	min dong di qu	3
+民览馆	min lan guan	1
+民雷路	min lei lu	0
+民权门	min quan men	0
+闵瑞路	min rui lu	0
+民心佳园	min xin jia yuan	0
+闵行开发区	min xing kai fa qu	4
+岷泽县	min ze xian	2
+民治	min zhi	45
+民族广场	min zu guang chang	0
+名处	ming chu	2
+命处	ming chu	2
+鸣翠湖	ming cui hu	0
+明档区	ming dang qu	1
+名而处	ming er chu	2
+明发广场	ming fa guang chang	2
+铭功路	ming gong lu	0
+明光宫	ming guang gong	1
+名柯区	ming ke qu	1
+冥灵处	ming ling chu	4
+名楼馆	ming lou guan	1
+明乔河	ming qiao he	1
+明蜀王陵	ming shu wang ling	0
+明霞岛	ming xia dao	1
+明秀路	ming xiu lu	0
+名岩区	ming yan qu	1
+末处	mo chu	3
+磨碟沙	mo die sha	2
+默恩岛	mo en dao	1
+墨尔本市	mo er ben shi	0
+莫尔多瓦	mo er duo wa	7
+莫二州	mo er zhou	2
+莫尔兹比港	mo er zi bi gang	3
+漠河县	mo he xian	3
+莫角山	mo jiao shan	48
+莫七州	mo qi zhou	1
+莫瑞州	mo rui zhou	3
+默瑟县	mo se xian	1
+漠西跋斯处	mo xi ba si chu	1
+漠阳江	mo yang jiang	0
+摩泽尔河	mo ze er he	1
+秣周东路	mo zhou dong lu	1
+默兹河	mo zi he	13
+默滋河	mo zi he	7
+默兹省	mo zi sheng	1
+某小省	mou xiao sheng	1
+某小县	mou xiao xian	2
+某子岛	mou zi dao	1
+木处	mu chu	3
+目处	mu chu	1
+木渎	mu du	6
+目黑区	mu hei qu	7
+牧华路	mu hua lu	0
+姆克岛	mu ke dao	1
+木伦河	mu lun he	1
+木棉湾	mu mian wan	2
+穆瑞亚岛	mu rui ya dao	2
+穆西河	mu xi he	1
+牧业区	mu ye qu	2
+慕植馆	mu zhi guan	2
+木字区	mu zi qu	2
+穆族区	mu zu qu	1
+那槙岛	na dian dao	1
+拿督斯里	na du si li	0
+那尔岛	na er dao	1
+那光区	na guang qu	1
+那吉镇	na ji zhen	0
+那喀索斯	na ka suo si	12
+拿凉宫	na liang gong	1
+纳林河	na lin he	3
+纳伦州	na lun zhou	1
+那罗亚州	na luo ya zhou	2
+纳帕县	na pa xian	4
+那棋馆	na qi guan	1
+纳瑟里	na se li	0
+那塔县	na ta xian	1
+纳希切万	na xi qie wan	0
+奶处	nai chu	2
+耐而处	nai er chu	1
+耐秣陀河	nai mo tuo he	1
+南安县	nan an xian	0
+南北镇	nan bei zhen	0
+南部汽车站	nan bu qi che zhan	0
+南部县	nan bu xian	4
+南昌西站	nan chang xi zhan	0
+南充县	nan chong xian	1
+南川河	nan chuan he	0
+南翠屏	nan cui ping	0
+南村	nan cun	35
+南村万博	nan cun wan bo	0
+南大仙林校区	nan da xian lin xiao qu	3
+南竿岛	nan gan dao	1
+南港区	nan gang qu	1
+南共市	nan gong shi	0
+南沟村	nan gou cun	0
+南姑河	nan gu he	1
+南桂路	nan gui lu	0
+南海神庙	nan hai shen miao	3
+南何庄	nan he zhuang	0
+南湖大路	nan hu da lu	0
+南湖家园	nan hu jia yuan	0
+南极区	nan ji qu	1
+南涧县	nan jian xian	1
+南京交院	nan jing jiao yuan	1
+南京南站	nan jing nan zhan	30
+南据河	nan ju he	1
+南朗河	nan lang he	1
+南联	nan lian	17
+南隆河	nan long he	1
+南楼梓庄	nan lou zi zhuang	0
+南漫坝河	nan man ba he	1
+南门兜	nan men dou	0
+南明河	nan ming he	1
+南内环	nan nei huan	1
+南宁剧场	nan ning ju chang	0
+南坪	nan ping	48
+南清河	nan qing he	7
+男涩馆	nan se guan	1
+南沙客运港	nan sha ke yun gang	0
+南市场	nan shi chang	1
+南施街	nan shi jie	0
+南水镇	nan shui zhen	0
+南孙庄	nan sun zhuang	0
+南塘镇	nan tang zhen	0
+南五里堡	nan wu li bao	0
+南兴镇	nan xing zhen	0
+南熏大道	nan xun da dao	1
+南薰岛	nan xun dao	2
+南浔区	nan xun qu	1
+南垭路	nan ya lu	0
+南压区	nan ya qu	1
+南延段	nan yan duan	1
+南阳县	nan yang xian	1
+南钥岛	nan yao dao	2
+南漪湖	nan yi hu	1
+南义州	nan yi zhou	1
+南峪村	nan yu cun	0
+南站南广场	nan zhan nan guang chang	0
+南职院	nan zhi yuan	0
+南子岛	nan zi dao	2
+闹处	nao chu	1
+闹魂河	nao hun he	1
+脑仁处	nao ren chu	1
+脑窝区	nao wo qu	1
+内处	nei chu	1
+内黄县	nei huang xian	2
+内卡县	nei ka xian	1
+内丘县	nei qiu xian	1
+内乳区	nei ru qu	6
+内三州	nei san zhou	1
+内瓦罕河	nei wa han he	1
+嫩江路	nen jiang lu	0
+能谷处	neng gu chu	1
+能进宫	neng jin gong	3
+能暖宫	neng nuan gong	1
+能运岛	neng yun dao	1
+你常处	ni chang chu	1
+拟处	ni chu	4
+泥岗	ni gang	43
+逆挂区	ni gua qu	4
+尼豪岛	ni hao dao	1
+泥轰省	ni hong sheng	1
+倪家堰	ni jia yan	0
+尼曼河	ni man he	1
+尼美根	ni mei gen	0
+你七宫	ni qi gong	1
+尼日河	ni ri he	9
+尼斯河	ni si he	25
+尼维斯岛	ni wei si dao	3
+泥溪镇	ni xi zhen	0
+尼亚岛	ni ya dao	5
+念八州	nian ba zhou	1
+碾伯县	nian bo xian	1
+年港港	nian gang gang	1
+念归处	nian gui chu	1
+年凉宫	nian liang gong	2
+年龙旗	nian long qi	1
+年腾县	nian teng xian	2
+年渭州	nian wei zhou	1
+年豫省	nian yu sheng	2
+酿溪镇	niang xi zhen	0
+鸟白岛	niao bai dao	1
+鸟飞州	niao fei zhou	2
+聂处	nie chu	1
+涅曼河	nie man he	4
+聂荣县	nie rong xian	1
+涅斯特河	nie si te he	1
+宁波火车站	ning bo huo che zhan	0
+宁等省	ning deng sheng	1
+宁二州	ning er zhou	2
+宁江州	ning jiang zhou	3
+宁明县	ning ming xian	0
+宁羌州	ning qiang zhou	1
+宁远河	ning yuan he	1
+牛背梁	niu bei liang	0
+扭处	niu chu	3
+牛处	niu chu	1
+牛岛港	niu dao gang	1
+纽汉区	niu han qu	5
+牛贺洲	niu he zhou	0
+牛市口	niu shi kou	2
+牛頭角	niu tou jiao	0
+纽约林肯中心	niu yue lin ken zhong xin	3
+农博园	nong bo yuan	1
+浓处	nong chu	2
+农大南路	nong da nan lu	0
+农电局	nong dian ju	0
+农高区	nong gao qu	0
+农科村	nong ke cun	0
+农垦区	nong ken qu	2
+农业南路	nong ye nan lu	0
+努玛宫	nu ma gong	1
+努曼诺尔	nu man nuo er	0
+诺福克岛	nuo fu ke dao	1
+诺敏河	nuo min he	1
+诺斯州	nuo si zhou	2
+诺希山	nuo xi shan	0
+欧瓦河	ou wa he	1
+欧宰姆河	ou zai mu he	1
+趴处	pa chu	1
+帕加马	pa jia ma	0
+帕纳宫	pa na gong	1
+帕蓬区	pa peng qu	2
+帕如岛	pa ru dao	1
+帕延岛	pa yan dao	1
+拍处	pai chu	2
+排处	pai chu	1
+派潭镇	pai tan zhen	0
+派五宫	pai wu gong	1
+拍耶河	pai ye he	1
+派邕州	pai yong zhou	1
+拍锥处	pai zhui chu	1
+潘等州	pan deng zhou	1
+潘广路	pan guang lu	0
+盘蠡路	pan li lu	0
+蟠龙路	pan long lu	0
+潘纳区	pan na qu	1
+潘水	pan shui	0
+潘庄村	pan zhuang cun	0
+判梓州	pan zi zhou	1
+旁处	pang chu	2
+滂江街	pang jiang jie	0
+庞金路	pang jin lu	0
+庞克岛	pang ke dao	2
+炮台山	pao tai shan	6
+炮尾处	pao wei chu	1
+裴盖区	pei gai qu	1
+培灵会	pei ling hui	0
+佩滕省	pei teng sheng	1
+配玄宫	pei xuan gong	2
+配叶区	pei ye qu	2
+培元桥	pei yuan qiao	0
+喷赤河	pen chi he	6
+盆处	pen chu	2
+盆唐区	pen tang qu	2
+彭策尔州	peng ce er zhou	1
+朋迪榭里	peng di xie li	5
+鹏飞路	peng fei lu	0
+彭浦镇	peng pu zhen	0
+彭山县	peng shan xian	1
+彭头山	peng tou shan	32
+棚窝区	peng wo qu	1
+彭庄村	peng zhuang cun	0
+僻处	pi chu	16
+批处	pi chu	3
+辟坎岛	pi kan dao	9
+皮克河	pi ke he	1
+皮兰港	pi lan gang	1
+片处	pian chu	7
+偏处	pian chu	5
+骗处	pian chu	1
+骗高宫	pian gao gong	1
+篇尾处	pian wei chu	1
+飘处	piao chu	1
+漂移区	piao yi qu	2
+品处	pin chu	16
+贫碘区	pin dian qu	1
+贫铬区	pin ge qu	3
+品监馆	pin jian guan	1
+品兰处	pin lan chu	1
+品丝处	pin si chu	3
+平蔡州	ping cai zhou	1
+屏处	ping chu	1
+平桂区	ping gui qu	0
+平海镇	ping hai zhen	0
+平河路	ping he lu	0
+平良大街	ping liang da jie	0
+平泷路东	ping long lu dong	0
+平泷路西	ping long lu xi	0
+平论区	ping lun qu	1
+平山镇	ping shan zhen	0
+坪上村	ping shang cun	0
+平塔岛	ping ta dao	12
+平塘县	ping tang xian	5
+平田村	ping tian cun	0
+平阳街	ping yang jie	0
+坪洲	ping zhou	0
+坡处	po chu	4
+泊里	po li	4
+泊言馆	po yan guan	4
+鄱阳湖自然保护区	po yang hu zi ran bao hu qu	1
+朴次茅斯	pu ci mao si	7
+浦东路	pu dong lu	1
+浦航路	pu hang lu	0
+蒲河路	pu he lu	0
+普济桥	pu ji qiao	0
+铺集镇	pu ji zhen	0
+普君北路	pu jun bei lu	0
+浦口万汇城	pu kou wan hui cheng	0
+浦里	pu li	4
+普鲁特河	pu lu te he	2
+朴敏河	pu min he	1
+蒲慕州	pu mu zhou	4
+普坪村	pu ping cun	1
+普寿寺	pu shou si	0
+蒲淞区	pu song qu	1
+蒲田路	pu tian lu	0
+普希宫	pu xi gong	1
+浦沿	pu yan	8
+七堡	qi bao	3
+其不省	qi bu sheng	1
+歧埠县	qi bu xian	1
+其残处	qi can chu	1
+起处	qi chu	11
+旗处	qi chu	2
+企处	qi chu	1
+启处	qi chu	1
+奇处	qi chu	1
+栖处	qi chu	1
+其川河	qi chuan he	1
+蕲春县	qi chun xian	1
+旗峰公园	qi feng gong yuan	3
+启工街	qi gong jie	0
+其航区	qi hang qu	1
+七号街	qi hao jie	0
+骑河	qi he	8
+祁华路	qi hua lu	1
+旗津岛	qi jin dao	8
+旗开处	qi kai chu	2
+奇科区	qi ke qu	1
+七里庙	qi li miao	0
+祁连山南路	qi lian shan nan lu	0
+麒龙	qi long	0
+骑龙村	qi long cun	0
+其论馆	qi lun guan	2
+奇梦馆	qi meng guan	1
+气膜馆	qi mo guan	10
+祈念馆	qi nian guan	1
+岐山路	qi shan lu	0
+七莘路	qi shen lu	1
+奇瓦瓦州	qi wa wa zhou	3
+七贤岭	qi xian ling	0
+器兴区	qi xing qu	1
+奇亚岛	qi ya dao	1
+奇亚区	qi ya qu	1
+柒言馆	qi yan guan	1
+其音宫	qi yin gong	1
+崎玉县	qi yu xian	1
+启真馆	qi zhen guan	3
+恰处	qia chu	2
+恰雷什河	qia lei shen he	1
+钱不省	qian bu sheng	2
+浅处	qian chu	11
+遣处	qian chu	3
+千处	qian chu	2
+前处	qian chu	1
+钱谷山	qian gu shan	0
+前海湾	qian hai wan	4
+前湖大道	qian hu da dao	0
+钱江路	qian jiang lu	0
+钱江世纪城	qian jiang shi ji cheng	8
+前进村	qian jin cun	0
+前进大街	qian jin da jie	0
+前金区	qian jin qu	1
+前颈区	qian jing qu	1
+浅流处	qian liu chu	1
+钱买岛	qian mai dao	1
+前南斯拉夫地区	qian nan si la fu di qu	1
+前囊区	qian nang qu	1
+前七宫	qian qi gong	1
+前岐镇	qian qi zhen	0
+浅染区	qian ran qu	2
+前融州	qian rong zhou	1
+千山风景区	qian shan feng jing qu	0
+千山路	qian shan lu	2
+潜山县	qian shan xian	0
+迁舒州	qian shu zhou	4
+黔西县	qian xi xian	2
+前弦区	qian xian qu	1
+钱银区	qian yin qu	3
+乾元镇	qian yuan zhen	0
+前庄村	qian zhuang cun	0
+强处	qiang chu	15
+强渡江河	qiang du jiang he	3
+乔贝河	qiao bei he	2
+侨城北	qiao cheng bei	0
+侨城东	qiao cheng dong	5
+巧处	qiao chu	2
+桥户营	qiao hu ying	0
+硚口路	qiao kou lu	0
+桥林新城	qiao lin xin cheng	0
+乔罗河	qiao luo he	1
+乔姆岛	qiao mu dao	1
+乔萨河	qiao sa he	1
+桥湾	qiao wan	1
+侨香	qiao xiang	6
+桥心处	qiao xin chu	2
+乔治王岛	qiao zhi wang dao	13
+乔庄村	qiao zhuang cun	0
+切备区	qie bei qu	1
+切罕河	qie han he	1
+且桓州	qie huan zhou	1
+钦布省	qin bu sheng	1
+亲处	qin chu	2
+寝处	qin chu	2
+侵处州	qin chu zhou	1
+秦二州	qin er zhou	1
+勤俭道	qin jian dao	0
+秦岭路	qin ling lu	1
+琴麻岛	qin ma dao	1
+秦在河	qin zai he	1
+侵镇州	qin zhen zhou	1
+秦庄村	qin zhuang cun	0
+青奥村	qing ao cun	1
+清布	qing bu	1
+庆城县	qing cheng xian	1
+清处	qing chu	3
+青处	qing chu	1
+清川	qing chuan	7
+青创会	qing chuang hui	0
+庆春广场	qing chun guang chang	1
+青岛北站	qing dao bei zhan	6
+青岛二中	qing dao er zhong	5
+青岛科大	qing dao ke da	2
+青岛站	qing dao zhan	31
+青等省	qing deng sheng	1
+清定区	qing ding qu	1
+庆丰路	qing feng lu	0
+清丰县	qing feng xian	0
+轻工大学	qing gong da xue	4
+情归何处	qing gui he chu	3
+青函省	qing han sheng	3
+青禾馆	qing he guan	1
+清河镇	qing he zhen	0
+清湖	qing hu	9
+青剑湖	qing jian hu	0
+清姜河	qing jiang he	3
+清江路	qing jiang lu	0
+清江西路	qing jiang xi lu	0
+青莱二州	qing lai er zhou	1
+清莱府	qing lai fu	0
+清澜港	qing lan gang	4
+青莲镇	qing lian zhen	0
+庆菱路	qing ling lu	0
+清流县	qing liu xian	1
+擎龙旗	qing long qi	1
+青龙山地铁小镇	qing long shan di tie xiao zhen	0
+晴隆县	qing long xian	0
+清名桥	qing ming qiao	3
+青尼罗河	qing ni luo he	7
+青年公园	qing nian gong yuan	3
+清宁宫	qing ning gong	0
+青浦新城	qing pu xin cheng	5
+青三州	qing san zhou	1
+青山湖大道	qing shan hu da dao	0
+庆盛	qing sheng	7
+轻食区	qing shi qu	2
+清树湾	qing shu wan	0
+清水江路	qing shui jiang lu	0
+清水浦	qing shui pu	0
+清塘	qing tang	4
+青溪镇	qing xi zhen	0
+青阳县	qing yang xian	1
+青阳镇	qing yang zhen	1
+青衣楼	qing yi lou	0
+青鱼嘴	qing yu zui	0
+庆云寺	qing yun si	0
+青庄馆	qing zhuang guan	1
+穷处	qiong chu	1
+穷破区	qiong po qu	1
+邱隘东	qiu ai dong	0
+求处	qiu chu	1
+丘枫镇	qiu feng zhen	0
+邱桂港	qiu gui gang	1
+邱家湾	qiu jia wan	0
+秋津岛	qiu jin dao	1
+秋浦河路	qiu pu he lu	0
+秋水广场	qiu shui guang chang	3
+球窝处	qiu wo chu	3
+秋筱宫	qiu xiao gong	4
+秋仲伊宫	qiu zhong yi gong	1
+去晨岛	qu chen dao	2
+区处	qu chu	4
+趣处	qu chu	1
+曲阜路	qu fu lu	4
+区工会	qu gong hui	0
+区和区	qu he qu	4
+曲江池西	qu jiang chi xi	0
+去奎岛	qu kui dao	2
+取六县	qu liu xian	1
+曲逆县	qu ni xian	4
+去坡州	qu po zhou	1
+区七县	qu qi xian	1
+取水楼	qu shui lou	0
+曲塘镇	qu tang zhen	0
+曲周县	qu zhou xian	5
+区庄	qu zhuang	2
+圈处	quan chu	8
+全处	quan chu	2
+拳处	quan chu	1
+泉处	quan chu	1
+全风港	quan feng gang	1
+全公社	quan gong she	0
+泉吉乡	quan ji xiang	0
+权健队	quan jian dui	0
+全监区	quan jian qu	2
+权令岛	quan ling dao	1
+荃灣	quan wan	1
+荃灣西	quan wan xi	0
+权维处	quan wei chu	1
+全温区	quan wen qu	1
+全运路	quan yun lu	0
+全忠馆	quan zhong guan	1
+缺处	que chu	10
+缺碘区	que dian qu	1
+群处	qun chu	7
+裙处	qun chu	1
+群艺馆	qun yi guan	1
+燃卡区	ran ka qu	3
+然吾居乡	ran wu ju xiang	2
+燃犀处	ran xi chu	1
+然新省	ran xin sheng	1
+然中处	ran zhong chu	1
+让槙岛	rang dian dao	2
+绕板区	rao ban qu	1
+绕阳河	rao yang he	1
+饶乐府	rao yue fu	0
+热斑区	re ban qu	1
+热处	re chu	1
+热川馆	re chuan guan	1
+热萨乡	re sa xiang	1
+热效区	re xiao qu	2
+人比虚区	ren bi xu qu	1
+任邠州	ren bin zhou	1
+人处	ren chu	11
+任处	ren chu	1
+任登州	ren deng zhou	2
+仁多乡	ren duo xiang	4
+仁丰区	ren feng qu	1
+人工港	ren gong gang	1
+人归港	ren gui gang	1
+仁和路	ren he lu	3
+仁和镇	ren he zhen	1
+人杰湖公园	ren jie hu gong yuan	0
+任黎州	ren li zhou	1
+任吕州	ren lv zhou	2
+人民会堂	ren min hui tang	1
+人民南	ren min nan	0
+人民桥南	ren min qiao nan	0
+人魔岛	ren mo dao	1
+任汝处	ren ru chu	1
+任蜀州	ren shu zhou	2
+任渭州	ren wei zhou	1
+任筠州	ren yun zhou	1
+仁兆镇	ren zhao zhen	0
+仁智宫	ren zhi gong	2
+仍处	reng chu	25
+日本大学	ri ben da xue	0
+日本驻华使馆	ri ben zhu hua shi guan	2
+日处	ri chu	2
+日此馆	ri ci guan	1
+日多乡	ri duo xiang	2
+日首区	ri shou qu	1
+日瓦乡	ri wa xiang	2
+日新路	ri xin lu	0
+日真州	ri zhen zhou	1
+容安馆	rong an guan	10
+荣昌东街	rong chang dong jie	0
+荣昌校区	rong chang xiao qu	0
+荣成县	rong cheng xian	1
+荣河县	rong he xian	1
+榕江县	rong jiang xian	2
+荣康宫	rong kang gong	1
+融水苗族自治县	rong shui miao zu zi zhi xian	1
+绒辖乡	rong xia xiang	6
+荣巷	rong xiang	0
+容州镇	rong zhou zhen	0
+如处	ru chu	5
+入处	ru chu	4
+如川河	ru chuan he	1
+如槙岛	ru dian dao	1
+入二县	ru er xian	1
+如高省	ru gao sheng	1
+汝河路	ru he lu	0
+如决河	ru jue he	1
+汝拉州	ru la zhou	1
+如闽县	ru min xian	1
+如磨旗	ru mo qi	1
+汝宁州	ru ning zhou	1
+如牛岛	ru niu dao	1
+入散馆	ru san guan	1
+入寿宫	ru shou gong	2
+入乡随乡	ru xiang sui xiang	1
+如意坊	ru yi fang	1
+软处	ruan chu	3
+软件大道	ruan jian da dao	3
+瑞安街	rui an jie	0
+锐金旗	rui jin qi	10
+瑞景新苑	rui jing xin yuan	0
+润处	run chu	1
+弱处	ruo chu	13
+若处	ruo chu	1
+若干处	ruo gan chu	7
+若乃州	ruo nai zhou	1
+萨班河	sa ban he	2
+萨宾河	sa bin he	1
+萨尔河	sa er he	3
+萨尔区	sa er qu	8
+萨尔州	sa er zhou	6
+萨福克郡	sa fu ke jun	0
+萨勒河	sa lei he	1
+萨勒赫城	sa lei he cheng	8
+塞柏岛	sai bai dao	1
+赛博特恩	sai bo te en	0
+赛得港	sai de gang	1
+赛洛帝尔省	sai luo di er sheng	18
+塞纳省	sai na sheng	4
+塞语区	sai yu qu	5
+塞约河	sai yue he	1
+三叉街	san cha jie	0
+散处	san chu	13
+三店	san dian	7
+三墩	san dun	12
+三河场	san he chang	0
+三角埕	san jiao cheng	0
+三交镇	san jiao zhen	1
+三里庵	san li an	0
+三里坝	san li ba	0
+叁里河	san li he	1
+三里街	san li jie	0
+三林东	san lin dong	1
+三龙湾南海片区	san long wan nan hai pian qu	0
+三鲁公路	san lu gong lu	0
+三门路	san men lu	0
+三十埠	san shi bu	0
+三十三中	san shi san zhong	1
+三台子	san tai zi	0
+三瓦窑	san wa yao	0
+三溪	san xi	7
+三香广场	san xiang guang chang	0
+三爻	san yao	25
+三元坊	san yuan fang	1
+散州辖县	san zhou xia xian	1
+桑那州	sang na zhou	3
+桑普多利亚队	sang pu duo li ya dui	0
+桑田岛	sang tian dao	0
+色务乡	se wu xiang	1
+森和河	sen he he	1
+森提奈岛	sen ti nai dao	15
+森田甘路	sen tian gan lu	0
+森之宫	sen zhi gong	1
+森之洋馆	sen zhi yang guan	1
+沙巴岛	sha ba dao	0
+沙贝	sha bei	2
+沙冲路	sha chong lu	0
+沙村	sha cun	60
+杀方汉州	sha fang han zhou	2
+沙格港	sha ge gang	1
+沙沟村	sha gou cun	0
+沙河顶	sha he ding	1
+沙河高教园	sha he gao jiao yuan	6
+厦滘	sha jiao	0
+沙井镇	sha jing zhen	0
+沙口	sha kou	47
+沙六州	sha liu zhou	1
+沙默河	sha mo he	1
+沙摊馆	sha tan guan	1
+沙田圍	sha tian wei	0
+沙湾公园	sha wan gong yuan	1
+沙湾区	sha wan qu	2
+沙湾县	sha wan xian	1
+沙尾	sha wei	6
+沙窝李	sha wo li	0
+沙涌	sha yong	0
+沙园	sha yuan	0
+沙正街	sha zheng jie	1
+晒布	shai bu	16
+闪处	shan chu	3
+山处	shan chu	2
+山东站	shan dong zhan	0
+善各庄	shan ge zhuang	1
+善光寺	shan guang si	0
+山海城	shan hai cheng	0
+山和河	shan he he	5
+珊瑚公园	shan hu gong yuan	3
+山经河	shan jing he	1
+陕军州	shan jun zhou	1
+珊美	shan mei	0
+疝门处	shan men chu	1
+山丘区	shan qiu qu	0
+善射处	shan she chu	2
+山塘街	shan tang jie	13
+汕头经济特区	shan tou jing ji te qu	0
+汕头市公安局	shan tou shi gong an ju	0
+山西站	shan xi zhan	0
+善宇处	shan yu chu	1
+汕樟路	shan zhang lu	0
+上坝村	shang ba cun	0
+上不处	shang bu chu	1
+尚藏馆	shang cang guan	1
+尚处	shang chu	95
+上处	shang chu	5
+商处	shang chu	2
+上大路	shang da lu	10
+商鼎路	shang ding lu	0
+上海光大会展中心	shang hai guang da hui zhan zhong xin	1
+上海马戏城	shang hai ma xi cheng	0
+上海汽车城	shang hai qi che cheng	5
+上海赛车场	shang hai sai che chang	6
+上海市工商局	shang hai shi gong shang ju	2
+上海市人大常委会	shang hai shi ren da chang wei hui	0
+上海市政府	shang hai shi zheng fu	141
+上海市政协	shang hai shi zheng xie	2
+上環	shang huan	9
+上马墩	shang ma dun	0
+上码头	shang ma tou	0
+商丘县	shang qiu xian	1
+商丘站	shang qiu zhan	0
+上沙	shang sha	5
+商商宫	shang shang gong	1
+尚双塘	shang shuang tang	0
+上水径	shang shui jing	2
+商四州	shang si zhou	1
+上塘	shang tang	8
+上塘路	shang tang lu	1
+上塘镇	shang tang zhen	1
+上藤	shang teng	2
+上湾村	shang wan cun	0
+上湾路	shang wan lu	0
+上味馆	shang wei guan	1
+上无港	shang wu gang	1
+伤膝河	shang xi he	11
+尚贤河	shang xian he	1
+上新街	shang xin jie	20
+上兴镇	shang xing zhen	0
+尚勇乡	shang yong xiang	2
+上元县	shang yuan xian	3
+尚志县	shang zhi xian	1
+尚庄村	shang zhuang cun	0
+稍北处	shao bei chu	1
+邵伯镇	shao bo zhen	0
+稍处	shao chu	4
+少处	shao chu	3
+勺处	shao chu	2
+邵甸港	shao dian gang	1
+筲箕灣	shao ji wan	1
+烧融区	shao rong qu	1
+少数几处	shao shu ji chu	4
+设处	she chu	1
+设定区	she ding qu	0
+歙二州	she er zhou	1
+涉谷区	she gu qu	3
+设开州	she kai zhou	1
+社科部	she ke bu	0
+滠口新城	she kou xin cheng	0
+摄六宫	she liu gong	7
+设六宫	she liu gong	1
+射龙旗	she long qi	1
+射吾宫	she wu gong	2
+身安处	shen an chu	1
+伸处	shen chu	2
+甚处	shen chu	1
+神从河	shen cong he	1
+沈杜公路	shen du gong lu	1
+身毒河	shen du he	1
+什干河	shen gan he	0
+神岗	shen gang	0
+神和宫	shen he gong	2
+深惠路	shen hui lu	0
+申活馆	shen huo guan	2
+沈健州	shen jian zhou	1
+神津岛	shen jin dao	5
+深康	shen kang	2
+神坑区	shen keng qu	1
+深乐区	shen le qu	1
+沈辽路	shen liao lu	0
+神耐川县	shen nai chuan xian	1
+沈桥	shen qiao	0
+什刹海	shen sha hai	101
+深山区	shen shan qu	2
+神头岭	shen tou ling	0
+深湾	shen wan	2
+申鑫队	shen xin dui	0
+深雪区	shen xue qu	1
+莘元馆	shen yuan guan	3
+深云	shen yun	0
+神葬处	shen zang chu	2
+深圳北站	shen zhen bei zhan	29
+深圳湾公园	shen zhen wan gong yuan	29
+神舟大道	shen zhou da dao	0
+省不省	sheng bu sheng	20
+生处	sheng chu	9
+胜处	sheng chu	2
+盛处	sheng chu	1
+省冬省	sheng dong sheng	1
+胜二州	sheng er zhou	1
+圣菲省	sheng fei sheng	1
+盛冈	sheng gang	0
+省高省	sheng gao sheng	1
+升恭州	sheng gong zhou	1
+圣赫拿岛	sheng he na dao	1
+圣勒拿岛	sheng lei na dao	1
+盛莫路	sheng mo lu	0
+盛盘区	sheng pan qu	2
+省水省	sheng shui sheng	4
+胜太路	sheng tai lu	0
+胜太西路	sheng tai xi lu	0
+升仙湖	sheng xian hu	0
+胜州二州	sheng zhou er zhou	1
+十八里河	shi ba li he	0
+石宝镇	shi bao zhen	0
+适悖区	shi bei qu	1
+世博大道	shi bo da dao	4
+世博会博物馆	shi bo hui bo wu guan	2
+石埠	shi bu	5
+逝不古处	shi bu gu chu	1
+室处	shi chu	5
+失处	shi chu	3
+事处	shi chu	2
+时处	shi chu	2
+世处	shi chu	1
+师大南路	shi da nan lu	1
+辻的馆	shi de guan	1
+是槙岛	shi dian dao	23
+适碘区	shi dian qu	1
+是鹅岛	shi e dao	3
+十二队	shi er dui	0
+市二宫	shi er gong	1
+十二里	shi er li	0
+十二团	shi er tuan	0
+时方省	shi fang sheng	1
+市府广场	shi fu guang chang	2
+石佛镇	shi fu zhen	0
+施岗	shi gang	0
+湿骨林	shi gu lin	0
+时光街	shi guang jie	0
+市光路	shi guang lu	0
+实濠州	shi hao zhou	1
+市和州	shi he zhou	2
+石荷州	shi he zhou	2
+石湖东路	shi hu dong lu	0
+石湖莫舍	shi hu mo she	0
+时会省	shi hui sheng	1
+世纪大厦	shi ji da sha	0
+世纪莲	shi ji lian	3
+市级行政中心清风	shi ji xing zheng zhong xin qing feng	0
+石家街	shi jia jie	0
+石家庄东站	shi jia zhuang dong zhan	0
+石家庄站	shi jia zhuang zhan	5
+市建局	shi jian ju	0
+石湫	shi jiao	0
+拾角馆	shi jiao guan	1
+视近区	shi jin qu	2
+石井坡	shi jing po	2
+十九局	shi jiu ju	1
+石咀	shi ju	2
+识君处	shi jun chu	1
+食辣区	shi la qu	4
+嗜辣区	shi la qu	1
+石老人浴场	shi lao ren yu chang	1
+石勒喀河	shi lei ka he	1
+十里庙	shi li miao	0
+十里坪	shi li ping	0
+是丽娃河	shi li wa he	1
+使亮区	shi liang qu	1
+石梁镇	shi liang zhen	0
+是麟州	shi lin zhou	6
+时麟州	shi lin zhou	1
+十陵	shi ling	3
+师灵乡	shi ling xiang	1
+食六县	shi liu xian	1
+石榴庄	shi liu zhuang	0
+石龙路	shi long lu	0
+石碌镇	shi lu zhen	0
+时潞州	shi lu zhou	1
+石門	shi men	3
+石门洞	shi men dong	0
+市民之家	shi min zhi jia	2
+石牌桥	shi pai qiao	12
+石浦港	shi pu gang	6
+石碁	shi qi	1
+石碶	shi qi	0
+石碛河	shi qi he	0
+十七路	shi qi lu	0
+市桥	shi qiao	4
+施仁处	shi ren chu	1
+拾人馆	shi ren guan	2
+试任馆	shi ren guan	1
+世荣路	shi rong lu	0
+十三号街	shi san hao jie	0
+十三陵景区	shi san ling jing qu	2
+时属岚州	shi shu lan zhou	1
+石寺河	shi si he	9
+食四县	shi si xian	1
+市体育中心	shi ti yu zhong xin	0
+石铜路	shi tong lu	0
+史图馆	shi tu guan	41
+石湾镇	shi wan zhen	0
+石溪	shi xi	74
+石溪村	shi xi cun	0
+是息州	shi xi zhou	1
+石硤尾	shi xia wei	3
+湿陷区	shi xian qu	1
+市消委会	shi xiao wei hui	0
+市屑县	shi xie xian	1
+释压区	shi ya qu	2
+石杨路	shi yang lu	0
+十一经路	shi yi jing lu	0
+试饮区	shi yin qu	1
+实游处	shi you chu	3
+石油路	shi you lu	2
+视远区	shi yuan qu	2
+适栽区	shi zai qu	1
+市中医医院	shi zhong yi yi yuan	0
+石柱岭	shi zhu ling	0
+事诸旗	shi zhu qi	1
+狮子坪	shi zi ping	1
+石子塘	shi zi tang	0
+市总省	shi zong sheng	1
+师宗县	shi zong xian	1
+施宗州	shi zong zhou	1
+守半区	shou ban qu	4
+寿昌镇	shou chang zhen	0
+受城岛	shou cheng dao	1
+首处	shou chu	3
+兽处	shou chu	2
+收处	shou chu	1
+受赐宫	shou ci gong	1
+受钉处	shou ding chu	1
+首都区	shou du qu	3
+受二县	shou er xian	1
+受光区	shou guang qu	2
+手和宫	shou he gong	1
+收会州	shou hui zhou	1
+寿井区	shou jing qu	1
+受拉区	shou la qu	4
+寿宁县	shou ning xian	3
+受术区	shou shu qu	1
+首味岛	shou wei dao	1
+寿禧宫	shou xi gong	5
+寿燕处	shou yan chu	1
+首义路	shou yi lu	0
+寿张县	shou zhang xian	5
+手作区	shou zuo qu	1
+鼠白胜处	shu bai sheng chu	1
+庶常馆	shu chang guan	1
+舒城县	shu cheng xian	0
+数处	shu chu	14
+疏处	shu chu	2
+叔处	shu chu	1
+书处	shu chu	0
+属柜县	shu gui xian	1
+舒门州	shu men zhou	1
+属绵州	shu mian zhou	1
+舒诺州	shu nuo zhou	1
+蜀山西	shu shan xi	1
+属松州	shu song zhou	1
+属薪州	shu xin zhou	1
+树一旗	shu yi qi	2
+刷术区	shua shu qu	1
+刷酸处	shua suan chu	2
+帅字旗	shuai zi qi	3
+双碑	shuang bei	2
+双博馆	shuang bo guan	2
+双处	shuang chu	3
+爽处	shuang chu	1
+双店路	shuang dian lu	0
+双丰	shuang feng	1
+双凤桥	shuang feng qiao	0
+双峰县	shuang feng xian	2
+双岗	shuang gang	3
+双港镇	shuang gang zhen	0
+双狗省	shuang gou sheng	1
+双桂堂	shuang gui tang	0
+双合	shuang he	10
+双湖大道	shuang hu da dao	0
+双流广场	shuang liu guang chang	0
+双流西站	shuang liu xi zhan	0
+双垅	shuang long	0
+双龙大道	shuang long da dao	0
+双桥镇	shuang qiao zhen	0
+双塘镇	shuang tang zhen	0
+双湾镇	shuang wan zhen	0
+双籼区	shuang xian qu	2
+双寨	shuang zhai	0
+双占区	shuang zhan qu	1
+双珠路	shuang zhu lu	0
+水保局	shui bao ju	0
+水产路	shui chan lu	1
+水城路	shui cheng lu	0
+水澄桥	shui cheng qiao	0
+水处	shui chu	5
+睡处	shui chu	2
+税处	shui chu	1
+水春河	shui chun he	7
+水耕区	shui geng qu	1
+水和岛	shui he dao	1
+水和河	shui he he	1
+水吉镇	shui ji zhen	0
+水警区	shui jing qu	0
+水茜乡	shui qian xiang	2
+水穷处	shui qiong chu	3
+水上公园东路	shui shang gong yuan dong lu	0
+水冶镇	shui ye zhen	0
+水之七岛	shui zhi qi dao	6
+水枝区	shui zhi qu	1
+水佐港	shui zuo gang	1
+顺驰桥	shun chi qiao	0
+舜华路	shun hua lu	0
+顺岚河	shun lan he	1
+顺政县	shun zheng xian	2
+说处	shuo chu	1
+说槙岛	shuo dian dao	1
+说浦岛	shuo pu dao	1
+朔四州	shuo si zhou	5
+斯奥区	si ao qu	1
+斯贝河	si bei he	1
+丝处	si chu	1
+思处	si chu	1
+斯处	si chu	1
+死处	si chu	0
+四川师大	si chuan shi da	3
+司等六州	si deng liu zhou	1
+思等州	si deng zhou	1
+四号街	si hao jie	3
+四河	si he	4
+寺家河	si jia he	1
+司家营	si jia ying	0
+斯卡易岛	si ka yi dao	1
+斯克省	si ke sheng	1
+斯克州	si ke zhou	1
+斯里巴加湾市	si li ba jia wan shi	0
+思茅地区	si mao di qu	1
+斯莫尔尼宫	si mo er ni gong	13
+汜水镇	si shui zhen	1
+寺湾镇	si wan zhen	0
+斯旺岛	si wang dao	1
+泗溪镇	si xi zhen	0
+四新大道	si xin da dao	0
+思源路	si yuan lu	0
+松白路	song bai lu	0
+淞滨路	song bin lu	0
+淞发路	song fa lu	0
+宋府州	song fu zhou	1
+宋家岗	song jia gang	0
+松江大学城	song jiang da xue cheng	55
+松江路	song jiang lu	0
+松江南站	song jiang nan zhan	5
+松江体育中心	song jiang ti yu zhong xin	1
+松江新城	song jiang xin cheng	10
+松陵大道	song ling da dao	0
+宋吕岛	song lv dao	2
+送容州	song rong zhou	1
+送舒州	song shu zhou	1
+松涛街	song tao jie	0
+宋园路	song yuan lu	2
+俗处	su chu	1
+粟处	su chu	0
+苏锦	su jin	4
+苏拉河	su la he	1
+诉蓝港	su lan gang	1
+苏联地区	su lian di qu	3
+苏卢	su lu	1
+涑水河	su shui he	1
+苏特罗浴场	su te luo yu chang	0
+苏元	su yuan	23
+粟之宫	su zhi gong	1
+苏州火车站	su zhou huo che zhan	3
+苏州湾北	su zhou wan bei	0
+苏州湾东	su zhou wan dong	0
+算处	suan chu	0
+绥安镇	sui an zhen	0
+隋昌县	sui chang xian	1
+虽处	sui chu	13
+虽略处	sui lve chu	2
+虽尚处	sui shang chu	1
+孙河	sun he	13
+孙连乡	sun lian xiang	1
+孙统区	sun tong qu	1
+孙武纪念园	sun wu ji nian yuan	0
+孙吴县	sun wu xian	1
+索恩河	suo en he	3
+索科维亚	suo ke wei ya	0
+梭罗河	suo luo he	4
+索纳岛	suo na dao	26
+索诺拉州	suo nuo la zhou	1
+索日河	suo ri he	1
+索瑟姆岛	suo se mu dao	8
+索维岛	suo wei dao	1
+塔埃岛	ta ai dao	1
+塔川村	ta chuan cun	0
+塔河湾	ta he wan	0
+塔拉瓦岛	ta la wa dao	2
+塔力区	ta li qu	1
+塔姆布勒岭	ta mu bu le ling	0
+塔斯马尼亚州	ta si ma ni ya zhou	0
+它友区	ta you qu	1
+塔园路	ta yuan lu	0
+沓中	ta zhong	0
+塔州州	ta zhou zhou	1
+塔兹河	ta zi he	1
+塔子湖	ta zi hu	1
+塔子山公园	ta zi shan gong yuan	0
+太白南路	tai bai nan lu	2
+台处	tai chu	1
+泰达	tai da	90
+泰二州	tai er zhou	1
+台儿庄路	tai er zhuang lu	1
+泰冯路	tai feng lu	0
+太和	tai he	0
+太和村	tai he cun	0
+太和宫	tai he gong	1
+太和门	tai he men	15
+台和区	tai he qu	1
+泰和县	tai he xian	3
+太湖广场	tai hu guang chang	0
+太湖路	tai hu lu	1
+胎肩处	tai jian chu	1
+台柳路	tai liu lu	0
+态浓娃馆	tai nong wa guan	1
+太平冲	tai ping chong	0
+太平角公园	tai ping jiao gong yuan	2
+太平乡	tai ping xiang	0
+泰顺县	tai shun xian	1
+台湾海基会	tai wan hai ji hui	0
+太行军区	tai xing jun qu	1
+太阳山	tai yang shan	0
+太榆路	tai yu lu	1
+谈渡桥	tan du qiao	0
+谈固	tan gu	0
+潭门港	tan men gang	1
+潭头镇	tan tou zhen	0
+坦尾	tan wei	1
+谭鑫培公园	tan xin pei gong yuan	2
+探沂镇	tan yi zhen	0
+倘把槙岛	tang ba dian dao	1
+汤博区	tang bo qu	1
+汤丹镇	tang dan zhen	0
+汤都区	tang dou qu	2
+唐都区	tang dou qu	1
+唐官屯	tang guan tun	0
+唐浩州	tang hao zhou	1
+塘红乡	tang hong xiang	10
+棠湖	tang hu	0
+唐家墩	tang jia dun	1
+唐家沱	tang jia tuo	0
+唐家院子	tang jia yuan zi	1
+塘坑	tang keng	3
+唐徕渠	tang lai qu	0
+塘朗	tang lang	9
+唐潞州	tang lu zhou	1
+塘桥镇	tang qiao zhen	1
+唐人馆	tang ren guan	1
+唐山站	tang shan zhan	0
+唐舒州	tang shu zhou	1
+唐四州	tang si zhou	1
+汤塘镇	tang tang zhen	0
+塘铁桥	tang tie qiao	0
+唐吐邠州	tang tu bin zhou	1
+塘尾	tang wei	0
+塘西河公园	tang xi he gong yuan	0
+汤溪镇	tang xi zhen	0
+唐峪河	tang yu he	2
+汤泽馆	tang ze guan	2
+唐镇	tang zhen	11
+塘子巷	tang zi xiang	0
+桃川宫	tao chuan gong	1
+洮等州	tao deng zhou	1
+陶家岭	tao jia ling	0
+陶家镇	tao jia zhen	0
+桃江县	tao jiang xian	17
+桃浦新村	tao pu xin cun	0
+桃浦镇	tao pu zhen	0
+讨三州	tao san zhou	1
+桃州镇	tao zhou zhen	0
+特呈岛	te cheng dao	0
+特兰宫	te lan gong	2
+特立尼达岛	te li ni da dao	3
+特内里费岛	te nei li fei dao	0
+特派团	te pai tuan	0
+特茹河	te ru he	5
+特什河	te shen he	1
+特侦组	te zhen zu	0
+疼处	teng chu	4
+藤井省	teng jing sheng	3
+滕头馆	teng tou guan	1
+藤纹旗	teng wen qi	2
+藤香馆	teng xiang guan	1
+藤州镇	teng zhou zhen	0
+滕子岗	teng zi gang	0
+体处	ti chu	1
+梯处	ti chu	1
+提副县	ti fu xian	2
+提洛岛	ti luo dao	8
+提奈岛	ti nai dao	0
+体育公园	ti yu gong yuan	26
+体育中心南	ti yu zhong xin nan	0
+题战岛	ti zhan dao	1
+蹄踵处	ti zhong chu	1
+田安路	tian an lu	0
+天安门国旗护卫队	tian an men guo qi hu wei dui	0
+田坝村	tian ba cun	0
+天八宫	tian ba gong	1
+田贝	tian bei	1
+天处	tian chu	5
+甜处	tian chu	1
+田村	tian cun	104
+天斗宫	tian dou gong	1
+天鹅荡路	tian e dang lu	0
+天鹅洲	tian e zhou	2
+天福宫	tian fu gong	2
+天府公园	tian fu gong yuan	3
+天府三街	tian fu san jie	18
+天府五街	tian fu wu jie	0
+天汉州	tian han zhou	1
+田虎处	tian hu chu	1
+天津警备区	tian jin jing bei qu	0
+天津桥	tian jin qiao	2
+天井关	tian jing guan	0
+田林县	tian lin xian	2
+天隆寺	tian long si	0
+天龙镇	tian long zhen	0
+天露山	tian lu shan	0
+天穆镇	tian mu zhen	0
+天平架	tian ping jia	0
+天然港	tian ran gang	1
+天寿路	tian shou lu	0
+天术区	tian shu qu	2
+天水路	tian shui lu	2
+天水圍	tian shui wei	0
+天泰路	tian tai lu	0
+天堂堡	tian tang bao	0
+田庭港	tian ting gang	1
+天潼路	tian tong lu	0
+天通苑南	tian tong yuan nan	0
+天拖	tian tuo	0
+田湾村	tian wan cun	0
+天兴州	tian xing zhou	1
+田艳处	tian yan chu	0
+天印大道	tian yin da dao	0
+天元西路	tian yuan xi lu	0
+天柱路	tian zhu lu	0
+条处	tiao chu	2
+挑处	tiao chu	1
+跳处	tiao chu	1
+铁东路	tie dong lu	0
+铁佛镇	tie fu zhen	0
+铁力路	tie li lu	0
+铁炉	tie lu	18
+铁钱区	tie qian qu	1
+铁西广场	tie xi guang chang	0
+铁心桥	tie xin qiao	1
+停车处	ting che chu	4
+亭洪路	ting hong lu	0
+停货港	ting huo gang	1
+停云馆	ting yun guan	1
+同安路	tong an lu	1
+通安镇	tong an zhen	0
+同半区	tong ban qu	2
+通博河	tong bo he	1
+通产省	tong chan sheng	18
+通处	tong chu	2
+同谷县	tong gu xian	4
+通海县	tong hai xian	1
+同和	tong he	0
+通化门	tong hua men	7
+同济路	tong ji lu	0
+同济南路	tong ji nan lu	0
+通济堰	tong ji yan	0
+童家院子	tong jia yuan zi	0
+同江路	tong jiang lu	0
+桐泾北路	tong jing bei lu	0
+桐泾公园	tong jing gong yuan	0
+统景镇	tong jing zhen	0
+铜梁县	tong liang xian	1
+銅鑼灣	tong luo wan	6
+通世泰	tong shi tai	0
+童书区	tong shu qu	6
+通死馆	tong si guan	1
+通泰路	tong tai lu	0
+同天区	tong tian qu	3
+统万城	tong wan cheng	20
+通新岭	tong xin ling	0
+通讯处	tong xun chu	1
+铜冶镇	tong ye zhen	8
+铜元局	tong yuan ju	2
+同中省	tong zhong sheng	1
+通州北关	tong zhou bei guan	1
+头处	tou chu	25
+头道街	tou dao jie	2
+头门港	tou men gang	0
+头塘	tou tang	0
+头田岛	tou tian dao	3
+投资区	tou zi qu	0
+土阿区	tu a qu	3
+突处	tu chu	5
+凸处	tu chu	3
+土处	tu chu	2
+图处	tu chu	0
+屠甸镇	tu dian zhen	0
+图杜岛	tu du dao	10
+涂家冲	tu jia chong	0
+土剌河	tu la he	19
+吐鲁番地区	tu lu fan di qu	3
+吐鲁沟	tu lu gou	0
+土默特右旗	tu mo te you qi	3
+突泉县	tu quan xian	1
+涂山	tu shan	57
+屠潭州	tu tan zhou	1
+兔窝区	tu wo qu	2
+土沃乡	tu wo xiang	1
+徒限处	tu xian chu	1
+土崖处	tu ya chu	1
+土字区	tu zi qu	1
+团结桥	tuan jie qiao	0
+团结圩	tuan jie wei	0
+团结新区	tuan jie xin qu	0
+团票区	tuan piao qu	1
+团一大广场	tuan yi da guang chang	0
+颓不泡馆	tui bu pao guan	1
+退处	tui chu	2
+推坎宫	tui kan gong	1
+屯处	tun chu	1
+屯佃	tun dian	0
+屯军处	tun jun chu	1
+屯門	tun men	0
+吞四州	tun si zhou	1
+屯阳乡	tun yang xiang	1
+屯字镇	tun zi zhen	70
+托博尔河	tuo bo er he	1
+托处	tuo chu	1
+脱处	tuo chu	1
+拓东体育馆	tuo dong ti yu guan	0
+驼峰街	tuo feng jie	0
+沱江镇	tuo jiang zhen	0
+托里县	tuo li xian	1
+托洛缪岛	tuo luo mou dao	1
+托什干河	tuo shen gan he	3
+托素湖	tuo su hu	0
+陀陀河	tuo tuo he	2
+洼处	wa chu	1
+瓦店镇	wa dian zhen	0
+瓦尔河	wa er he	1
+哇尔玛乡	wa er ma xiang	1
+瓦罕河	wa han he	4
+歪处	wai chu	4
+外处	wai chu	0
+外冈镇	wai gang zhen	0
+外高桥保税区北	wai gao qiao bao shui qu bei	0
+外高桥保税区南	wai gao qiao bao shui qu nan	0
+外上区	wai shang qu	1
+外十县	wai shi xian	2
+外滩大桥	wai tan da qiao	0
+外弯处	wai wan chu	1
+外院附中	wai yuan fu zhong	0
+弯处	wan chu	7
+万处	wan chu	3
+完处	wan chu	1
+玩处	wan chu	1
+腕处	wan chu	1
+万达城	wan da cheng	31
+玩多省	wan duo sheng	1
+万福街	wan fu jie	0
+湾家	wan jia	6
+万家丽广场	wan jia li guang chang	2
+玩卡坦岛	wan ka tan dao	3
+完蓝区	wan lan qu	5
+万年埠	wan nian bu	0
+万年场	wan nian chang	0
+万年泉路	wan nian quan lu	0
+湾厦	wan sha	5
+万盛	wan sheng	32
+弯尾处	wan wei chu	1
+弯心处	wan xin chu	12
+琬琰宫	wan yan gong	1
+万源街	wan yuan jie	0
+灣仔	wan zai	15
+湾仔区	wan zai qu	4
+望城坡	wang cheng po	0
+望城县	wang cheng xian	1
+王处	wang chu	11
+网处	wang chu	3
+往处	wang chu	1
+望春桥	wang chun qiao	0
+旺村	wang cun	0
+王大旗	wang da qi	2
+望德堂	wang de tang	0
+望夫处	wang fu chu	1
+王岗	wang gang	9
+王岗镇	wang gang zhen	0
+往归处	wang gui chu	1
+望湖城	wang hu cheng	0
+汪家墩	wang jia dun	0
+王家墩东	wang jia dun dong	1
+望建河	wang jian he	5
+旺角東	wang jiao dong	0
+望京东	wang jing dong	0
+望京南	wang jing nan	0
+望京西	wang jing xi	2
+王陵区	wang ling qu	20
+往美州	wang mei zhou	1
+往门处	wang men chu	1
+王孟乡	wang meng xiang	1
+望谟县	wang mo xian	1
+王其省	wang qi sheng	1
+汪清县	wang qing xian	2
+王瑞河	wang rui he	1
+往寿禧宫	wang shou xi gong	3
+王蜀宫	wang shu gong	2
+往术区	wang shu qu	1
+往细处	wang xi chu	2
+望夷宫	wang yi gong	3
+望虞河	wang yu he	0
+望园路	wang yuan lu	0
+望月湖	wang yue hu	0
+王寨村	wang zhai cun	0
+王佐乡	wang zuo xiang	1
+未安处	wei an chu	1
+魏博六州	wei bo liu zhou	2
+为布宫	wei bu gong	1
+魏昌县	wei chang xian	3
+尾处	wei chu	8
+微处	wei chu	2
+未处	wei chu	1
+桅处	wei chu	1
+渭等州	wei deng zhou	8
+卫等州	wei deng zhou	1
+微电园	wei dian yuan	0
+维丁港	wei ding gang	1
+卫东	wei dong	48
+魏冬河	wei dong he	15
+为鹅县	wei e xian	1
+维尔岛	wei er dao	5
+维尔港	wei er gang	0
+危防处	wei fang chu	1
+卫光街	wei guang jie	0
+威海港	wei hai gang	0
+卫荷区	wei he qu	1
+伪皇宫	wei huang gong	2
+维拉港	wei la gang	0
+韦拉克鲁斯州	wei la ke lu si zhou	1
+未来三路	wei lai san lu	0
+未来一路	wei lai yi lu	0
+为麟州	wei lin zhou	4
+韦柳港	wei liu gang	1
+为六州	wei liu zhou	1
+围潞州	wei lu zhou	1
+威伦省	wei lun sheng	1
+威茂州	wei mao zhou	1
+卫明街	wei ming jie	0
+为摩岛	wei mo dao	1
+威木省	wei mu sheng	2
+微纳处	wei na chu	1
+维纳河	wei na he	3
+为暖区	wei nuan qu	1
+苇帕乡	wei pa xiang	2
+惟清区	wei qing qu	1
+韦曲南	wei qu nan	7
+巍山县	wei shan xian	2
+卫生镇	wei sheng zhen	0
+为十州	wei shi zhou	2
+微斯处	wei si chu	1
+渭塘镇	wei tang zhen	0
+维提岛	wei ti dao	1
+围涂州	wei tu zhou	1
+危危岛	wei wei dao	6
+为卫州	wei wei zhou	2
+威悉河	wei xi he	7
+威希河	wei xi he	4
+未晓处	wei xiao chu	1
+威辛港	wei xin gang	1
+卫星路	wei xing lu	0
+围盐州	wei yan zhou	4
+为央馆	wei yang guan	1
+为阳区	wei yang qu	2
+纬一街	wei yi jie	2
+卫运河	wei yun he	5
+魏占区	wei zhan qu	1
+渭州	wei zhou	0
+魏庄村	wei zhuang cun	0
+魏字旗	wei zi qi	1
+温杯区	wen bei qu	4
+文冲	wen chong	0
+文工队	wen gong dui	0
+文广局	wen guang ju	0
+文海南路	wen hai nan lu	6
+文化博览中心	wen hua bo lan zhong xin	0
+文化艺术中心	wen hua yi shu zhong xin	29
+文江县	wen jiang xian	1
+温江县	wen jiang xian	1
+文锦	wen jin	13
+文景路	wen jing lu	1
+文井路	wen jing lu	0
+问礼处	wen li chu	1
+温陵路	wen ling lu	0
+温岭县	wen ling xian	1
+文明区	wen ming qu	27
+温泉东	wen quan dong	0
+文溪路	wen xi lu	0
+温阳路	wen yang lu	0
+文瀛区	wen ying qu	2
+闻邕州	wen yong zhou	1
+文脏区	wen zang qu	1
+文泽路	wen ze lu	1
+温庄村	wen zhuang cun	0
+纹状区	wen zhuang qu	1
+瓮安县	weng an xian	0
+翁处	weng chu	2
+翁丁村	weng ding cun	0
+翁梅	weng mei	0
+沃巴什河	wo ba shen he	2
+窝处	wo chu	11
+卧处	wo chu	1
+沃尔特河	wo er te he	1
+我归处	wo gui chu	1
+卧龙湖	wo long hu	0
+沃罗涅什	wo luo nie shen	6
+我田州	wo tian zhou	2
+涡心处	wo xin chu	2
+邬隘	wu ai	0
+五爱广场	wu ai guang chang	0
+无安处	wu an chu	2
+五宝镇	wu bao zhen	0
+无冰区	wu bing qu	1
+无藏处	wu cang chu	3
+污处	wu chu	9
+误处	wu chu	3
+悟处	wu chu	2
+吴处	wu chu	1
+戊处	wu chu	1
+务处	wu chu	0
+物打区	wu da qu	1
+乌甸县	wu dian xian	1
+无冬处	wu dong chu	1
+物贩区	wu fan qu	1
+五福堂	wu fu tang	1
+乌格港	wu ge gang	1
+五根松	wu gen song	0
+武公岛	wu gong dao	1
+武汉东湖开发区	wu han dong hu kai fa qu	4
+武汉火车站	wu han huo che zhan	7
+武汉路	wu han lu	3
+武汉商务区	wu han shang wu qu	0
+五和	wu he	0
+武侯大道	wu hou da dao	2
+吴侯街	wu hou jie	2
+武侯立交	wu hou li jiao	2
+武湖	wu hu	0
+乌浒河	wu hu he	2
+五环大道	wu huan da dao	0
+乌加河	wu jia he	7
+吴家窑	wu jia yao	0
+吴家镇	wu jia zhen	0
+婺江路	wu jiang lu	1
+吴江汽车站	wu jiang qi che zhan	0
+吴江人民广场	wu jiang ren min guang chang	0
+屋脚处	wu jiao chu	1
+乌介河	wu jie he	1
+物久岛	wu jiu dao	1
+乌拉尔军区	wu la er jun qu	1
+乌兰察布草原	wu lan cha bu cao yuan	2
+五里冲	wu li chong	0
+武里河	wu li he	1
+武里区	wu li qu	1
+五里镇	wu li zhen	1
+五莲路	wu lian lu	0
+武烈河	wu lie he	0
+无猫区	wu mao qu	3
+雾门处	wu men chu	1
+吴灭州	wu mie zhou	1
+乌敏岛	wu min dao	3
+无匿处	wu ni chu	1
+五女山	wu nv shan	4
+物起念处	wu qi nian chu	1
+乌恰县	wu qia xian	1
+无曲处	wu qu chu	7
+无入馆	wu ru guan	1
+五山	wu shan	46
+武山县	wu shan xian	2
+五山站	wu shan zhan	0
+雾蜃岛	wu shen dao	1
+乌什县	wu shen xian	2
+武生院	wu sheng yuan	0
+乌石浦	wu shi pu	0
+吴树旗	wu shu qi	1
+乌苏镇	wu su zhen	0
+五塘广场	wu tang guang chang	0
+梧亭区	wu ting qu	1
+梧桐街	wu tong jie	1
+无铜区	wu tong qu	2
+梧桐镇	wu tong zhen	0
+武威路	wu wei lu	0
+无溪处	wu xi chu	1
+无细处	wu xi chu	1
+无锡东站	wu xi dong zhan	1
+无锡火车站	wu xi huo che zhan	1
+烏溪沙	wu xi sha	0
+巫溪县	wu xi xian	1
+五乡	wu xiang	15
+五羊邨	wu yang cun	0
+武阳镇	wu yang zhen	0
+五一公园	wu yi gong yuan	0
+乌裕尔河	wu yu er he	3
+乌赞河	wu zan he	1
+吴占区	wu zhan qu	1
+五洲大道	wu zhou da dao	1
+无著处	wu zhu chu	2
+务庄	wu zhuang	0
+吴庄村	wu zhuang cun	0
+物资学院路	wu zi xue yuan lu	0
+五祖寺	wu zu si	0
+西安科技大学	xi an ke ji da xue	21
+西安桥	xi an qiao	0
+锡北运河	xi bei yun he	0
+西表岛	xi biao dao	4
+细表区	xi biao qu	2
+西博城	xi bo cheng	4
+西部汽车站	xi bu qi che zhan	0
+西场	xi chang	0
+锡澄路	xi cheng lu	0
+西畴县	xi chou xian	1
+细处	xi chu	36
+稀处	xi chu	1
+铣处	xi chu	1
+系代处	xi dai chu	1
+西岱岛	xi dai dao	2
+西德维纳河	xi de wei na he	2
+西洱河	xi er he	4
+息二县	xi er xian	2
+西二州	xi er zhou	2
+西丰县	xi feng xian	1
+西岗桦墅	xi gang hua shu	0
+西湖文化广场	xi hu wen hua guang chang	4
+西环城路	xi huan cheng lu	0
+西簧乡	xi huang xiang	0
+西津	xi jin	2
+西尽河	xi jin he	1
+西京道	xi jing dao	0
+西局	xi ju	1
+西兰岛	xi lan dao	7
+昔兰尼加	xi lan ni jia	0
+西塱	xi lang	0
+西丽	xi li	38
+西丽站	xi li zhan	0
+西凉州	xi liang zhou	5
+西陵长江大桥	xi ling chang jiang da qiao	1
+西流湖	xi liu hu	2
+西路南	xi lu nan	2
+西敏宫	xi min gong	1
+系膜区	xi mo qu	1
+溪木镇	xi mu zhen	92
+西南楼	xi nan lou	0
+西南乡	xi nan xiang	1
+吸能区	xi neng qu	16
+袭破朗州	xi po lang zhou	1
+西普莱岛	xi pu lai dao	1
+西七里塘	xi qi li tang	0
+熙仁医院	xi ren yi yuan	0
+西三教	xi san jiao	0
+西山公园	xi shan gong yuan	3
+西什库	xi shi ku	0
+西水坡	xi shui po	38
+洗簌区	xi su qu	1
+西苔岛	xi tai dao	1
+西土城	xi tu cheng	8
+西灣河	xi wan he	0
+西翁岛	xi weng dao	1
+西五路	xi wu lu	0
+西乌珠穆沁旗	xi wu zhu mu qin qi	1
+西乡	xi xiang	99
+西乡塘客运站	xi xiang tang ke yun zhan	0
+西小口	xi xiao kou	3
+西盐州	xi yan zhou	3
+西營盤	xi ying pan	0
+西营镇	xi ying zhen	0
+西月岛	xi yue dao	1
+西藏北路	xi zang bei lu	1
+西藏昌都地区	xi zang chang dou di qu	2
+西站南广场	xi zhan nan guang chang	1
+西占区	xi zhan qu	7
+西漳	xi zhang	0
+汐之宫	xi zhi gong	1
+西枝江	xi zhi jiang	0
+西庄村	xi zhuang cun	0
+下坝村	xia ba cun	0
+下八河	xia ba he	1
+瞎蹦区	xia beng qu	1
+下鹅岛	xia e dao	1
+霞谷县	xia gu xian	1
+下加利福尼亚州	xia jia li fu ni ya zhou	1
+下京区	xia jing qu	2
+下蓝区	xia lan qu	2
+夏良	xia liang	0
+虾龙圩	xia long wei	0
+下马坊	xia ma fang	14
+下麦西	xia mai xi	0
+下梅村	xia mei cun	0
+霞美镇	xia mei zhen	0
+峡门河	xia men he	1
+夏暮岛	xia mu dao	19
+夏幕岛	xia mu dao	2
+下南路	xia nan lu	0
+下南旗	xia nan qi	1
+霞浦	xia pu	33
+下萨州	xia sa zhou	1
+下沙	xia sha	126
+下沙江滨	xia sha jiang bin	7
+下沙西	xia sha xi	0
+下水径	xia shui jing	0
+下塘镇	xia tang zhen	0
+下町区	xia ting qu	2
+下凸处	xia tu chu	1
+下湾村	xia wan cun	0
+夏悠宫	xia you gong	2
+夏园	xia yuan	1
+下寨村	xia zhai cun	0
+夏州城	xia zhou cheng	36
+下著处	xia zhu chu	1
+虾子镇	xia zi zhen	6
+县比乡	xian bi xiang	1
+县承处	xian cheng chu	1
+闲处	xian chu	14
+线处	xian chu	12
+现处	xian chu	11
+先处	xian chu	10
+显处	xian chu	2
+险处	xian chu	2
+嫌槙岛	xian dian dao	1
+限放区	xian fang qu	1
+限飞区	xian fei qu	5
+暹岗	xian gang	0
+陷介州	xian jie zhou	1
+陷阶州	xian jie zhou	1
+仙林中心	xian lin zhong xin	4
+现留港	xian liu gang	1
+仙螺岛	xian luo dao	3
+先拿馆	xian na guan	1
+咸宁路	xian ning lu	0
+显庆宫	xian qing gong	1
+宪权馆	xian quan guan	1
+咸若馆	xian ruo guan	1
+线森宫	xian sen gong	2
+仙台大街	xian tai da jie	0
+鲜蟹馆	xian xie guan	1
+咸阳路	xian yang lu	0
+县邑省	xian yi sheng	1
+先与区	xian yu qu	1
+仙月处	xian yue chu	1
+想霸区	xiang ba qu	1
+向布宫	xiang bu gong	1
+项城县	xiang cheng xian	1
+响处	xiang chu	4
+想处	xiang chu	1
+箱处	xiang chu	1
+项处	xiang chu	1
+香处	xiang chu	1
+香坊区	xiang fang qu	1
+象峰	xiang feng	0
+翔凤镇	xiang feng zhen	0
+香港大學	xiang gang da xue	10
+香港入境事务处	xiang gang ru jing shi wu chu	6
+香工街	xiang gong jie	0
+想古馆	xiang gu guan	1
+香湖湾	xiang hu wan	0
+向家岗	xiang jia gang	0
+湘江中路	xiang jiang zhong lu	0
+镶兰旗	xiang lan qi	1
+相领区	xiang ling qu	1
+香梅北	xiang mei bei	0
+相门	xiang men	4
+香蜜	xiang mi	36
+相牧岛	xiang mu dao	1
+想拿省	xiang na sheng	3
+祥谦镇	xiang qian zhen	0
+想酸宫	xiang suan gong	1
+向渭州	xiang wei zhou	1
+向西村	xiang xi cun	5
+相掩处	xiang yan chu	1
+香蚁翠旗	xiang yi cui qi	1
+翔宇路北	xiang yu lu bei	0
+翔宇路南	xiang yu lu nan	0
+祥芝镇	xiang zhi zhen	0
+小白楼	xiao bai lou	21
+小白旗	xiao bai qi	5
+消保处	xiao bao chu	5
+小北	xiao bei	457
+小苍河	xiao cang he	1
+孝昌县	xiao chang xian	1
+小城子街	xiao cheng zi jie	0
+小臭河	xiao chou he	1
+校处	xiao chu	2
+销处	xiao chu	2
+肖村	xiao cun	0
+小淀	xiao dian	0
+晓东村	xiao dong cun	0
+小东庄	xiao dong zhuang	0
+晓港	xiao gang	0
+萧岗	xiao gang	0
+小公岛	xiao gong dao	1
+小沽河	xiao gu he	1
+小龟山	xiao gui shan	0
+洨河大道	xiao he da dao	0
+小黑河	xiao hei he	0
+小纪镇	xiao ji zhen	0
+小莱县	xiao lai xian	4
+小凉宫	xiao liang gong	5
+小凉山	xiao liang shan	0
+逍林镇	xiao lin zhen	0
+小龙潭	xiao long tan	0
+小龙湾	xiao long wan	0
+小孟工业园	xiao meng gong ye yuan	0
+小南河	xiao nan he	0
+小破岛	xiao po dao	7
+小破港	xiao po gang	3
+小破宫	xiao po gong	2
+小破县	xiao po xian	1
+萧瑟处	xiao se chu	2
+小什字	xiao shen zi	5
+校士馆	xiao shi guan	5
+小双桥	xiao shuang qiao	20
+萧塘	xiao tang	0
+小桃源	xiao tao yuan	3
+小弦处	xiao xian chu	1
+小行	xiao xing	34
+小窑湾	xiao yao wan	0
+萧应宫	xiao ying gong	5
+小园	xiao yuan	20
+肖庄村	xiao zhuang cun	0
+小浊河	xiao zhuo he	1
+校总区	xiao zong qu	6
+写处	xie chu	1
+歇处	xie chu	0
+谢岗镇	xie gang zhen	0
+胁骨处	xie gu chu	1
+卸甲甸	xie jia dian	0
+协生馆	xie sheng guan	4
+歇台子	xie tai zi	0
+协作区	xie zuo qu	1
+新安	xin an	118
+欣澳	xin ao	1
+新巴尔虎右旗	xin ba er hu you qi	2
+新百广场	xin bai guang chang	0
+新汴河	xin bian he	0
+新不伦瑞克省	xin bu lun rui ke sheng	6
+新藏港	xin cang gang	2
+新城东	xin cheng dong	0
+心处	xin chu	3
+信处	xin chu	1
+新处	xin chu	0
+新沓县	xin da xian	1
+辛德豪瑟	xin de hao se	0
+新登镇	xin deng zhen	0
+辛店镇	xin dian zhen	0
+新二和港	xin er he gang	1
+新港东	xin gang dong	0
+新港路	xin gang lu	0
+新宫	xin gong	11
+心归处	xin gui chu	3
+新和	xin he	0
+新和村	xin he cun	0
+新河街	xin he jie	0
+新河镇	xin he zhen	0
+新华社摄影部	xin hua she she ying bu	0
+辛家庙	xin jia miao	1
+新加坡岛	xin jia po dao	3
+新家桥	xin jia qiao	0
+新建村	xin jian cun	0
+新疆大街	xin jiang da jie	0
+新疆吐鲁番地区	xin jiang tu lu fan di qu	1
+新开岭	xin kai ling	0
+新乐遗址	xin le yi zhi	0
+新立屯	xin li tun	0
+新路村	xin lu cun	0
+新罗西斯克港	xin luo xi si ke gang	2
+芯盟科技	xin meng ke ji	0
+新南	xin nan	121
+新荣客运站	xin rong ke yun zhan	0
+新山村	xin shan cun	0
+新沭河	xin shu he	1
+新苏馆	xin su guan	1
+新亚洲体育城	xin ya zhou ti yu cheng	0
+新窑镇	xin yao zhen	0
+新寨	xin zhai	12
+新郑机场	xin zheng ji chang	3
+新筑	xin zhu	6
+辛庄村	xin zhuang cun	0
+辛庄镇	xin zhuang zhen	0
+行处	xing chu	7
+兴处	xing chu	4
+幸福公园	xing fu gong yuan	2
+幸福广场	xing fu guang chang	0
+兴福区	xing fu qu	1
+幸福湾	xing fu wan	0
+幸福乡	xing fu xiang	0
+兴港路	xing gang lu	0
+星湖街	xing hu jie	1
+杏花邨	xing hua cun	0
+星火路	xing huo lu	1
+星岬岛	xing jia dao	1
+杏锦路	xing jin lu	1
+兴乐县	xing le xian	5
+行辽州	xing liao zhou	2
+杏林村	xing lin cun	0
+杏林区	xing lin qu	3
+兴灵七州	xing ling qi zhou	1
+兴隆堡	xing long bao	0
+兴隆大街	xing long da jie	0
+兴隆湖	xing long hu	18
+幸潞州	xing lu zhou	1
+星罗班	xing luo ban	0
+幸岐州	xing qi zhou	1
+幸仁智宫	xing ren zhi gong	1
+星塘街	xing tang jie	0
+荥阳县	xing yang xian	1
+星耀路	xing yao lu	0
+邢邑县	xing yi xian	1
+星月旗	xing yue qi	4
+刑侦处	xing zhen chu	1
+幸植宫	xing zhi gong	4
+行知路	xing zhi lu	0
+星中路	xing zhong lu	0
+幸庄	xing zhuang	0
+邢庄村	xing zhuang cun	0
+兴梓宫	xing zi gong	1
+胸处	xiong chu	5
+兄处	xiong chu	1
+熊处	xiong chu	1
+胸肋区	xiong le qu	2
+熊猫大道	xiong mao da dao	10
+胸乳处	xiong ru chu	1
+雄州镇	xiong zhou zhen	0
+羞处	xiu chu	2
+秀湖	xiu hu	17
+修木港	xiu mu gang	1
+秀厢	xiu xiang	0
+休歇处	xiu xie chu	6
+秀屿港	xiu yu gang	1
+修远区	xiu yuan qu	1
+修在河	xiu zai he	1
+需持区	xu chi qu	1
+虚处	xu chu	4
+徐东	xu dong	24
+徐二州	xu er zhou	5
+虚宫馆	xu gong guan	1
+许浩城	xu hao cheng	48
+徐家漕长乐	xu jia cao chang le	0
+胥江路	xu jiang lu	0
+许进宫	xu jin gong	1
+徐泾北城	xu jing bei cheng	0
+徐泾东	xu jing dong	3
+徐泾镇	xu jing zhen	0
+许木乡	xu mu xiang	2
+蓄奴区	xu nu qu	1
+蓄奴州	xu nu zhou	50
+徐图港	xu tu gang	0
+徐盈路	xu ying lu	1
+徐州新村	xu zhou xin cun	0
+徐庄村	xu zhuang cun	0
+徐庄子	xu zhuang zi	0
+选奥臻岛	xuan ao zhen dao	1
+玄处	xuan chu	4
+轩阁区	xuan ge qu	1
+宣化县	xuan hua xian	1
+悬铃宫	xuan ling gong	3
+宣曲宫	xuan qu gong	1
+选书区	xuan shu qu	1
+选田宫	xuan tian gong	1
+选天区	xuan tian qu	1
+玄武殿	xuan wu dian	0
+选岩馆	xuan yan guan	1
+玄玉岛	xuan yu dao	9
+穴处	xue chu	5
+学处	xue chu	0
+学府大道东	xue fu da dao dong	0
+学府工业区	xue fu gong ye qu	0
+学林路	xue lin lu	0
+削六县	xue liu xian	1
+学堂湾	xue tang wan	0
+学苑广场	xue yuan guang chang	0
+学则路	xue ze lu	12
+血之河	xue zhi he	1
+寻处	xun chu	3
+浔峰岗	xun feng gang	0
+寻佳处	xun jia chu	1
+逊克县	xun ke xian	1
+巽他群岛	xun ta qun dao	1
+亚博馆	ya bo guan	3
+亚残会	ya can hui	0
+衙差馆	ya cha guan	1
+牙处	ya chu	1
+鸭川河	ya chuan he	6
+亚丁港	ya ding gang	2
+亚耳河	ya er he	1
+亚尔乡	ya er xiang	1
+雅二州	ya er zhou	1
+亚服区	ya fu qu	1
+雅关	ya guan	0
+鸦鸿桥	ya hong qiao	0
+亚鲁处	ya lu chu	1
+牙门旗	ya men qi	4
+压赛堰	ya sai yan	0
+压深区	ya shen qu	1
+亚泰大街	ya tai da jie	0
+亚韦河	ya wei he	2
+雅瑶镇	ya yao zhen	0
+亚洲太平洋地区	ya zhou tai ping yang di qu	2
+延安三路	yan an san lu	2
+盐埕区	yan cheng qu	3
+郾城县	yan cheng xian	1
+燕处	yan chu	6
+沿处	yan chu	4
+咽处	yan chu	2
+眼处	yan chu	2
+俨处	yan chu	1
+延处	yan chu	1
+岩杵河	yan chu he	1
+阎村	yan cun	2
+阎村东	yan cun dong	0
+燕儿岛路	yan er dao lu	0
+演丰镇	yan feng zhen	0
+燕岗	yan gang	1
+岩根岛	yan gen dao	1
+宴归宫	yan gui gong	1
+岩后	yan hou	0
+颜集镇	yan ji zhen	0
+延吉中路	yan ji zhong lu	0
+严究馆	yan jiu guan	1
+颜乐处	yan le chu	1
+严流岛	yan liu dao	15
+岩流岛	yan liu dao	15
+盐禄州	yan lu zhou	1
+岩内	yan nei	2
+延坪岛	yan ping dao	1
+延平门	yan ping men	0
+盐泊州	yan po zhou	1
+堰桥	yan qiao	0
+雁丘处	yan qiu chu	1
+沿萨班河	yan sa ban he	1
+岩三州	yan san zhou	8
+兖三州	yan san zhou	1
+偃师县	yan shi xian	3
+燕塘	yan tang	7
+严塘镇	yan tang zhen	0
+燕塘镇	yan tang zhen	0
+阎统区	yan tong qu	1
+燕尾旗	yan wei qi	1
+闫希军	yan xi jun	0
+盐溪县	yan xi xian	1
+岩斜区	yan xie qu	1
+延兴门	yan xing men	0
+烟雪区	yan xue qu	1
+雁洋镇	yan yang zhen	0
+闫夜桥	yan ye qiao	0
+奄有区	yan you qu	1
+兖豫四州	yan yu si zhou	1
+掩攒宫	yan zan gong	2
+盐治州	yan zhi zhou	1
+沿州河	yan zhou he	1
+燕庄	yan zhuang	1
+闫庄村	yan zhuang cun	0
+杨汊湖	yang cha hu	0
+羊肠村	yang chang cun	0
+阳澄湖中路	yang cheng hu zhong lu	0
+扬处	yang chu	2
+仰处	yang chu	1
+杨处	yang chu	1
+杨高北路	yang gao bei lu	2
+杨高中路	yang gao zhong lu	0
+杨公桥	yang gong qiao	7
+杨和镇	yang he zhen	0
+杨箕	yang ji	2
+阳角处	yang jiao chu	2
+养酒区	yang jiu qu	2
+洋口港	yang kou gang	0
+杨柳河	yang liu he	1
+杨柳镇	yang liu zhen	0
+阳逻开发区	yang luo kai fa qu	0
+杨美	yang mei	1
+阳山县	yang shan xian	0
+杨善州	yang shan zhou	4
+杨舍镇	yang she zhen	0
+杨思	yang si	26
+杨泗港	yang si gang	2
+羊头峪	yang tou yu	0
+洋湾岛	yang wan dao	1
+阳武县	yang wu xian	1
+杨伍庄	yang wu zhuang	0
+羊犀立交	yang xi li jiao	0
+杨峪河	yang yu he	4
+养育巷	yang yu xiang	1
+阳周县	yang zhou xian	2
+杨庄镇	yang zhuang zhen	0
+腰处	yao chu	6
+要处	yao chu	4
+妖处	yao chu	1
+药处	yao chu	1
+腰骶处	yao di chu	2
+瑶湖西	yao hu xi	0
+要人处	yao ren chu	1
+要塞区	yao sai qu	2
+要算旗	yao suan qi	1
+腰窝处	yao wo chu	2
+姚祥	yao xiang	0
+瑶亚岛	yao ya dao	1
+妖之宫	yao zhi gong	1
+瑶族自治县	yao zu zi zhi xian	0
+野保处	ye bao chu	1
+叶材区	ye cai qu	1
+野处	ye chu	4
+业处	ye chu	1
+叶根处	ye gen chu	2
+叶基处	ye ji chu	1
+叶集区	ye ji qu	0
+叶莫州	ye mo zhou	20
+冶木河	ye mu he	1
+业务楼	ye wu lou	0
+冶下岛	ye xia dao	1
+叶榭镇	ye xie zhen	0
+夜虚宫	ye xu gong	1
+野野宫	ye ye gong	13
+椰叶区	ye ye qu	1
+衣阿华州	yi a hua zhou	1
+伊巴河	yi ba he	3
+以班处	yi ban chu	1
+伊班岛	yi ban dao	1
+伊班港	yi ban gang	1
+以半州	yi ban zhou	1
+宜宾道	yi bin dao	0
+伊滨区	yi bin qu	0
+以布鹅岛	yi bu e dao	1
+以处	yi chu	13
+异处	yi chu	13
+已处	yi chu	8
+议处	yi chu	7
+乙处	yi chu	3
+宜处	yi chu	3
+易处	yi chu	3
+衣处	yi chu	3
+医处	yi chu	2
+移处	yi chu	2
+伊处	yi chu	1
+医大一院	yi da yi yuan	10
+易等州	yi deng zhou	2
+伊等州	yi deng zhou	1
+以槙岛	yi dian dao	5
+以杜河	yi du he	1
+一二九街	yi er jiu jie	0
+一二三中学	yi er san zhong xue	0
+益二州	yi er zhou	4
+易二州	yi er zhou	2
+仪反旗	yi fan qi	1
+依夫岛	yi fu dao	1
+彝海镇	yi hai zhen	0
+以瀚州	yi han zhou	1
+宜和路	yi he lu	0
+以恒州	yi heng zhou	1
+以划区	yi hua qu	5
+依吉密河	yi ji mi he	9
+伊吉密河	yi ji mi he	3
+伊基托斯	yi ji tuo si	7
+衣脚处	yi jiao chu	1
+怡景	yi jing	1
+义井乡	yi jing xiang	1
+以卡坦岛	yi ka tan dao	1
+谊康南路	yi kang nan lu	0
+一匡街	yi kuang jie	0
+以拉鲁岛	yi la lu dao	1
+依兰镇	yi lan zhen	0
+益兰州	yi lan zhou	1
+伊朗外交部	yi lang wai jiao bu	0
+易涝区	yi lao qu	1
+宜勒宫	yi lei gong	1
+伊犁路	yi li lu	0
+伊列河	yi lie he	1
+已六宫	yi liu gong	1
+以龙旗	yi long qi	1
+伊露岛	yi lu dao	1
+易门县	yi men xian	1
+颐年堂	yi nian tang	0
+以皮萨河	yi pi sa he	1
+以破乡	yi po xiang	1
+以浦岛	yi pu dao	2
+以仁智宫	yi ren zhi gong	1
+伊萨尔河	yi sa er he	15
+以色列外交部	yi se lie wai jiao bu	0
+已盛旗	yi sheng qi	1
+易水湖	yi shui hu	2
+伊斯帕尼奥拉岛	yi si pa ni ao la dao	10
+以斯佩河	yi si pei he	1
+以斯佩塞区	yi si pei sai qu	1
+伊苏斯	yi su si	0
+义堂镇	yi tang zhen	0
+益田	yi tian	10
+以甜区	yi tian qu	1
+伊图里河	yi tu li he	0
+宜兴埠	yi xing bu	1
+宜兴埠北	yi xing bu bei	0
+意语区	yi yu qu	4
+宜芸馆	yi yun guan	1
+一中心医院	yi zhong xin yi yuan	1
+亦庄火车站	yi zhuang huo che zhan	0
+亦庄桥	yi zhuang qiao	0
+亦庄文化园	yi zhuang wen hua yuan	0
+以梓宫	yi zi gong	1
+因沉岛	yin chen dao	1
+因处	yin chu	2
+饮处	yin chu	2
+印处	yin chu	1
+因当处	yin dang chu	1
+音档馆	yin dang guan	1
+印第安那州	yin di an na zhou	5
+银都路	yin dou lu	3
+饮干河	yin gan he	1
+殷高东路	yin gao dong lu	0
+殷高西路	yin gao xi lu	1
+银湖	yin hu	24
+引黄灌区	yin huang guan qu	1
+印会河	yin hui he	3
+尹集镇	yin ji zhen	0
+鄞江镇	yin jiang zhen	0
+饮尽河	yin jin he	1
+因灵济宫	yin ling ji gong	1
+银龙岛	yin long dao	2
+尹隆河	yin long he	1
+因乱港	yin luan gang	1
+隐歧岛	yin qi dao	3
+引其河	yin qi he	1
+印乔镇	yin qiao zhen	0
+印太区	yin tai qu	2
+因塘河	yin tang he	1
+隐息处	yin xi chu	1
+引翔港	yin xiang gang	2
+银心处	yin xin chu	1
+隐修处	yin xiu chu	3
+银岩岛	yin yan dao	1
+银晕处	yin yun chu	1
+尹之宫	yin zhi gong	1
+尹中路	yin zhong lu	0
+鄞州大道	yin zhou da dao	0
+隐珠	yin zhu	0
+因主岛	yin zhu dao	1
+尹庄村	yin zhuang cun	0
+迎宾广场	ying bin guang chang	0
+迎宾路口	ying bin lu kou	0
+应处	ying chu	10
+硬处	ying chu	1
+迎春桥	ying chun qiao	0
+应二州	ying er zhou	1
+营二州	ying er zhou	1
+迎风道	ying feng dao	0
+盈丰路	ying feng lu	0
+英国大学	ying guo da xue	0
+英红镇	ying hong zhen	0
+迎晖路	ying hui lu	0
+英吉沙县	ying ji sha xian	1
+英金河	ying jin he	2
+英林镇	ying lin zhen	0
+营盘街	ying pan jie	0
+应三州	ying san zhou	1
+营山县	ying shan xian	1
+应四州	ying si zhou	2
+鹰潭街	ying tan jie	0
+迎檀乡	ying tan xiang	1
+溁湾镇	ying wan zhen	3
+影卫莫旗	ying wei mo qi	1
+营务处	ying wu chu	10
+映月湖公园	ying yue hu gong yuan	0
+英占区	ying zhan qu	4
+英治港	ying zhi gang	1
+迎之馆	ying zhi guan	1
+英州镇	ying zhou zhen	0
+永安堂	yong an tang	0
+永处	yong chu	2
+壅处	yong chu	1
+永初路	yong chu lu	0
+永春堂	yong chun tang	0
+永堕奈河	yong duo nai he	1
+雍二州	yong er zhou	4
+邕二州	yong er zhou	2
+永丰南	yong feng nan	0
+永丰乡	yong feng xiang	0
+永丰镇	yong feng zhen	3
+永盖省	yong gai sheng	1
+永汉镇	yong han zhen	0
+永和镇	yong he zhen	1
+永湖	yong hu	0
+甬江路	yong jiang lu	0
+永年县	yong nian xian	1
+永平路	yong ping lu	6
+永平镇	yong ping zhen	0
+永曲乡	yong qu xiang	1
+永泰庄	yong tai zhuang	4
+有卑县	you bei xian	1
+优卑亚岛	you bei ya dao	3
+有表宫	you biao gong	1
+有常处	you chang chu	1
+优处	you chu	3
+幽处	you chu	3
+游处	you chu	3
+攸处	you chu	2
+有处	you chu	2
+友处	you chu	1
+邮电新村	you dian xin cun	1
+油坊桥	you fang qiao	0
+有归处	you gui chu	2
+友好广场	you hao guang chang	1
+有合宫	you he gong	1
+游和河	you he he	1
+右江河谷	you jiang he gu	0
+右京区	you jing qu	4
+游就馆	you jiu guan	2
+由居乡	you ju xiang	1
+由君岛	you jun dao	2
+有菌区	you jun qu	1
+由利岛	you li dao	2
+有六宫	you liu gong	2
+优麦区	you mai qu	1
+有曼省	you man sheng	1
+有七县	you qi xian	1
+由三隆宫	you san long gong	1
+有始州	you shi zhou	2
+有守区	you shou qu	1
+由水岛	you shui dao	1
+油塘	you tang	2
+油旺区	you wang qu	1
+由卫河	you wei he	1
+有五宫	you wu gong	1
+由浔州	you xun zhou	1
+幽崖处	you ya chu	1
+酉阳县	you yang xian	1
+有阳州	you yang zhou	1
+游冶处	you ye chu	1
+友谊西路	you yi xi lu	4
+右荫桂旗	you yin gui qi	4
+由长州	you zhang zhou	2
+渝北广场	yu bei guang chang	0
+余处	yu chu	29
+欲处	yu chu	2
+预处	yu chu	2
+禹处	yu chu	1
+于楚州	yu chu zhou	1
+玉带山	yu dai shan	0
+御道口	yu dao kou	0
+与槙岛	yu dian dao	5
+玉洞	yu dong	18
+屿东城	yu dong cheng	0
+玉渡山	yu du shan	0
+豫二州	yu er zhou	7
+裕丰围	yu feng wei	0
+余干县	yu gan xian	0
+玉古路	yu gu lu	0
+余杭高铁站	yu hang gao tie zhan	1
+于濠州	yu hao zhou	1
+宇和岛	yu he dao	17
+于洪广场	yu hong guang chang	0
+鱼胡路	yu hu lu	0
+雨花门	yu hua men	1
+欲济河	yu ji he	1
+于家务	yu jia wu	0
+余家寨	yu jia zhai	0
+于津乡	yu jin xiang	1
+御景湾	yu jing wan	0
+与俊河	yu jun he	1
+郁里河	yu li he	1
+于麟州	yu lin zhou	1
+于灵州	yu ling zhou	4
+玉隆河	yu long he	1
+玉龙路	yu long lu	0
+渝鲁	yu lu	0
+于洛州	yu luo zhou	1
+于茂伊岛	yu mao yi dao	1
+鱼鸟州	yu niao zhou	1
+玉清观	yu qing guan	0
+玉泉区	yu quan qu	10
+雨润大街	yu run da jie	0
+雨山路	yu shan lu	16
+玉山路	yu shan lu	0
+虞山镇	yu shan zhen	0
+于深宫	yu shen gong	1
+榆树县	yu shu xian	0
+豫四州	yu si zhou	2
+喻屯镇	yu tun zhen	0
+遇旺乡	yu wang xiang	1
+于卫州	yu wei zhou	2
+余吾州	yu wu zhou	4
+裕溪路	yu xi lu	0
+预洗区	yu xi qu	1
+渔洋关	yu yang guan	0
+宇野港	yu ye gang	10
+于幽州	yu you zhou	19
+遇真宫	yu zhen gong	3
+育知路	yu zhi lu	0
+鱼珠	yu zhu	7
+御主处	yu zhu chu	1
+于庄村	yu zhuang cun	0
+于梓州	yu zi zhou	1
+苑北馆	yuan bei guan	1
+园博园北	yuan bo yuan bei	0
+园博中心	yuan bo zhong xin	0
+远场区	yuan chang qu	6
+元处	yuan chu	8
+源处	yuan chu	1
+员村	yuan cun	5
+原大绿馆	yuan da lv guan	1
+原等州	yuan deng zhou	1
+远东大道	yuan dong da dao	0
+员岗	yuan gang	1
+院和省	yuan he sheng	1
+原加雅岛	yuan jia ya dao	2
+原加亚岛	yuan jia ya dao	1
+援金旗	yuan jin qi	1
+原京州	yuan jing zhou	2
+园岭	yuan ling	10
+原龙处	yuan long chu	1
+苑南馆	yuan nan guan	1
+袁日省	yuan ri sheng	1
+院三馆	yuan san guan	1
+袁绍处	yuan shao chu	2
+源深体育中心	yuan shen ti yu zhong xin	1
+源升河	yuan sheng he	1
+圆首处	yuan shou chu	1
+元朔路	yuan shuo lu	0
+圆毯区	yuan tan qu	1
+源潭镇	yuan tan zhen	0
+远洋国际中心	yuan yang guo ji zhong xin	16
+远用区	yuan yong qu	2
+园在州	yuan zai zhou	1
+袁占亭	yuan zhan ting	0
+元珍州	yuan zhen zhou	1
+袁庄村	yuan zhuang cun	0
+悦班州	yue ban zhou	1
+越处	yue chu	1
+阅处	yue chu	1
+岳华峰	yue hua feng	0
+跃进桥	yue jin qiao	0
+约六宫	yue liu gong	1
+岳普湖县	yue pu hu xian	1
+阅三州	yue san zhou	1
+阅山湖公园	yue shan hu gong yuan	0
+越溪	yue xi	2
+月牙河	yue ya he	1
+岳阳县	yue yang xian	1
+岳庄村	yue zhuang cun	0
+云唱区	yun chang qu	2
+运城地区	yun cheng di qu	4
+云处	yun chu	2
+运动公园	yun dong gong yuan	7
+云洞岩	yun dong yan	0
+郓二州	yun er zhou	1
+云飞路	yun fei lu	0
+云峰北街	yun feng bei jie	0
+云谷路	yun gu lu	0
+云归处	yun gui chu	1
+云锦路	yun jin lu	2
+云开处	yun kai chu	2
+云可省	yun ke sheng	2
+云楼宫	yun lou gong	1
+云内州	yun nei zhou	1
+云山路	yun shan lu	0
+云水	yun shui	37
+云台路	yun tai lu	0
+郧西县	yun xi xian	2
+云霞路	yun xia lu	0
+再处	zai chu	0
+再春馆	zai chun guan	4
+在郸州	zai dan zhou	1
+在槙岛	zai dian dao	8
+在瀚州	zai han zhou	4
+在钧州	zai jun zhou	1
+在麟州	zai lin zhou	4
+在琦玉区	zai qi yu qu	1
+在戌宫	zai xu gong	2
+在昱宫	zai yu gong	1
+载云旗	zai yun qi	3
+暂处	zan chu	1
+暂存区	zan cun qu	1
+暂栖处	zan qi chu	1
+赞特岛	zan te dao	1
+赞詹省	zan zhan sheng	1
+葬处	zang chu	4
+脏处	zang chu	2
+臧村	zang cun	0
+皂河	zao he	2
+造甲村	zao jia cun	1
+造狼馆	zao lang guan	1
+造浪区	zao lang qu	4
+枣山路	zao shan lu	0
+枣营	zao ying	3
+泽民	ze min	8
+泽普县	ze pu xian	2
+择捉岛	ze zhuo dao	0
+鰂魚涌	zei yu yong	0
+增城广场	zeng cheng guang chang	0
+赠香处	zeng xiang chu	1
+扎卜河	zha bo he	2
+渣甸山	zha dian shan	0
+闸口镇	zha kou zhen	0
+炸制区	zha zhi qu	2
+宅处	zhai chu	2
+宅舞区	zhai wu qu	1
+展陈区	zhan chen qu	2
+战处	zhan chu	1
+粘处	zhan chu	1
+粘竿处	zhan gan chu	1
+战洪州	zhan hong zhou	1
+占陇镇	zhan long zhen	0
+站马屯	zhan ma tun	0
+粘毛处	zhan mao chu	2
+詹姆斯河	zhan mu si he	2
+战坪区	zhan ping qu	1
+站坪区	zhan ping qu	1
+占全河	zhan quan he	1
+丈八北路	zhang ba bei lu	1
+长湴	zhang ban	0
+张坂镇	zhang ban zhen	0
+障壁岛	zhang bi dao	1
+张汴乡	zhang bian xiang	1
+张处	zhang chu	2
+长椿街	zhang chun jie	5
+张村	zhang cun	23
+张村乡	zhang cun xiang	0
+掌垫处	zhang dian chu	1
+张耳处	zhang er chu	1
+长福路	zhang fu lu	0
+长港路	zhang gang lu	0
+掌根处	zhang gen chu	2
+长挂区	zhang gua qu	1
+长广溪	zhang guang xi	0
+张贵庄	zhang gui zhuang	0
+张郭庄	zhang guo zhuang	4
+张洪岛	zhang hong dao	3
+长淮	zhang huai	6
+张吉怀	zhang ji huai	0
+张家楼	zhang jia lou	0
+张家坡	zhang jia po	0
+张江路	zhang jiang lu	0
+张锦河	zhang jin he	2
+掌九旗	zhang jiu qi	3
+长岭陂	zhang ling bei	2
+长岭山	zhang ling shan	0
+长芦	zhang lu	15
+章纳乡	zhang na xiang	2
+张浦镇	zhang pu zhen	0
+长清路	zhang qing lu	0
+長沙灣	zhang sha wan	0
+张士	zhang shi	41
+章水处	zhang shui chu	1
+章水镇	zhang shui zhen	0
+长穗宫	zhang sui gong	2
+樟田河	zhang tian he	1
+张湾村	zhang wan cun	0
+张湾区	zhang wan qu	0
+漳卫河	zhang wei he	2
+长藓处	zhang xian chu	2
+张兴庄	zhang xing zhuang	0
+张堰镇	zhang yan zhen	0
+长阳	zhang yang	66
+长阳土家族自治县	zhang yang tu jia zu zi zhi xian	1
+掌一县	zhang yi xian	1
+张营村	zhang ying cun	0
+长影世纪城	zhang ying shi ji cheng	1
+张镇州	zhang zhen zhou	2
+长州岛	zhang zhou dao	3
+张渚镇	zhang zhu zhen	0
+赵城县	zhao cheng xian	3
+找处	zhao chu	3
+照处	zhao chu	2
+兆丰路	zhao feng lu	0
+招副县	zhao fu xian	1
+照根处	zhao gen chu	1
+照汉旗	zhao han qi	1
+朝晖桥	zhao hui qiao	0
+照几州	zhao ji zhou	1
+赵家堡	zhao jia bao	0
+赵家条	zhao jia tiao	0
+昭觉寺南路	zhao jue si nan lu	0
+昭觉县	zhao jue xian	1
+兆康	zhao kang	4
+找凉宫	zhao liang gong	1
+赵圈河	zhao quan he	1
+赵述岛	zhao shu dao	4
+昭台宫	zhao tai gong	4
+照万河	zhao wan he	1
+赵巷	zhao xiang	4
+昭信宫	zhao xin gong	1
+赵学州	zhao xue zhou	9
+朝阳公园	zhao yang gong yuan	35
+朝阳广场	zhao yang guang chang	2
+朝阳门	zhao yang men	53
+朝阳桥	zhao yang qiao	0
+朝阳山	zhao yang shan	0
+肇源县	zhao yuan xian	1
+折处	zhe chu	14
+谪处	zhe chu	1
+这杆旗	zhe gan qi	8
+浙江女排	zhe jiang nv pai	0
+浙江省图书馆	zhe jiang sheng tu shu guan	8
+这六省	zhe liu sheng	1
+柘荣县	zhe rong xian	7
+这三旗	zhe san qi	1
+这三州	zhe san zhou	2
+这石馆	zhe shi guan	1
+这四县	zhe si xian	1
+柘塘	zhe tang	0
+浙一和省	zhe yi he sheng	1
+真北路	zhen bei lu	0
+砧处	zhen chu	2
+针处	zhen chu	2
+振处	zhen chu	1
+枕处	zhen chu	1
+真封岛	zhen feng dao	1
+镇抚二州	zhen fu er zhou	1
+真符县	zhen fu xian	1
+镇海港	zhen hai gang	1
+镇海路	zhen hai lu	4
+镇淮楼	zhen huai lou	0
+镇泾州	zhen jing zhou	2
+镇龙	zhen long	0
+镇龙北	zhen long bei	0
+镇龙西	zhen long xi	0
+镇隆镇	zhen long zhen	0
+振宁路	zhen ning lu	0
+震山震河	zhen shan zhen he	1
+针栓处	zhen shuan chu	1
+镇嵩军	zhen song jun	0
+真武阁	zhen wu ge	0
+真州镇	zhen zhou zhen	0
+征处	zheng chu	3
+整处	zheng chu	3
+证处	zheng chu	1
+郑处	zheng chu	1
+郑大科技园	zheng da ke ji yuan	0
+正大路	zheng da lu	0
+正方中路	zheng fang zhong lu	3
+争汉鼓旗	zheng han gu qi	1
+正弘旗	zheng hong qi	1
+整货区	zheng huo qu	2
+郑家院子	zheng jia yuan zi	0
+正狼旗	zheng lang qi	2
+正乐县	zheng le xian	1
+郑陆镇	zheng lu zhen	0
+正满宫	zheng man gong	1
+郑蒲港	zheng pu gang	0
+正狮旗	zheng shi qi	1
+正太路	zheng tai lu	0
+蒸味馆	zheng wei guan	1
+政协常委会	zheng xie chang wei hui	0
+正阳县	zheng yang xian	2
+郑泳州	zheng yong zhou	1
+征长州	zheng zhang zhou	3
+至拔州	zhi ba zhou	1
+知保州	zhi bao zhou	1
+至邠州	zhi bin zhou	3
+志成路	zhi cheng lu	0
+指处	zhi chu	7
+值处	zhi chu	5
+止处	zhi chu	2
+支处	zhi chu	1
+只处	zhi chu	0
+至处	zhi chu	0
+炙川河	zhi chuan he	4
+直岛宫	zhi dao gong	1
+指槙岛	zhi dian dao	1
+之钉处	zhi ding chu	2
+治恩州	zhi en zhou	1
+知尔河	zhi er he	1
+纸坊大街	zhi fang da jie	0
+之汾州	zhi fen zhou	1
+至峰州	zhi feng zhou	2
+芝罘岛	zhi fu dao	0
+指根处	zhi gen chu	2
+之根处	zhi gen chu	1
+直沽	zhi gu	6
+治官馆	zhi guan guan	1
+知海澄县	zhi hai cheng xian	1
+知和州	zhi he zhou	3
+至恒州	zhi heng zhou	2
+至怀州	zhi huai zhou	1
+之佳处	zhi jia chu	1
+织金县	zhi jin xian	1
+之聚处	zhi ju chu	1
+置浚州	zhi jun zhou	1
+指开区	zhi kai qu	1
+制科馆	zhi ke guan	1
+指宽处	zhi kuan chu	2
+治朗州	zhi lang zhou	3
+指令区	zhi ling qu	1
+直罗二县	zhi luo er xian	1
+至洛旗	zhi luo qi	1
+质密区	zhi mi qu	1
+至奈河	zhi nai he	1
+至暖区	zhi nuan qu	1
+纸品厂	zhi pin chang	0
+芝泉路	zhi quan lu	0
+知三旗	zhi san qi	1
+知识城	zhi shi cheng	12
+至寿禧宫	zhi shou xi gong	1
+之松州	zhi song zhou	1
+之粟处	zhi su chu	1
+支塘镇	zhi tang zhen	0
+至雾区	zhi wu qu	1
+制向州	zhi xiang zhou	1
+知羞处	zhi xiu chu	1
+致炫省	zhi xuan sheng	1
+职言区	zhi yan qu	3
+之异处	zhi yi chu	1
+置义川县	zhi yi chuan xian	1
+治一县	zhi yi xian	1
+置义州	zhi yi zhou	2
+知英州	zhi ying zhou	3
+智元	zhi yuan	0
+志愿团	zhi yuan tuan	0
+直治州	zhi zhi zhou	1
+之字省	zhi zi sheng	1
+至宗敏处	zhi zong min chu	1
+钟宝馆	zhong bao guan	1
+重冰区	zhong bing qu	1
+中裁省	zhong cai sheng	1
+中仓乡	zhong cang xiang	2
+中长街	zhong chang jie	0
+重处	zhong chu	4
+中处	zhong chu	3
+终处	zhong chu	1
+钟村	zhong cun	3
+钟岗	zhong gang	0
+中共甘肃省委	zhong gong gan su sheng wei	1
+中共广东	zhong gong guang dong	0
+中共河南省委	zhong gong he nan sheng wei	2
+重工街	zhong gong jie	0
+钟公庙	zhong gong miao	0
+中共中央北方局	zhong gong zhong yang bei fang ju	0
+中国残疾人艺术团	zhong guo can ji ren yi shu tuan	0
+中国服装协会	zhong guo fu zhuang xie hui	0
+中国国际贸易中心	zhong guo guo ji mao yi zhong xin	2
+中国国家旅游局	zhong guo guo jia lv you ju	0
+中国航空学会	zhong guo hang kong xue hui	0
+中国画研究院	zhong guo hua yan jiu yuan	0
+中国教会	zhong guo jiao hui	0
+中国康复研究中心	zhong guo kang fu yan jiu zhong xin	0
+中国农学会	zhong guo nong xue hui	0
+中国青基会	zhong guo qing ji hui	0
+中国水产学会	zhong guo shui chan xue hui	0
+中国水利学会	zhong guo shui li xue hui	0
+中国图书馆学会	zhong guo tu shu guan xue hui	0
+中国新疆地区	zhong guo xin jiang di qu	4
+中国新闻摄影学会	zhong guo xin wen she ying xue hui	0
+中国驻韩国大使馆	zhong guo zhu han guo da shi guan	0
+中国驻南使馆	zhong guo zhu nan shi guan	2
+中河北路	zhong he bei lu	0
+中和村	zhong he cun	0
+中和路	zhong he lu	0
+中河路	zhong he lu	0
+中和区	zhong he qu	0
+中华会馆	zhong hua hui guan	0
+中华艺术宫	zhong hua yi shu gong	12
+中環	zhong huan	21
+钟家港	zhong jia gang	7
+中康州	zhong kang zhou	1
+中科路	zhong ke lu	2
+重辣区	zhong la qu	2
+中凉宫	zhong liang gong	1
+中美州	zhong mei zhou	2
+中美洲地区	zhong mei zhou di qu	3
+重明县	zhong ming xian	2
+钟南街	zhong nan jie	0
+重丘区	zhong qiu qu	1
+重刹区	zhong sha qu	2
+中山八	zhong shan ba	2
+中山湖	zhong shan hu	0
+钟山县	zhong shan xian	0
+中胜	zhong sheng	2
+钟叔河	zhong shu he	9
+中温区	zhong wen qu	1
+中舞岛	zhong wu dao	1
+中新	zhong xin	6
+众兴镇	zhong xing zhen	0
+重训区	zhong xun qu	1
+中央公园东	zhong yang gong yuan dong	0
+中央公园西	zhong yang gong yuan xi	2
+中央文史馆	zhong yang wen shi guan	2
+中央文史研究馆	zhong yang wen shi yan jiu guan	2
+中阳县	zhong yang xian	2
+中央政法委员会	zhong yang zheng fa wei yuan hui	0
+中医大省医院	zhong yi da sheng yi yuan	2
+中一路	zhong yi lu	0
+中医一附院	zhong yi yi fu yuan	1
+中运河	zhong yun he	0
+中寨村	zhong zhai cun	0
+中佐河	zhong zuo he	1
+肘处	zhou chu	4
+轴处	zhou chu	4
+周邓纪念馆	zhou deng ji nian guan	1
+洲海路	zhou hai lu	0
+舟孟北路	zhou meng bei lu	0
+周浦东	zhou pu dong	2
+周耀旗	zhou yao qi	3
+驻澳门部队	zhu ao men bu dui	0
+朱昌镇	zhu chang zhen	0
+主冲港	zhu chong gang	1
+诸处	zhu chu	8
+朱村	zhu cun	4
+朱尔夫萨赫尔	zhu er fu sa he er	0
+珠峰峰顶	zhu feng feng ding	0
+珠峰南坡	zhu feng nan po	0
+朱岗	zhu gang	0
+珠港港	zhu gang gang	1
+诸葛村	zhu ge cun	0
+驻恒州	zhu heng zhou	1
+诸暨县	zhu ji xian	0
+朱家河	zhu jia he	0
+朱泾镇	zhu jing zhen	0
+诸郡县	zhu jun xian	11
+竹料	zhu liao	6
+竹林镇	zhu lin zhen	0
+朱木拿河	zhu mu na he	1
+朱牛乡	zhu niu xiang	1
+竹皮河	zhu pi he	1
+祝其县	zhu qi xian	1
+诸萨州	zhu sa zhou	4
+诸塞州	zhu sai zhou	2
+驻舒州	zhu shu zhou	1
+住塔州	zhu ta zhou	1
+珠喜和俊河	zhu xi he jun he	1
+主洗区	zhu xi qu	3
+诸行省	zhu xing sheng	2
+竹叶海	zhu ye hai	1
+竹叶山	zhu ye shan	0
+助浴区	zhu yu qu	2
+竹峪乡	zhu yu xiang	2
+住院处	zhu yuan chu	2
+竹园镇	zhu yuan zhen	0
+主镇州	zhu zhen zhou	1
+株洲县	zhu zhou xian	1
+抓攀宫	zhua pan gong	1
+转阿区	zhuan a qu	2
+转处	zhuan chu	3
+砖坪县	zhuan ping xian	2
+装处	zhuang chu	1
+装干区	zhuang gan qu	2
+撞击中心	zhuang ji zhong xin	10
+壮气河	zhuang qi he	1
+庄前	zhuang qian	5
+庄孝宫	zhuang xiao gong	4
+状元碑	zhuang yuan bei	2
+卓处	zhuo chu	1
+酌处	zhuo chu	1
+卓武岛	zhuo wu dao	1
+自博馆	zi bo guan	1
+紫草坞	zi cao wu	0
+紫车河	zi che he	1
+自吃省	zi chi sheng	1
+字处	zi chu	4
+紫端区	zi duan qu	1
+自歌岛	zi ge dao	1
+自开岛	zi kai dao	1
+字里州	zi li zhou	1
+紫庐	zi lu	0
+紫蒙州	zi meng zhou	5
+自普州	zi pu zhou	1
+自然博物馆	zi ran bo wu guan	0
+紫杉路	zi shan lu	0
+紫石县	zi shi xian	1
+紫藤路	zi teng lu	2
+咨同馆	zi tong guan	1
+自乌浒河	zi wu hu he	1
+紫雾区	zi wu qu	3
+自叶莫州	zi ye mo zhou	1
+自一港	zi yi gang	1
+总处	zong chu	5
+宗峰岩	zong feng yan	0
+宗关	zong guan	1
+综合保税区	zong he bao shui qu	12
+宗喀乡	zong ka xiang	1
+总领区	zong ling qu	1
+总明馆	zong ming guan	1
+宗阳宫	zong yang gong	1
+枞阳县	zong yang xian	1
+总造河	zong zao he	1
+走辰州	zou chen zhou	1
+走曼省	zou man sheng	1
+租处	zu chu	3
+组处	zu chu	1
+足其县	zu qi xian	1
+族叔处	zu shu chu	1
+鑽石山	zuan shi shan	1
+醉白池	zui bai chi	1
+嘴处	zui chu	5
+最根处	zui gen chu	1
+最角处	zui jiao chu	1
+最正港	zui zheng gang	1
+尊处	zun chu	1
+尊嘉港	zun jia gang	3
+尊生馆	zun sheng guan	1
+左半区	zuo ban qu	4
+做冰区	zuo bing qu	1
+坐处	zuo chu	4
+作处	zuo chu	2
+做处	zuo chu	0
+做公区	zuo gong qu	1
+左贡县	zuo gong xian	1
+左江道	zuo jiang dao	0
+座军州	zuo jun zhou	3
+做凉宫	zuo liang gong	1
+做龙旗	zuo long qi	1
+左戎旗	zuo rong qi	1
+作曜华之宫	zuo yao hua zhi gong	1
+左腋处	zuo ye chu	1
+昨战处	zuo zhan chu	3

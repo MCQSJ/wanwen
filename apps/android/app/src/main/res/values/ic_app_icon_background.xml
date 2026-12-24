@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+SPDX-FileCopyrightText: 2026 Wanwen IME
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
+<resources>
+    <color name="ic_app_icon_background">#1FC472</color>
+</resources>
