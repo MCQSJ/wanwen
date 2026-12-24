@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- E2 androidTest APK 不合并主源集 res，只补 resValue 引用到的标签字符串 -->
+    <string name="app_name_debug">万文 (Debug)</string>
+</resources>

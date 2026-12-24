@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "id": "wanxiang",
+  "name": "万象语法模型",
+  "version": "v18.1.8",
+  "language": "wanxiang-lts-zh-hans",
+  "source": {
+    "repo": "amzxyz/rime-wanxiang",
+    "commit": "da81e4581876039e5bc594098c99693edc8ae762",
+    "ref": "main @ 2026-10-27 16:07 UTC",
+    "note": "参数取值文件 wanxiang.schema.yaml 所在提交；本体 .gram 来自另一个仓库，见 payloadSource"
+  },
+  "payloadSource": {
+    "repo": "amzxyz/rime-wanxiang-data",
+    "tag": "LTS",
+    "url": "https://github.com/amzxyz/rime-wanxiang-data/releases/download/LTS/wanxiang-lts-zh-hans.gram"
+  },
+  "files": [
+    {
+      "path": "payload/wanxiang-lts-zh-hans.gram",
+      "size": 418078764,
+      "sha256": "e34500ab44626dc039a0641792ecba98ab63307646eb3d29186be56608ffe094"
+    }
+  ],
+  "params": {
+    "grammar/language": "wanxiang-lts-zh-hans",
+    "grammar/collocation_max_length": 8,
+    "grammar/collocation_min_length": 2,
+    "grammar/collocation_penalty": -15,
+    "grammar/non_collocation_penalty": -5,
+    "grammar/weak_collocation_penalty": -100,
+    "grammar/rear_penalty": -10,
+    "translator/contextual_suggestions": false,
+    "translator/max_homophones": 8
+  },
+  "paramsSource": [
+    {
+      "key": "grammar/language",
+      "file": "wanxiang.schema.yaml",
+      "line": 117,
+      "note": "上游同值"
+    },
+    {
+      "key": "grammar/collocation_max_length",
+      "file": "wanxiang.schema.yaml",
+      "line": 118,
+      "note": "alpha76 L2 A/B 采用万象最新文档参数（Top-1 持平、P95 改善）"
+    },
+    {
+      "key": "grammar/collocation_min_length",
+      "file": "wanxiang.schema.yaml",
+      "line": 119,
+      "note": "上游同值"
+    },
+    {
+      "key": "grammar/collocation_penalty",
+      "file": "wanxiang.schema.yaml",
+      "line": 120,
+      "note": "alpha76 L2 A/B 采用万象最新文档参数；引擎默认 -12 见 octagram.cc:15"
+    },
+    {
+      "key": "grammar/non_collocation_penalty",
+      "file": "wanxiang.schema.yaml",
+      "line": 121,
+      "note": "alpha76 L2 A/B 采用万象最新文档参数；引擎默认 -12 见 octagram.cc:16"
+    },
+    {
+      "key": "grammar/weak_collocation_penalty",
+      "file": "wanxiang.schema.yaml",
+      "line": 122,
+      "note": "上游现值（旧 patch 为 -35，作废）；引擎默认 -24 见 octagram.cc:17"
+    },
+    {
+      "key": "grammar/rear_penalty",
+      "file": "wanxiang.schema.yaml",
+      "line": 123,
+      "note": "alpha76 L2 A/B 采用万象最新文档参数；引擎默认 -18 见 octagram.cc:18"
+    },
+    {
+      "key": "translator/contextual_suggestions",
+      "file": "wanxiang.schema.yaml",
+      "line": 139,
+      "note": "上游同值（false）；真机实测开它每键多查 32 条候选"
+    },
+    {
+      "key": "translator/max_homophones",
+      "file": "wanxiang.schema.yaml",
+      "line": 140,
+      "note": "上游现值（旧 patch 为 5，作废）；引擎默认 1 见 script_translator.h:58"
+    }
+  ],
+  "minAppVersion": "0.7.0"
+}

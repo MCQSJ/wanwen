@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+SPDX-FileCopyrightText: 2015 - 2026 Rime community
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
+<!--
+Android 11+ 的那一份 method.xml：与 res/xml/method.xml 相同，只多一个
+android:supportsInlineSuggestions（API 30 起，属性 id 0x0101060d）。
+
+为什么必须放 xml-v30/：aapt2 link 会按最小 SDK 版本丢掉 XML 资源里比 minSdk 新的属性
+（本项目的 minSdk 是 21）。直接写在 res/xml/method.xml 里，属性会被静默删掉：实测
+最小 SDK 21 的产物只有 settingsActivity 与 supportsSwitchingToNextInputMethod 两个属性，
+改成 30 才保留。放带 v30 限定的目录后，Android 11+ 取这一份，低版本仍取 res/xml/ 那份。
+
+两份内容要一起改：这是同一份配置的两个版本级，不是两个功能。
+-->
+
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.osfans.trime.wanwen.MainActivity"
+    android:supportsInlineSuggestions="true"
+    android:supportsSwitchingToNextInputMethod="true">
+
+    <!-- Add default system subtype so we can properly set the icon and label -->
+    <subtype android:icon="@mipmap/ic_app_icon"
+        android:imeSubtypeExtraValue="AsciiCapable"
+        android:imeSubtypeMode="keyboard"
+        android:label="@string/trime_app_slogan"
+        android:name="@string/trime_app_name" />
+
+</input-method>

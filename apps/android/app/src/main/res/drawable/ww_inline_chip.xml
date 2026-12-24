@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 内联自动填充 chip 的底：自动填充服务只负责内容，背景由 IME 的 style 提供。
+     圆角与键盘键帽同口径；颜色由代码 setTint 成当前键帽色。 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FFFFFFFF" />
+    <corners android:radius="10dp" />
+</shape>

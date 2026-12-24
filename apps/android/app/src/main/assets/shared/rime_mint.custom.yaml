@@ -1,0 +1,12 @@
+# 薄荷（oh-my-rime）× 万象词库 的必需补丁
+#
+# 万象词库是同音多候选的重排词库：librime 的 script_translator 把
+# max_homophones 默认设为 1（src/rime/gear/script_translator.h:58），
+# 不写这一项，同一音节只会取到 1 个同音字，词库等于白装。
+#
+# grammar 段有意不写：它只有在 .gram 模型文件存在时才允许启用，否则
+# librime 部署会报错。模型是可选插件，由 GrammarPluginManager 在启用时
+# 写进本文件的标记段。
+patch:
+  translator/max_homophones: 8
+  translator/spelling_hints: 8
