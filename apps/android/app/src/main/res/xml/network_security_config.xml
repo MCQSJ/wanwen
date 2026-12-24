@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  万文输入法支持自托管（同步服务 / 自建语音识别服务如局域网或私有 CA 的 HTTPS）。
+  Android 7+ 默认仅信任系统内置 CA，拒签用户手动安装的私有根证书会导致 SSLHandshakeException。
+  这里同时信任系统 CA 与用户已安装的 CA，并保留自建内网明文 HTTP 兼容。
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -1,0 +1,5 @@
+MiSans 字体用于本应用的中文与数字显示。
+字体：MiSans（小米科技有限责任公司）
+许可：MiSans 字体知识产权许可协议；免费商用，允许嵌入应用，需注明使用 MiSans；
+不得改编或二次开发字体，不得单独再分发或售卖字体文件。
+许可全文：https://hyperos.mi.com/font/zh/download

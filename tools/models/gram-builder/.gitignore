@@ -1,0 +1,6 @@
+work/
+output/
+custom_corpora/
+hf_cache/
+__pycache__/
+*.pyc

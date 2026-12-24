@@ -1,0 +1,15 @@
+随包分发的词库来源
+====================
+
+词库：万象拼音（rime-wanxiang / rime-wanxiang-data）的 rime_mint.* 词表（dicts/ 目录）
+项目：https://github.com/amzxyz/rime-wanxiang
+数据：https://github.com/amzxyz/rime-wanxiang-data
+许可：CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+配置方案：薄荷输入法（oh-my-rime）
+项目：https://github.com/Mintimate/oh-my-rime
+许可：GPL-3.0 — 见同目录 LICENSE-mint.txt
+
+英文词库：雾凇拼音（rime-ice）的 rime_ice.en.dict.yaml（dicts/ 目录）
+项目：https://github.com/iDvel/rime-ice
+许可：GPL-3.0

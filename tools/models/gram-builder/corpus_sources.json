@@ -1,0 +1,142 @@
+{
+  "description": "万文内置词级语法模型 v4 黄金本地分桶语料配方（85% 真实人类日常口语/生活/对话 + 15% 科技百科兜底，单桶落盘本地永久复用）",
+  "sources": [
+    {
+      "name": "dialogue_social",
+      "category": "spoken_chat",
+      "weight": 0.25,
+      "candidates": [
+        {
+          "repo_id": "TingchenFu/ChineseDialogue",
+          "config": null,
+          "split": "train",
+          "data_files": ["lccc.jsonl", "douban.jsonl", "weibo.jsonl"],
+          "file_weights": [0.50, 0.25, 0.25],
+          "text_fields": ["dialogue", "dialog", "conversation", "conversations", "utterances", "messages", "text", "content"],
+          "strip_cjk_spaces": true,
+          "clean_mode": "dialogue"
+        },
+        {
+          "repo_id": "silver/lccc",
+          "config": null,
+          "split": "train",
+          "data_files": ["lccc_large.jsonl.gz"],
+          "text_fields": ["dialogue", "dialog", "conversation", "conversations", "text"],
+          "strip_cjk_spaces": true,
+          "clean_mode": "dialogue"
+        }
+      ]
+    },
+    {
+      "name": "life_dianping",
+      "category": "spoken_life",
+      "weight": 0.20,
+      "candidates": [
+        {
+          "repo_id": "yushangjinghong/dianping-three-source-merged",
+          "config": null,
+          "split": "train",
+          "data_files": ["reviews.jsonl.gz"],
+          "text_fields": ["content", "review", "comment", "text"],
+          "clean_mode": "dianping"
+        },
+        {
+          "repo_id": "yushangjinghong/dianping-three-source-merged",
+          "config": null,
+          "split": "train",
+          "text_fields": ["content", "review", "comment", "text"],
+          "clean_mode": "dianping"
+        }
+      ]
+    },
+    {
+      "name": "qa_zhihu",
+      "category": "spoken_qa",
+      "weight": 0.20,
+      "candidates": [
+        {
+          "repo_id": "wangrui6/Zhihu-KOL",
+          "config": null,
+          "split": "train",
+          "text_fields": ["INSTRUCTION", "RESPONSE"],
+          "shuffle": true,
+          "clean_mode": "zhihu"
+        },
+        {
+          "repo_id": "m-a-p/COIG-CQIA",
+          "config": "zhihu",
+          "split": "train",
+          "text_fields": ["instruction", "output"],
+          "shuffle": true,
+          "clean_mode": "zhihu"
+        }
+      ]
+    },
+    {
+      "name": "subtitles_mnbvc",
+      "category": "spoken_subtitle",
+      "weight": 0.20,
+      "candidates": [
+        {
+          "repo_id": "liwu/MNBVC",
+          "config": null,
+          "split": "train",
+          "data_files": ["parallel/subtitle/**/*.jsonl.gz"],
+          "text_fields": ["zh_text"],
+          "shuffle": true,
+          "clean_mode": "mnbvc_subtitle"
+        },
+        {
+          "repo_id": "FradSer/OpenSubtitles-en-zh-cn-20m",
+          "config": null,
+          "split": "train",
+          "text_fields": ["target"],
+          "shuffle": true,
+          "clean_mode": "subtitle"
+        }
+      ]
+    },
+    {
+      "name": "modern_web_edu",
+      "category": "news_tech_general",
+      "weight": 0.10,
+      "candidates": [
+        {
+          "repo_id": "opencsg/Fineweb-Edu-Chinese-V3",
+          "config": null,
+          "split": "train",
+          "text_fields": ["text", "content"],
+          "shuffle": true
+        },
+        {
+          "repo_id": "Ariana/chinese-fineweb-edu-v2_splitted_1_filtered",
+          "config": null,
+          "split": "train",
+          "text_fields": ["text", "content"],
+          "shuffle": true
+        },
+        {
+          "repo_id": "Linly-AI/Chinese-pretraining-dataset",
+          "config": null,
+          "split": "train",
+          "text_fields": ["text", "content"],
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "name": "wikipedia_zh",
+      "category": "encyclopedia",
+      "weight": 0.05,
+      "candidates": [
+        {
+          "repo_id": "ffatty/plaintext-wikipedia-full-chinese",
+          "config": null,
+          "split": "train",
+          "text_fields": ["text", "content"],
+          "shuffle": true
+        }
+      ]
+    }
+  ]
+}

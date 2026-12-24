@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+SPDX-FileCopyrightText: 2015 - 2026 Rime community
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- 启动即预编译词库：前台服务（数据同步类），Android 14+ 必须声明类型与对应权限 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <!-- 账号登录与同步要联网；服务器多半是局域网里的自建服务，因此允许明文 http -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- 在线语音识别：按住空格 / 点麦克风录一段 16 kHz 单声道 PCM 再上传；不授权时语音入口只提示 -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- 悬浮键盘：用 WindowManager + TYPE_APPLICATION_OVERLAY 摆一个浮在其他应用上面的键盘。
+         这是唯一的用途；没有它就不显示开关（见 SettingsPanel 的悬浮键盘行与 FloatingKeyboardRules） -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <application
+        android:name="com.osfans.trime.wanwen.WanwenApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:hasFragileUserData="true"
+        android:icon="@mipmap/ic_app_icon"
+        android:label="@string/trime_app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_app_icon_round"
+        android:theme="@style/Theme.TrimeAppTheme"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <service
+            android:name="com.osfans.trime.wanwen.WanwenImeService"
+            android:directBootAware="true"
+            android:exported="true"
+            android:label="@string/trime_app_name"
+            android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method" />
+        </service>
+
+        <!-- 启动即预编译：App 一打开就在后台把词库编好，不需要唤起键盘 -->
+        <service
+            android:name="com.osfans.trime.wanwen.WanwenWarmupService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <activity
+            android:name="com.osfans.trime.wanwen.OnboardingActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:label="万文输入法"
+            android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar" />
+
+        <activity
+            android:name="com.osfans.trime.wanwen.LoginActivity"
+            android:exported="false"
+            android:label="登录"
+            android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.osfans.trime.wanwen.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "library": "MiscBox/Design",
+  "library_commit": "8c103de",
+  "files": {
+    "10-foundation/tokens/colors.css": "4a35e01ff3bc7672",
+    "10-foundation/tokens/tokens.css": "ba2cb12db0d2ae7c",
+    "10-foundation/tokens/theme-dark.css": "a924c4bb730dcf0b",
+    "20-units/_board.css": "20c0ac0e5af11fb8",
+    "60-behaviors/ui.js": "d9ad6b0e8d48b753"
+  }
+}

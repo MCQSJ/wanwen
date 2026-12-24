@@ -1,0 +1,5987 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Wanwen IME
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+package com.osfans.trime.wanwen
+
+import android.Manifest
+import android.content.ClipDescription
+import android.content.ClipboardManager
+import android.content.Context
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.content.res.Configuration
+import android.graphics.Outline
+import android.graphics.RectF
+import android.graphics.drawable.GradientDrawable
+import android.inputmethodservice.InputMethodService
+import android.os.Build
+import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
+import android.os.SystemClock
+import android.provider.Settings
+import android.text.InputType
+import android.content.BroadcastReceiver
+import android.content.IntentFilter
+import android.view.InputDevice
+import android.view.MotionEvent
+import android.view.MotionEvent.PointerCoords
+import android.view.MotionEvent.PointerProperties
+import android.util.DisplayMetrics
+import android.util.Log
+import android.view.Gravity
+import android.view.KeyEvent
+import android.view.View
+import android.view.ViewGroup
+import android.view.ViewOutlineProvider
+import android.view.animation.PathInterpolator
+import android.view.WindowManager
+import android.view.inputmethod.EditorInfo
+import android.view.inputmethod.ExtractedTextRequest
+import android.view.inputmethod.InlineSuggestionsRequest
+import android.view.inputmethod.InlineSuggestionsResponse
+import android.view.inputmethod.InputConnection
+import android.widget.FrameLayout
+import android.widget.HorizontalScrollView
+import android.widget.LinearLayout
+import android.widget.TextView
+import android.widget.Toast
+import androidx.annotation.RequiresApi
+import androidx.core.content.ContextCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import com.osfans.trime.BuildConfig
+import com.osfans.trime.core.CandidateProto
+import com.osfans.trime.core.KeyModifiers
+import com.osfans.trime.core.KeyValue
+import com.osfans.trime.core.Rime
+import com.osfans.trime.core.RimeKeyMapping
+import com.osfans.trime.core.RimeMessage
+import com.osfans.trime.daemon.RimeDaemon
+import com.osfans.trime.daemon.RimeSession
+import com.osfans.trime.wanwen.audio.ChunkedTranscriber
+import com.osfans.trime.wanwen.audio.PcmRecorder
+import com.osfans.trime.wanwen.audio.PcmStartResult
+import com.osfans.trime.wanwen.config.ConfigEngine
+import com.osfans.trime.wanwen.config.DeployGate
+import com.osfans.trime.wanwen.config.DeployRecovery
+import com.osfans.trime.wanwen.config.PinyinScheme
+import com.osfans.trime.wanwen.inline.InlineAutofillApi30
+import com.osfans.trime.wanwen.net.AsrClient
+import com.osfans.trime.wanwen.net.AsrErrorText
+import com.osfans.trime.wanwen.net.AsrConfig
+import com.osfans.trime.wanwen.net.LlmCall
+import com.osfans.trime.wanwen.net.LlmCancelledException
+import com.osfans.trime.wanwen.net.LlmClient
+import com.osfans.trime.wanwen.net.LlmConfig
+import com.osfans.trime.wanwen.net.LlmErrorText
+import com.osfans.trime.wanwen.net.LlmPrompt
+import com.osfans.trime.wanwen.net.RewriteStyle
+import com.osfans.trime.wanwen.net.TranslateLanguage
+import com.osfans.trime.wanwen.ui2.WanwenAppUi
+import com.osfans.trime.wanwen.plugins.StaleModelCleanup
+import com.osfans.trime.wanwen.plugins.PluginRegistry
+import com.osfans.trime.wanwen.predict.BuiltinWordNextSource
+import com.osfans.trime.wanwen.predict.CandidateReranker
+import com.osfans.trime.wanwen.predict.CharNextPredictionSource
+import com.osfans.trime.wanwen.predict.CharNextSource
+import com.osfans.trime.wanwen.predict.ChineseWord
+import com.osfans.trime.wanwen.predict.CommitUndoGuard
+import com.osfans.trime.wanwen.predict.LearnedNextPredictionSource
+import com.osfans.trime.wanwen.predict.LearnedSymbolPredictionSource
+import com.osfans.trime.wanwen.predict.LearnedTrigramPredictionSource
+import com.osfans.trime.wanwen.predict.EnglishBiasCalculator
+import com.osfans.trime.wanwen.predict.EnglishSuggester
+import com.osfans.trime.wanwen.predict.EnglishSpacePeriodGuard
+import com.osfans.trime.wanwen.predict.EnglishTypingAssist
+import com.osfans.trime.wanwen.predict.PinyinTransitionCorrector
+import com.osfans.trime.wanwen.predict.GraphemeSelection
+import com.osfans.trime.wanwen.predict.LocalBigramStore
+import com.osfans.trime.wanwen.predict.PinyinBiasCalculator
+import com.osfans.trime.wanwen.predict.PredictionChain
+import com.osfans.trime.wanwen.predict.PredictionContext
+import com.osfans.trime.wanwen.predict.QuickUtilityKind
+import com.osfans.trime.wanwen.predict.QuickUtilityResult
+import com.osfans.trime.wanwen.predict.QuickUtilitySource
+import com.osfans.trime.wanwen.predict.EmailDomainPredictionSource
+import com.osfans.trime.wanwen.predict.RuleSymbolPredictionSource
+import com.osfans.trime.wanwen.predict.SmartPredictionEngine
+import com.osfans.trime.wanwen.predict.SymbolRules
+import com.osfans.trime.wanwen.predict.T9DigitBiasCalculator
+import com.osfans.trime.wanwen.predict.LearnableWord
+import com.osfans.trime.wanwen.predict.T9LockedInput
+import com.osfans.trime.wanwen.predict.T9Pinyin
+import com.osfans.trime.wanwen.predict.T9RailLock
+import com.osfans.trime.wanwen.sync.ClipboardSyncClient
+import com.osfans.trime.wanwen.sync.SyncScheduler
+import com.osfans.trime.wanwen.predict.WordBigramPredictionSource
+import com.osfans.trime.wanwen.predict.WordPrefixPredictionSource
+import com.osfans.trime.wanwen.rime.RimeCompat
+import com.osfans.trime.wanwen.stats.LocalStats
+import com.osfans.trime.wanwen.touch.BackspaceSwipePhase
+import com.osfans.trime.wanwen.touch.CursorSlideEditor
+import com.osfans.trime.wanwen.touch.CursorSlideMover
+import com.osfans.trime.wanwen.touch.CursorTextSnapshot
+import com.osfans.trime.wanwen.touch.OneHandMode
+import com.osfans.trime.wanwen.touch.SpatialHintMap
+import com.osfans.trime.wanwen.touch.ThumbOffsetCalibrator
+import com.osfans.trime.wanwen.touch.TouchCalibrationSlot
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import timber.log.Timber
+import java.io.File
+import java.util.ArrayDeque
+import java.text.BreakIterator
+import java.util.Locale
+import java.util.concurrent.atomic.AtomicBoolean
+import java.util.concurrent.atomic.AtomicInteger
+
+/** 键盘区当前顶着什么：键盘 / 符号 / 表情 / 剪贴板 / 常用语 */
+private enum class PanelKind {
+    NONE,
+    SYMBOL,
+    EMOJI,
+    CLIPBOARD,
+    PHRASE,
+}
+
+/** 层栈里的层 id（同一 id 在栈里只出现一次） */
+private const val LAYER_CANDIDATES = "candidates"
+private const val LAYER_MENU = "menu"
+private const val LAYER_EDIT = "edit"
+private const val LAYER_AI = "ai-assist"
+private const val LAYER_KEYBOARD = "keyboard-select"
+private const val LAYER_PANEL = "panel"
+private const val LAYER_NUMBERS = "numbers"
+private const val LAYER_VOICE = "voice"
+
+/** 调试用：Settings.Global 的「展开层最多几条」；0 = 不限制（与 wanwen_debug_dump 同一套开关） */
+private const val EXPAND_LIMIT_KEY = "wanwen_expand_limit"
+
+/**
+ * 候选栏的一行：要么是**本机学到的**预测词（[engineIndex] = -1，点了直接上屏、不经过引擎），
+ * 要么是引擎候选（[engineIndex] = 它在引擎那一页里的序号）。
+ */
+private data class DisplayRow(
+    val text: String,
+    val engineIndex: Int,
+    val comment: String = "",
+    /** 流式追加段：engineIndex 是全局序号，上屏用 selectCandidate(global = true) */
+    val global: Boolean = false,
+    /** 快捷工具行（rq 日期 / sj 时间 / 四则运算）：非空时点击走快捷上屏 */
+    val quickKind: QuickUtilityKind? = null,
+    /** 四则运算：光标前需要整体替换掉的算式长度（含末尾 `=`） */
+    val quickExpressionLength: Int = 0,
+)
+
+/** 快捷工具行在 DisplayRow 里的占位序号（区别于本地联想 -1 与引擎页内序号） */
+private const val QUICK_UTILITY_INDEX = -2
+private const val T9_RAW_DIGITS_INDEX = -3
+
+/**
+ * 候选栏里最多放几条联想。
+ *
+ * 旧值是 3（沿用旧 `PredictionEngine.MAX_RESULTS`），v2 合并器先放到 4，但候选槽固定常驻、
+ * 候选条本身可横滑，4 条并不是结构上限——主人问「为什么固定只有 4 个」问的就是这里。
+ * 现在与引擎的总上限共用同一个常量（[SmartPredictionEngine.MAX_RESULTS]），
+ * 两处不会再各写一个数字漂移。
+ */
+internal const val LOCAL_PREDICT_LIMIT = SmartPredictionEngine.MAX_RESULTS
+
+/**
+ * 万文输入法 v1 的输入法服务：自绘候选栏 + 自绘键盘，只借用 librime 引擎。
+ *
+ * 与引擎的分工：按键先进 RIME（`processKey`），引擎消化的结果通过
+ * `messageFlow` 回来——`CommitText` 上屏、`Composition` 写进**编辑框的组合文本**
+ * （`setComposingText`，拼音直接显示在输入框里并带下划线）、`PagedCandidates` 刷候选栏；
+ * 引擎不处理的键（`KeyMessage`）才转发给编辑框。
+ *
+ * 英文态（R-03）：按键不经过引擎，直接 `commitText` 小写字母，候选栏只留左侧胶囊。
+ *
+ * 上档（⇧）：中文态点一下 = 临时英文（英文词打完或按空格 / 标点 / 回车 / 再点 ⇧ 回中文）；
+ * 英文态单击 = 单次大写、双击 ≤400ms = 锁定大写、锁定后再点 = 解除。大写只作用在
+ * 直接 `commitText` 的字母上（中文态拼音不受影响）。
+ */
+class WanwenImeService : InputMethodService() {
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+
+    /**
+     * 引擎专用**串行后台线程**。
+     *
+     * librime 一次按键的 JNI 是 35–78ms（实测），原来跑在 `Dispatchers.Main` 上：
+     * 打字比引擎快、或组合变长时任务在主线程排队，实测单键从 745ms 涨到 7.5s——
+     * 这就是「开始顺、打一会儿就卡」的机制。搬到单线程后，UI 线程只管绘制与触摸，
+     * 引擎结果经 `messageFlow` 回到 Main 再更新视图（收集端在 Main 上，安全）。
+     */
+    private val engineThread = Dispatchers.Default.limitedParallelism(1)
+
+    /** P2.1 / P4.2：长串队列积压时合并中间帧 UI 刷新（最后一声必须 emit，绝不丢字） */
+    private val keyEmitCoalescer = KeyEmitCoalescer()
+
+    /** P4.1：引擎按键可排空队列（连续字母 / 九键数字 / 退格合并为一批，末批只构图一次） */
+    private val keyBatchQueue =
+        KeyBatchQueue(
+            onComposeCancel = { Rime.nativeRequestCancelCompose() },
+            onComposeReset = { Rime.nativeResetCancelCompose() },
+        )
+    private val keyBatchSignal = Channel<Unit>(Channel.CONFLATED)
+
+    /** debug 专用：AVD 上由 adb 广播驱动真实 KeyboardView 触摸（仅 BuildConfig.DEBUG 注册） */
+    private var debugInputReceiver: BroadcastReceiver? = null
+
+    /** T9 派生方案与当前引擎方案（切九键 / 回 26 键必须切 schema） */
+    /** 初始为空：首次 sync 必须向引擎真正查询/选中，不能假设引擎当前就是 rime_mint */
+    @Volatile
+    private var activeRimeSchema = ""
+
+    @Volatile
+    private var pendingSchemaId: String? = null
+
+    private lateinit var rime: RimeSession
+    private lateinit var settings: WanwenSettings
+
+    /** 本机统计：每按一个字母键、每上屏一个词都记一笔（不联网、不上报） */
+    private lateinit var localStats: LocalStats
+
+    /**
+     * 本机学习：上屏「A」之后又上屏「B」，就记一条 `A → B`。
+     *
+     * 两种 next 都记在这一张表里：词（[LocalBigramSource]）与符号（[LocalSymbolSource]，
+     * 例如 `你好 → ！`）。开关与显示共用「联想」那一项，关 = 不显示也不记。
+     */
+    private lateinit var localBigram: LocalBigramStore
+
+    /**
+     * 联想的唯一入口（v2）：符号 / 学习 / 单字 / 词库搭配混合排序，类型与来源都有配额，
+     * 不再按注册顺序一来源刷屏。静态资产表在后台 IO 线程加载完成后原子切换为完整引擎，
+     * 避免阻塞 `onCreate()` 主线程。
+     */
+    @Volatile
+    private lateinit var predictionEngine: SmartPredictionEngine
+
+    /**
+     * 联想链：**已经上屏的词**（最多 3 个）与它的作废时机。
+     *
+     * 单独抽成 `PredictionChain` 是因为退格也要动它：删掉已上屏的字 / 组合被删空，
+     * 候选栏就不许再挂着上一个词的联想（T-213：退格后候选残留）。
+     */
+    private val predictionChain = PredictionChain()
+    /** alpha79.3/79.4：统一上下文候选重排 + 前文感知双轨纠错 + 误学降权与词-拼音持久化 */
+    private val candidateReranker = CandidateReranker()
+    private lateinit var wordPinyinFile: File
+    private var hasGrammarModelCached: Boolean = false
+
+    /** 刚上屏多字词的一键退格整词撤回守门 */
+    private val commitUndoGuard = CommitUndoGuard()
+
+    // ---- 剪贴板提示（C-方案）----
+
+    /** 剪贴板提示策略：只读一次 / 敏感不读 / 同一条只提示一次 */
+    private var clipboardPolicy = ClipboardSuggestionPolicy()
+
+    /** 这个输入会话是不是已经读过剪贴板（Android 12+ 首读会弹系统提示，不能反复读） */
+    private var clipboardReadThisSession = false
+
+    /** 槽里正在显示的剪贴板建议；null = 没在显示 */
+    private var clipboardSuggestion: ClipboardSuggestion? = null
+
+    /**
+     * 读到了、但槽被候选 / 组合占着，先存着的那一条。
+     *
+     * 「复制验证码时正好有候选」是常态：以前这种时刻直接丢掉，候选清空后再也不会回来，
+     * 用户看到的就是「剪贴板功能是废的」。现在它留在这里，等 [updateSlot] 发现空槽再露。
+     */
+    private var clipboardPending: ClipboardSuggestion? = null
+
+    /** [clipboardPending] 的入队时刻（[SystemClock.uptimeMillis]）；超过 TTL 直接作废 */
+    private var clipboardPendingAt = 0L
+
+    /** 粘贴后用于撤销的原文与字数；只保留 4 秒 */
+    private var clipboardUndoText: String? = null
+    private var clipboardUndoChars = 0
+
+    /** 剪贴板条 / 撤销条；住在 SlotBar 的第三层 */
+    private var suggestionStrip: SuggestionStrip? = null
+
+    /** 剪贴板监听：只在输入视图可见期间注册 */
+    private var clipboardListener: ClipboardManager.OnPrimaryClipChangedListener? = null
+
+    /** 提示 / 撤销的延时收起代次：每次换状态 +1，旧计时器不许再动新状态 */
+    private var clipboardDismissToken = 0
+
+    /** 本机预测现在该给哪几条（组合中 / 联想关 / 没有 prev 时为空） */
+    private var localPredictions: List<String> = emptyList()
+
+    /** 轻量高频工具：rq 日期 / sj 时间 / 四则算式结果（纯 Kotlin，不进引擎排序） */
+    private val quickUtilitySource = QuickUtilitySource()
+    private var quickUtility: QuickUtilityResult? = null
+
+    /** 当前这一帧邮箱 / 网址后缀候选对应的剩余上屏片段（展示全文 → 补全动作） */
+    private var localEmailActions: Map<String, EmailDomainPredictionSource.Suggestion> = emptyMap()
+
+    private val emailDomainPrefs by lazy { getSharedPreferences("wanwen_email_domains", Context.MODE_PRIVATE) }
+
+    private val emailDomainSource by lazy {
+        EmailDomainPredictionSource(
+            frequencyOf = { key -> emailDomainPrefs.getInt(key, 0) },
+            onPicked = { key ->
+                emailDomainPrefs.edit().putInt(key, emailDomainPrefs.getInt(key, 0) + 1).apply()
+            },
+        )
+    }
+
+    /** 候选栏这一帧的行（本地在前、引擎在后，已按文本去重） */
+    private var displayRows: List<DisplayRow> = emptyList()
+
+    /** 展开层的行（跨段累积，用来把弹层序号换算成「本地 / 引擎全局序号」） */
+    private var expandRows: List<DisplayRow> = emptyList()
+
+    /**
+     * 刚刚点本地预测直接上屏：引擎那份候选仍属于**上一个**词，在它重新给出候选之前
+     * 不能再显示（否则会出现「上屏了人民，候选还在给中国的下一词」）。
+     */
+    private var engineCandidatesStale = false
+
+    private var candidateBar: CandidateBar? = null
+    private var expandedCandidatePanel: ExpandedCandidatePanel? = null
+    private var keyboardView: KeyboardView? = null
+    private var bubbleView: KeyBubbleView? = null
+    private var rootView: FrameLayout? = null
+    private var deployBanner: DeployBannerView? = null
+    private var panelView: PanelView? = null
+    private var slotBar: SlotBar? = null
+    private var topBar: TopBar? = null
+
+    /**
+     * 悬浮键盘窗口（T-179）：`TYPE_APPLICATION_OVERLAY` 的独立窗，不属于输入法窗口。
+     *
+     * 它存在时输入法窗口只留 1px（见 [applySizes]）：那 1px 不显示任何东西，
+     * 只负责让系统把输入连接继续绑在我们身上——`currentInputConnection` 在，键才上得了屏。
+     */
+    private var floatingWindow: FloatingKeyboardWindow? = null
+
+    /** 这个浮窗是**自动**弹出来的（横屏策略）：竖屏时只收它，用户手动开的不动 */
+    private var floatingByAuto = false
+
+    /** 用户主动开启过悬浮（区别于横屏自动策略）；停靠 / 隐藏后清零，下次输入框沿用 */
+    private var floatingUserPreferred = false
+
+    /** 正在执行自动显示 / 收起：挡掉 requestShowSelf 引起的 onStartInputView 递归 */
+    private var applyingFloating = false
+
+    /**
+     * 这一段输入是不是**活的**（输入法窗口露着、输入会话没结束）。
+     *
+     * 只看 `currentInputConnection != null` 不够：离开应用之后系统不会立刻把连接置空，
+     * 浮窗还以为能打字——随手点两下就改掉了后台那个输入框的草稿。窗口收起 / 会话结束都置 false。
+     */
+    private var inputViewLive = false
+
+    // ---- 内联自动填充（Android 11+）----
+    // 系统的凭据建议是**远程视图**：我们只负责摆位置，读不到内容、也不接管点击。
+    // controller 用 `Any` 存，字段上不出现 API 30 的类型（低版本连那个类都不加载）。
+    private var inlineScroll: HorizontalScrollView? = null
+    private var inlineHost: LinearLayout? = null
+    private var inlineController: Any? = null
+
+    /**
+     * 响应可能比输入视图更早到（系统在导航/换框时会先推一次）。
+     * 这时 controller 还没建，不能丢——先存着，`onCreateInputView` 建好 host 后立刻补上。
+     */
+    private var pendingInlineResponse: Any? = null
+    private var commandMenu: CommandMenuView? = null
+    private var keyboardSelect: KeyboardSelectPanel? = null
+    private var textEditPanel: TextEditPanel? = null
+    private var symbolPanel: SymbolPanel? = null
+    private var emojiPanel: EmojiPanel? = null
+
+    /** 当前输入框的回车是动作型（发送 / 前往 / 搜索 / 下一项 / 完成）还是换行 */
+    private var enterIsAction = false
+
+    /** 动作型回车上要写的两个字 */
+    private var enterLabel = ""
+
+    /** 动作型回车要执行的 EditorInfo 动作（发送 / 搜索 / 前往 / 下一项 / 完成） */
+    private var enterActionId = EditorInfo.IME_ACTION_NONE
+
+    /** 键盘区当前顶着谁（面板与键盘互斥，总高不变） */
+    private var panelKind = PanelKind.NONE
+
+    /**
+     * 层栈：**唯一**的「现在盖着哪几层」真相源（候选展开 / 菜单 / 编辑 / 键盘选择 / 面板 /
+     * 数字层 / 语音）。返回键只弹栈顶，不再靠 panelKind + 各 View visibility 各记一套。
+     */
+    private val layers = LayerStack()
+
+    /** 这一次 BACK 已经被用来关掉栈顶那一层：UP 必须一起吞掉，不能再让默认实现收键盘 */
+    private var backConsumedForLayer = false
+
+    /**
+     * **不**在返回键之后把键盘要回来。
+     *
+     * 层栈空了以后，BACK 就是「收键盘」——这是层栈的最后一层（IA §5）。
+     * 早先那套「关面板后 600ms 内把输入视图重新 show 一次」的兜底已经删除：
+     * 实测那条路径会让窗口重新 show 出来却收不到触摸（看得见、点不动），
+     * 宁可让 App 按标准行为收起键盘，也不留一个假键盘。
+     */
+
+    /** 语音插件注册表：没有可用插件时工具栏不出现语音图标（不摆灰键） */
+    private val pluginRegistry by lazy { PluginRegistry(this) }
+
+    // ---- 在线语音识别 ----
+
+    /** 这一轮录音；只在「按住说话」期间存在，收工即置空 */
+    private var voiceRecorder: PcmRecorder? = null
+
+    /** V3：起录失败的真实原因；用户随后抬手时保留它，不被笼统「录音没准备好」覆盖 */
+    private var voiceStartError: String? = null
+
+    /** 正在等接口回话：这期间再按语音只提示，不开第二路，免得两段落音叠着传 */
+    private var voiceBusy = false
+
+    /** 正在进行的语音识别协程：切框 / 服务销毁时可取消 */
+    private var voiceJob: Job? = null
+
+    /** 后台起录协程：finish/cancel 要等它落地，避免 start 与 stop 竞态 */
+    private var voiceStartJob: Job? = null
+
+    /** AI 助手面板 / 在途请求 / 原文与一步撤销快照 */
+    private var aiPanel: AiAssistPanel? = null
+    private var aiCall: LlmCall? = null
+    private var aiJob: Job? = null
+    private var aiSourceText: String = ""
+    private var aiSourceSnapshot: String = ""
+    private var aiSourceHadSelection: Boolean = false
+    private var aiResultText: String = ""
+    private var aiUndoSource: String? = null
+    private var aiUndoResult: String? = null
+
+    /** 文字编辑面板扩选模式的锚点与活动端（-1 = 未初始化） */
+    private var selectionAnchor = -1
+    private var selectionFocus = -1
+
+    /**
+     * 当前输入会话的代次。录音开始时记下，识别结果回来时对不上就丢弃——
+     * 否则用户在等识别时切到另一个输入框，晚到的文字会落进**新**输入框。
+     */
+    private var inputSession = 0
+    private var voiceSession = 0
+
+    /** 主线程投递：识别在后台线程回话，上屏必须回主线程（Service 本身没有 `runOnUiThread`） */
+    private val uiHandler = Handler(Looper.getMainLooper())
+
+    /** 面板搜索框是否激活：激活时窗口加高，让结果与字母键同时看得见 */
+    private var panelSearchMode = false
+
+
+    /** 本次部署是否失败 / 提示条是否已被关掉（关掉后本条 session 不再弹） */
+    private var deployFailed = false
+    private var bannerDismissed = false
+
+    /** 候选栏里现在是不是那条「正在准备词库…」 */
+    private var deployProgressShown = false
+
+    private var candidates: List<CandidateProto> = emptyList()
+    private var candidateStreamBase = 0
+    private var candidateStreamGeneration = 0
+    private var candidateLoadMoreInFlight = false
+    private var highlighted = 0
+    private var hasPrevPage = false
+    private var hasNextPage = false
+
+    /** 引擎当前的组合串（拼音串） */
+    private var composingText = ""
+
+    /** 拼音偏置（实验）：组合串变化时算一次，结果缓存在计算器里 */
+    private val pinyinBias = PinyinBiasCalculator(frequencyWeighted = true)
+
+    /** 最近一次推到键盘的偏置缓存键（含模式 / 前缀 / 九键）：没变化就不重算、不重设 */
+    private var touchBiasKey: String? = null
+
+    /** 英文 Bigram / Trigram 偏置 + 当前英文词前缀（空格 / 标点 / 回车 / 换框清空） */
+    private val englishBias = EnglishBiasCalculator()
+    private val t9DigitBias = T9DigitBiasCalculator()
+    private val englishWord = StringBuilder()
+    /** 纯英文即时上屏的当前英文缓冲词（进入候选补全；与偏置用的尾部缓冲分开） */
+    private val englishComposing = StringBuilder()
+    private val spacePeriodGuard = EnglishSpacePeriodGuard()
+    private var spaceGuardBypassClear = false
+    /** 点选英文候选词自动补空格后的待贴合状态（紧接输入标点时自动删前置空格） */
+    private var englishAutoSpacePending = false
+    private var lastEnglishWord: String? = null
+
+    /** 当前落点校准存档槽：26 键与九键各自独立 */
+    private var calibrationSlot: TouchCalibrationSlot = TouchCalibrationSlot.LETTERS
+
+    /** 退格左滑快删会话状态（由键盘手势经回调驱动） */
+    private var deleteSwipeActive = false
+    private var deleteSwipeComposing = false
+    private var deleteSwipeT9 = false
+    private var deleteSwipeAnchorLeft = 0
+    private var deleteSwipeAnchorRight = 0
+    private var deleteSwipeOrigStart = 0
+    private var deleteSwipeOrigEnd = 0
+    private var deleteSwipeBefore = ""
+    /** 左滑退格松手删掉多字后，挂在顶部胶囊上的一键恢复文本 */
+    private var deleteSwipeUndoText: String? = null
+    private var deleteSwipeSelected = 0
+
+    /**
+     * 组合串（拼音）**是否写进编辑框**。
+     *
+     * 固定为 false：拼音只在输入法自己的候选行左侧显示，编辑框保持干净——
+     * 微信输入法就是这个行为（主人的原话：「打字不要先把英文传到编辑框，而是显示在输入法里面」）。
+     * 以前 `setComposingText(preedit)` 会把 `nihao` 连同下划线塞进输入框，
+     * 上屏时才被替换掉，看起来像「先打了一串英文再变中文」。
+     *
+     * 保留这个开关与 [composingShown] 的原因是：万一某些编辑器需要组合区
+     * （终端 / 老式 WebView），改一行就能切回去。
+     */
+    private var inlineComposing = false
+
+    /** 当前是否已经把组合串写进了编辑框（用来决定何时 finish） */
+    private var composingShown = false
+
+    /** 英文态 */
+    private var asciiMode = false
+
+    /** 九键（T9）当前已送进引擎的原始数字 / 分隔串；只在 9 键布局生效 */
+    private val t9Digits = StringBuilder()
+
+    /** alpha75 九键左侧音节栏锁定：当前锁定的首音节 + 到分隔符为止的锁前缀（退格校验） */
+    private var t9LockedSyllable: String? = null
+    private var t9LockedPrefix: String? = null
+
+    /** alpha75 26 键中文落点亚军：位置 → 字母（与 native 侧音节图同步） */
+    private val spatialHints = SpatialHintMap()
+
+    /** 26 键中文已输入（未上屏）字母数，兼作落点亚军的位置序号 */
+    private var spatialInputLen: Int = 0
+    private val t9RailPunctuation = listOf("，", "。", "？", "！", "、", "：", "；", "…")
+
+    /**
+     * 当前输入框的键位与隐私档位。
+     *
+     * 输入连接变化时在 [onStartInput] / [onStartInputView] 里重算——后者手里那份
+     * `EditorInfo` 才是「用户正要打字的这个输入框」的权威来源，所以以后者为准。
+     */
+    private var inputProfile = InputProfile.normal()
+
+    /** 中文态点 ⇧ 进的那次临时英文：按词结束，结束即回中文 */
+    private var asciiOneShot = false
+
+    /** 上档状态 */
+    private var shiftState = ShiftState.OFF
+
+    /** 上一次点 ⇧ 的时刻，用来判双击 */
+    private var lastShiftTapMs = 0L
+
+    /** 系统手势区高度，设置改动时重算总高要用 */
+    private var insetBottom = 0
+
+    /** 左右安全区（挖孔 / 曲面屏）：键盘左右留白取「设置值」与它的较大者 */
+    private var insetLeft = 0
+    private var insetRight = 0
+
+
+    /** 设置改动回调：同一实例注册 / 注销，避免泄漏 */
+    private val prefsListener: () -> Unit = { applyPreferences() }
+
+    override fun onCreate() {
+        super.onCreate()
+        // 带模型时代的 .gram / grammar patch 会留在用户目录里，覆盖安装不会删；
+        // 留着就是每次按键都去 400MB trie 上查（实测单键 2.4–7.5 秒）。先清掉再起引擎。
+        StaleModelCleanup.runOnce(this)
+        settings = WanwenSettings(this)
+        settings.addListener(prefsListener)
+        EnglishSuggester.ensureLoaded(applicationContext)
+        localStats = LocalStats(this)
+        localBigram = LocalBigramStore(File(filesDir, LocalBigramStore.FILE_NAME))
+        activeBigram = localBigram
+        activeService = this
+        wordPinyinFile = File(filesDir, "wanwen_word_pinyin.tsv")
+        scope.launch(Dispatchers.IO) {
+            runCatching {
+                if (wordPinyinFile.isFile) {
+                    candidateReranker.decodeWordPinyins(wordPinyinFile.readText(Charsets.UTF_8))
+                }
+            }
+        }
+        // 先用轻量来源就绪（不阻塞 onCreate 主线程），静态大表在后台 IO 线程加载后原子切换
+        predictionEngine =
+            SmartPredictionEngine(
+                sources =
+                    listOf(
+                        LearnedSymbolPredictionSource(localBigram),
+                        RuleSymbolPredictionSource(),
+                        LearnedTrigramPredictionSource(localBigram),
+                        LearnedNextPredictionSource(localBigram),
+                    ),
+                isSuppressed = localBigram::isDemoted,
+            )
+        reloadStaticPredictionTables()
+        clipboardPolicy =
+            ClipboardSuggestionPolicy(
+                initialSeenHash = settings.clipboardPromptedHash,
+            )
+        // 兼容层要在起引擎之前 init：applySaved 要按已保存的开关补 custom.yaml
+        RimeCompat.init(this)
+        rime = RimeDaemon.createSession(javaClass.name)
+        SyncScheduler.schedulePeriodic(this)
+        com.osfans.trime.wanwen.config.DictUpdateScheduler.syncSchedule(this)
+        recoverStaleDeploy()
+        scope.launch {
+            rime.run { messageFlow }.collect { onRimeMessage(it) }
+        }
+        // P4.1：单消费者按批吃键（队列里连续同类型键只构图一次）
+        scope.launch(engineThread) {
+            for (ignored in keyBatchSignal) {
+                while (true) {
+                    val batch = keyBatchQueue.pollBatch() ?: break
+                    handleKeyBatch(batch)
+                }
+            }
+        }
+        scope.launch(engineThread) {
+            rime.runOnReady {
+                setCandidatePagingMode(true)
+            }
+        }
+        // 开关落回引擎：模糊音 / 纠错写的是配置，重启后 option 也得跟已保存的状态一致
+        scope.launch(engineThread) {
+            rime.runOnReady { RimeCompat.applySaved(this@WanwenImeService.rime) }
+        }
+        // 部署进度与「谁触发的」无关：预热服务先跑起来、键盘后弹出来的那次也要看得见
+        scope.launch {
+            RimeDaemon.deploying.collect { onDeployProgress(it) }
+        }
+        Timber.d("WanwenImeService created")
+        // 设置页 → 悬浮键盘的唯一通道（同进程直连；服务死了设置页会显示「未运行」）
+        FloatingKeyboardBridge.attach(this)
+        if (BuildConfig.DEBUG) registerInputDebugReceiver()
+    }
+
+    override fun onDestroy() {
+        settings.removeListener(prefsListener)
+        // 浮窗属于本服务的输入链路，服务没了它就是一块点不动的画：先摘掉
+        floatingWindow?.hide()
+        floatingWindow = null
+        FloatingKeyboardBridge.detach(this)
+        debugInputReceiver?.let { runCatching { unregisterReceiver(it) } }
+        debugInputReceiver = null
+        // 语音录音器与在途识别先收：麦克风是系统独占资源，服务都销毁了还开着就是泄漏
+        cancelVoiceCapture()
+        stopClipboardWatch()
+        uiHandler.removeCallbacksAndMessages(null)
+        // 最后一次落盘并停掉后台线程：词对是攒着写的，这里不收口就丢最近这一小段
+        if (activeService === this) activeService = null
+        if (::localBigram.isInitialized) {
+            localBigram.close()
+            if (activeBigram === localBigram) activeBigram = null
+        }
+        scope.cancel()
+        candidateBar = null
+        expandedCandidatePanel = null
+        keyboardView = null
+        bubbleView = null
+        rootView = null
+        deployBanner = null
+        panelView = null
+        slotBar = null
+        topBar = null
+        suggestionStrip = null
+        inlineScroll = null
+        inlineHost = null
+        inlineController = null
+        pendingInlineResponse = null
+        commandMenu = null
+        keyboardSelect = null
+        textEditPanel = null
+        aiPanel = null
+        symbolPanel = null
+        emojiPanel = null
+        RimeDaemon.destroySession(javaClass.name)
+        super.onDestroy()
+    }
+
+    // ---- 界面 ----
+
+    override fun onCreateInputView(): View {
+        val banner = DeployBannerView(this, onRetry = ::retryDeploy, onClose = ::dismissDeployBanner)
+        banner.visibility = View.GONE
+        val bar =
+            CandidateBar(
+                context = this,
+                onSelect = ::selectCandidateOnPage,
+                onPage = ::changePage,
+            ).apply {
+                // 展开层按「全局 offset + 条数」分段取候选（滚到底追加），选也按全局序号选
+                onExpandRequest = { offset, count ->
+                    requestExpandedCandidates(offset, count)
+                    layers.push(layer(LAYER_CANDIDATES) { dismissCandidates() })
+                }
+                onExpandDismissed = { layers.remove(LAYER_CANDIDATES) }
+                onSelectGlobal = ::selectCandidateGlobal
+                onLongPressAction = ::handleCandidateLongPressAction
+                onLoadMore = ::loadMoreCandidates
+            }
+        val bubble = KeyBubbleView(this)
+        val keyboard =
+            KeyboardView(
+                context = this,
+                hapticMode = settings.hapticMode,
+                onKey = ::dispatchKey,
+                onBubble = { rect, label -> showBubble(rect, label) },
+                onVoiceStart = ::startVoiceCapture,
+                onVoiceEnd = ::finishVoiceCapture,
+            ).apply {
+                onT9RailPick = ::onT9RailPick
+                geometry = geometryForCurrentOrientation()
+                bubbleEnabled = settings.bubbleEnabled
+                deformEnabled = settings.deformEnabled
+                touchEnhance = settings.touchEnhance
+                misTouchGuardEnabled = settings.touchGuard
+                onRescueHit = { localStats.onTouchRescue() }
+                onBubbleStyled = { rect, label, accent -> showBubble(rect, label, accent) }
+                onCursorSlide = ::moveCursorBySpaceSlide
+                onDeleteSwipe = ::handleDeleteSwipe
+                applyTouchCalibration(loadCalibrationState(calibrationSlotForLayout(KeyLayout.letters)))
+                onCalibrationUpdated = { state -> maybeSaveCalibration(state) }
+                oneHandMode = oneHandMode()
+                onOneHandSwitch = {
+                    settings.oneHand =
+                        if (settings.oneHand == OneHandSetting.LEFT) OneHandSetting.RIGHT else OneHandSetting.LEFT
+                    applyPreferences()
+                }
+                onOneHandReset = {
+                    settings.oneHand = OneHandSetting.OFF
+                    applyPreferences()
+                }
+            }
+        // 剪辑板 / 常用语共用一块面板（只有剪贴板一个页签，工具栏各给一个入口）
+        val panel =
+            PanelView(
+                context = this,
+                settings = settings,
+                onInsert = ::insertFromPanel,
+                onDismiss = ::hideAfterTap,
+                clipboardOnly = true,
+                // 密码框里一次都不读系统剪贴板（面板里的「最近」也不该出现密码）
+                isSensitiveInput = { inputProfile.sensitive },
+            ).apply {
+                visibility = View.GONE
+                onHide = { hideKeyboard() }
+                onSearchModeChange = { on ->
+                    panelSearchMode = on
+                    // 搜索不输入中文，候选没用：槽里换回工具栏（不是把控件 GONE 掉，
+                    // 槽位高度恒定，改的只是槽里放谁）
+                    updateSlot(animate = false)
+                }
+            }
+        // 符号 / 表情面板铺满 stage（会盖住顶部槽位），所以左上返回、退格与「收起键盘」
+        // 由它们自己的标题栏给——全输入法每个界面只有一个返回落点。
+        val symbols =
+            SymbolPanel(this) { insertFromPanel(it, false) }.apply {
+                visibility = View.GONE
+                onBack = { closePanel() }
+                onHide = { hideKeyboard() }
+                onBackspace = { deleteOneGrapheme() }
+            }
+        val emoji =
+            EmojiPanel(this) { insertFromPanel(it, false) }.apply {
+                visibility = View.GONE
+                onBack = { closePanel() }
+                onHide = { hideKeyboard() }
+                onBackspace = { deleteOneGrapheme() }
+            }
+
+        // 顶栏：右侧五个核心动作（键盘选择 · 编辑 · 表情 · 语音 · 收起）；菜单收进左侧品牌入口
+        val top =
+            TopBar(this).apply {
+                voiceEnabled = hasVoicePlugin()
+                // 插件注册可能晚于 InputView 创建：再补一次，避免明明有 ASR 却一直画灰
+                post { voiceEnabled = hasVoicePlugin() }
+                onAction = ::onTopAction
+                onMenu = { openCommandMenu() }
+                onQuickSymbol = { commitSymbol(it) }
+                // 面板打开时左上出现返回钮（与面板标题栏的返回同一落点）
+                onBack = { closePanel() }
+            }
+        val menu =
+            CommandMenuView(this).apply {
+                onCommand = ::onMenuCommand
+                onDismiss = { layers.remove(LAYER_MENU) }
+                // 满幅面板盖住顶栏槽：面板里也要能直接收起键盘（与符号 / 表情同一落点）
+                onHide = { hideKeyboard() }
+            }
+        // 键盘选择：满幅 4 列网格，只列真实可用项
+        val select =
+            KeyboardSelectPanel(this, kbdSelectHost).apply {
+                onBack = { closeKeyboardSelect() }
+                onHide = { hideKeyboard() }
+            }
+        // 文字编辑面板：与键盘/面板同一层，打开时盖住键区
+        val editor =
+            TextEditPanel(this).apply {
+                onAction = ::onEditAction
+                // 面板自己的返回钮也必须**移层**：只 GONE 会把 LAYER_EDIT 留在栈顶，
+                // 下一次物理返回就被一个空层吃掉（T-213：编辑面板返回后要点两次）。
+                onBack = { closeTextEdit() }
+                onHide = { hideKeyboard() }
+                visibility = View.GONE
+            }
+
+        val aiAssist =
+            AiAssistPanel(this).apply {
+                onConfigChanged = { requestAiGeneration() }
+                onGenerate = { requestAiGeneration() }
+                onStop = { stopAiGeneration() }
+                onReplace = { replaceAiResult() }
+                onUndo = { undoAiResult() }
+                onOpenSettings = { openAiSettings() }
+                onBack = { closeAiPanel() }
+                onHide = { hideKeyboard() }
+                visibility = View.GONE
+            }
+
+        // 候选原地展开层：与键盘本体同住 keys 帧容器，展开时只盖住键区，不遮挡上方聊天/编辑区
+        val expandedPanel =
+            ExpandedCandidatePanel(this).apply {
+                hapticMode = settings.hapticMode
+                onBackspace = { dispatchKey(Key(label = "", kind = KeyKind.FUNCTION, action = KeyAction.Backspace)) }
+                onClear = {
+                    if (t9Digits.isNotEmpty()) clearT9Input() else clearCompositionForDelete()
+                    dismissCandidates()
+                }
+                onCollapse = { dismissCandidates() }
+            }
+        bar.inlineExpandHost = expandedPanel
+
+        // 键盘区（键盘本体 + 候选原地展开层）：大面板仍是盖在它和槽位之上的整块面，见下面的 stage
+        val keys = FrameLayout(this).apply {
+            addView(
+                keyboard,
+                FrameLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                ),
+            )
+            addView(
+                expandedPanel,
+                FrameLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                ),
+            )
+        }
+
+        // 系统的凭据建议落在这条横滑容器里：只占槽底 52dp，组合时上方的拼音行照旧空着。
+        // 里面的子视图由系统跨进程渲染，我们只管摆放：不设点击监听（设了就把系统的
+        // 自动填充动作顶掉）、不读内容、不改它的背景。
+        val inlineHost =
+            LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.CENTER_VERTICAL
+            }
+        val inlineScroll =
+            HorizontalScrollView(this).apply {
+                isHorizontalScrollBarEnabled = false
+                // 外容器负责「不贴屏幕」：左右各 12dp，内容可滚进 padding，不被裁。
+                // chip 自己的 8dp 只是内容内边距，不能当槽位外边距。
+                setPadding(dp(WanwenSpec.INLINE_SIDE_PADDING_DP), 0, dp(WanwenSpec.INLINE_SIDE_PADDING_DP), 0)
+                clipToPadding = false
+                addView(
+                    inlineHost,
+                    ViewGroup.LayoutParams(
+                        ViewGroup.LayoutParams.WRAP_CONTENT,
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                    ),
+                )
+            }
+        val inlineClose =
+            TextView(this).apply {
+                text = "×"
+                textSize = 22f
+                gravity = Gravity.CENTER
+                setTextColor(ImeTheme.inkSecondary)
+                contentDescription = "关闭输入建议"
+                setOnClickListener { clearInlineSuggestions() }
+            }
+        val inlineContainer =
+            LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.CENTER_VERTICAL
+                addView(
+                    inlineScroll,
+                    LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1f),
+                )
+                addView(
+                    inlineClose,
+                    LinearLayout.LayoutParams(dp(36f), ViewGroup.LayoutParams.MATCH_PARENT),
+                )
+            }
+
+        // 剪贴板 / 撤销条：住在同一个槽里的第三层，优先级在内联凭据之后。
+        // 它只画一行，不参与候选栏的滑动/翻页，避免「在候选上滑」和「点粘贴」混在一起。
+        val suggestion =
+            SuggestionStrip(this).apply {
+                onPaste = ::onClipboardPaste
+                onDismiss = ::onClipboardDismiss
+                onUndo = ::onClipboardUndo
+            }
+
+        // 工具栏 / 候选栏 / 剪贴板条 / 系统凭据建议住进**同一条 58dp 固定槽**：
+        // 无候选时露工具栏、有候选时露候选（SlotPolicy 定优先级），键盘顶边永远在同一个 y 上。
+        // 槽位高度固定、不隐藏、组合不加高——切数字层 / 符号表情 / 面板都不再跳高。
+        val slot =
+            SlotBar(this).apply {
+                bind(bar, inlineContainer, suggestion, top)
+            }
+
+
+        // stage = 「槽位 + 键区」这块整面，外加盖在它上面的所有层（面板 / 菜单 / 编辑 / 键盘选择）。
+        // 面板要用**满幅**：从槽位上沿一直铺到键盘底（IA §1.1），所以它盖住槽位，
+        // 而不是只占键区那 235dp——只占键区时两排 84dp 的格子会被切掉半行。
+        // 面板自己的标题栏负责左上返回（符号 / 表情 / 剪贴板 / 编辑同一落点）。
+        val stage =
+            FrameLayout(this).apply {
+                clipChildren = false
+                addView(
+                    LinearLayout(this@WanwenImeService).apply {
+                        orientation = LinearLayout.VERTICAL
+                        addView(
+                            slot,
+                            LinearLayout.LayoutParams(
+                                ViewGroup.LayoutParams.MATCH_PARENT,
+                                dp(WanwenSpec.SLOT_BAR_HEIGHT_DP),
+                            ),
+                        )
+                        addView(
+                            keys,
+                            LinearLayout.LayoutParams(
+                                ViewGroup.LayoutParams.MATCH_PARENT,
+                                0,
+                                1f,
+                            ),
+                        )
+                    },
+                    FrameLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                    ),
+                )
+                for (layerView in listOf(symbols, emoji, panel, menu, editor, aiAssist, select)) {
+                    addView(
+                        layerView,
+                        FrameLayout.LayoutParams(
+                            ViewGroup.LayoutParams.MATCH_PARENT,
+                            ViewGroup.LayoutParams.MATCH_PARENT,
+                        ),
+                    )
+                }
+            }
+
+        val column =
+            LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                clipChildren = false
+                addView(
+                    banner,
+                    LinearLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                        dp(WanwenSpec.DEPLOY_BANNER_HEIGHT_DP),
+                    ).apply {
+                        marginStart = dp(WanwenSpec.DEPLOY_BANNER_MARGIN_H_DP)
+                        marginEnd = dp(WanwenSpec.DEPLOY_BANNER_MARGIN_H_DP)
+                        topMargin = dp(WanwenSpec.DEPLOY_BANNER_MARGIN_TOP_DP)
+                    },
+                )
+                // 工具栏不再单独占一行：它住在 stage 顶部的固定槽里（SlotBar 的第四层），
+                // 与候选 / 剪贴板互斥——两条常驻会把键盘顶高 52dp，切层时还会来回跳。
+                addView(
+                    stage,
+                    LinearLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                        0,
+                        1f,
+                    ),
+                )
+            }
+
+        // 气泡是键盘的同级浮层：键帽顶边距键盘顶只有 6dp，气泡要浮到候选栏上去
+        val root =
+            FrameLayout(this).apply {
+                clipChildren = false
+                val r = dp(16f).toFloat()
+                background =
+                    GradientDrawable().apply {
+                        setColor(WanwenSpec.COLOR_KEYBOARD_CANVAS)
+                        cornerRadii = floatArrayOf(r, r, r, r, 0f, 0f, 0f, 0f)
+                    }
+                outlineProvider =
+                    object : ViewOutlineProvider() {
+                        override fun getOutline(
+                            view: View,
+                            outline: Outline,
+                        ) {
+                            if (floatingActive || view.width <= 0 || view.height <= 0) {
+                                outline.setEmpty()
+                                return
+                            }
+                            val corner = dp(16f)
+                            outline.setRoundRect(0, 0, view.width, view.height + corner, corner.toFloat())
+                        }
+                    }
+                clipToOutline = true
+                addView(
+                    column,
+                    FrameLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                    ),
+                )
+                addView(
+                    bubble,
+                    FrameLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                    ),
+                )
+            }
+
+        ViewCompat.setOnApplyWindowInsetsListener(root) { view, insets ->
+            // 底部取 systemBars，左右取 systemBars **并上** displayCutout（挖孔在横屏时
+            // 往往只出现在 displayCutout 里，只读 systemBars 会漏）
+            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            val cut = insets.getInsets(WindowInsetsCompat.Type.displayCutout())
+            val newBottom = maxOf(bars.bottom, cut.bottom)
+            val newLeft = maxOf(bars.left, cut.left)
+            val newRight = maxOf(bars.right, cut.right)
+            val changed = newBottom != insetBottom || newLeft != insetLeft || newRight != insetRight
+            insetBottom = newBottom
+            insetLeft = newLeft
+            insetRight = newRight
+            if (changed) {
+                // 安全区变了（旋屏 / 折叠 / 分屏）：键距与总高都要按新值重算
+                keyboardView?.geometry = geometryForCurrentOrientation()
+                Timber.d("insets: bottom=$insetBottom left=$insetLeft right=$insetRight")
+            }
+            applySizes(view)
+            insets
+        }
+        ViewCompat.requestApplyInsets(root)
+
+        candidateBar = bar
+        expandedCandidatePanel = expandedPanel
+        slotBar = slot
+        // 新的一次输入视图：上一份视图记的槽内容作废，第一帧读数必须重新打
+        lastSlotContent = null
+        suggestionStrip = suggestion
+        keyboardView = keyboard
+        // A1：语音浮层直接挂到 root 顶层（column 之上、bubble 之下），自然铺满槽位+键区+底部安全区
+        keyboard.voiceHost = root
+        bubbleView = bubble
+        panelView = panel
+        topBar = top
+        commandMenu = menu
+        keyboardSelect = select
+        textEditPanel = editor
+        aiPanel = aiAssist
+        symbolPanel = symbols
+        emojiPanel = emoji
+        rootView = root
+        deployBanner = banner
+        this.inlineScroll = inlineScroll
+        applyHapticModes()
+        this.inlineHost = inlineHost
+        // 内联自动填充的 controller 必须等视图建好才建（它要往 host 里加远程视图）。
+        // `onCreateInlineSuggestionsRequest` 可能比这里更早来，那次照样返回合法请求，
+        // 只是响应到了还没地方摆 —— 见 InlineAutofillApi30.handle 的空 controller 分支。
+        inlineController =
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                InlineAutofillApi30.create(this, inlineHost) { show ->
+                    Timber.d("inline visibility: %s", show)
+                    slot.showInline(show)
+                    // 内联凭据条也占一格高度：根窗口必须跟着增减，否则它会压在键区上
+                    updateSlot()
+                    rootView?.let { applySizes(it) }
+                }
+            } else {
+                null
+            }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            val buffered = pendingInlineResponse
+            if (buffered is InlineSuggestionsResponse) {
+                Timber.d("inline: replay buffered response")
+                InlineAutofillApi30.handle(inlineController, buffered)
+                pendingInlineResponse = null
+            }
+        }
+
+        applyDeployState()
+        // 键盘有可能是「部署正在进行中」才被唤起的：StateFlow 的首帧在候选栏还不存在时就发过了，
+        // 这里按当前值补一次，否则用户看到的还是一句「输入拼音」
+        deployProgressShown = RimeDaemon.deploying.value
+        bar.setDeploying(deployProgressShown)
+        syncCandidatesToUi()
+        applyShiftVisual()
+        panelKind = PanelKind.NONE
+        updateSlot(animate = false)
+        updateEnterAction(currentInputEditorInfo)
+        Timber.d(
+            "onCreateInputView, landscape=${!isPortrait()} h=${settings.keyboardHeightDp}dp " +
+                "bottom=${settings.bottomAreaDp}dp enterAction=$enterIsAction",
+        )
+        return root
+    }
+
+    /** 造一层：id + 收起动作（层栈只认这两个） */
+    private fun layer(
+        id: String,
+        close: () -> Unit,
+    ): ImeLayer =
+        object : ImeLayer {
+            override val id: String = id
+
+            override fun close() = close()
+        }
+
+    private fun dp(value: Float): Int = (value * resources.displayMetrics.density).toInt()
+
+    // ---- 尺寸（竖屏按设置，横屏按屏高比例压缩）----
+
+    private fun isPortrait(): Boolean =
+        resources.configuration.orientation != Configuration.ORIENTATION_LANDSCAPE
+
+    /**
+     * 屏幕可用高度（px）。
+     *
+     * 不用 `getRealMetrics` 的 2400/1080 之类写死值，也不信缓存：优先当前窗口度量，
+     * 拿不到再退回资源配置里的 displayMetrics（它随旋转变）。
+     */
+    private fun screenHeightPx(): Int {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            runCatching {
+                val wm = getSystemService(Context.WINDOW_SERVICE) as WindowManager
+                return wm.currentWindowMetrics.bounds.height()
+            }
+        }
+        @Suppress("DEPRECATION")
+        val wm = getSystemService(Context.WINDOW_SERVICE) as WindowManager
+        val metrics = DisplayMetrics()
+        @Suppress("DEPRECATION")
+        wm.defaultDisplay.getRealMetrics(metrics)
+        return if (metrics.heightPixels > 0) metrics.heightPixels else resources.displayMetrics.heightPixels
+    }
+
+    /** 横屏键区高度：min(4 行键 + 顶距 + 3 行距 + 底部呼吸位, 屏高 × 42%) */
+    private fun landscapeKeyAreaPx(): Int {
+        val nominal =
+            dp(
+                4 * WanwenSpec.KEY_HEIGHT_DP +
+                    WanwenSpec.KEYBOARD_TOP_PADDING_DP +
+                    3 * WanwenSpec.LANDSCAPE_GAP_H_DP +
+                    WanwenSpec.KEYBOARD_BOTTOM_ROOM_DP,
+            )
+        return ImeMetrics.landscapeKeyArea(nominal, screenHeightPx(), WanwenSpec.LANDSCAPE_MAX_KEY_AREA_RATIO)
+    }
+
+    /** 横屏的键距与左右边距按主人给的数走，与设置页值无关（横屏要更大的留白） */
+    /**
+     * 左右安全区换算成 dp（挖孔 / 曲面屏）。
+     *
+     * 键盘左右留白 = **max(设置值, 安全区)**，不是两者相加——
+     * 相加会让有挖孔的机器比普通机器多出一截空白，键区无端变窄。
+     */
+    private fun safeSideDp(): Float =
+        ImeMetrics.sideDp(0f, maxOf(insetLeft, insetRight), resources.displayMetrics.density)
+
+    private fun deployBuildDir(): java.io.File =
+        java.io.File(java.io.File(ConfigEngine.baseDir(this), "rime"), "build")
+
+    private fun recoverStaleDeploy() {
+        if (DeployRecovery.recoverIfStale(deployBuildDir())) {
+            Timber.w("deploy marker stale: cleaned partial build and redeploying")
+            scope.launch(engineThread) { rime.runOnReady { deploy() } }
+        }
+    }
+
+    private fun lettersLayout(forFloating: Boolean = isFloatingKeyboardShown()): KeyLayout {
+        val split = !forFloating && !isPortrait() && settings.landscapeSplitKeyboard
+        return when {
+            inputProfile.sensitive && !inputProfile.numeric ->
+                if (split) KeyLayout.passwordLettersSplit else KeyLayout.passwordLetters
+            settings.numberRow ->
+                if (split) KeyLayout.lettersNumberRowSplit else KeyLayout.lettersNumberRow
+            else ->
+                if (split) KeyLayout.lettersSplit else KeyLayout.letters
+        }
+    }
+
+    private fun oneHandMode(): OneHandMode =
+        when (settings.oneHand) {
+            OneHandSetting.LEFT -> OneHandMode.LEFT
+            OneHandSetting.RIGHT -> OneHandMode.RIGHT
+            else -> OneHandMode.OFF
+        }
+
+    private fun geometryForCurrentOrientation(): KbdGeometry {
+        val safe = safeSideDp()
+        val hand = oneHandMode()
+        val fraction = if (hand.isActive) com.osfans.trime.wanwen.touch.OneHandGeometry.CONTENT_FRACTION else 1f
+        val sideInt = if (hand == OneHandMode.RIGHT) 1 else 0
+        return if (isPortrait()) {
+            val g = settings.geometry
+            g.copy(
+                sideDp = ImeMetrics.sideDp(g.sideDp, maxOf(insetLeft, insetRight), resources.displayMetrics.density),
+                contentFraction = fraction,
+                contentSide = sideInt,
+            )
+        } else {
+            KbdGeometry(
+                // 横屏根布局已通过 root padding 消化左右挖孔/通知栏安全区，键区不再重复叠加 inset
+                sideDp = 10f,
+                gapHDp = WanwenSpec.LANDSCAPE_GAP_H_DP,
+                gapVDp = WanwenSpec.LANDSCAPE_GAP_H_DP,
+                radiusDp = settings.keyRadiusDp,
+                contentFraction = fraction,
+                contentSide = sideInt,
+            )
+        }
+    }
+
+    /**
+     * 按当前朝向把总高 / 底部留白写到根布局上；系统 inset 叠在底部留白之上。
+     *
+     * **三块各占各的高度，谁也不压谁**（主人 2026-10-27 明确要求）：
+     * ```
+     * 总高 = 键区 + 槽位（空闲 52 / 组合 72）+ 底部留白 + 系统 inset
+     * ```
+     * - 键区高度只由设置值决定（`keyboardHeightDp` 里已含 52 槽位与 13 底部留白），
+     *   组合时拼音行多出来的 20dp、以及设置页加大的底部留白，**一律长总高**，
+     *   不再从键区里扣——扣了就会把 4 行键压扁、字挤在一起。
+     * - 键区有下限 [WanwenSpec.KEY_HEIGHT_MIN_DP]，再挤就顶住不动。
+     * - 横屏：槽位照留，键区压到 [landscapeKeyAreaPx]（= 屏高 42% 封顶）。
+     */
+    private fun applySizes(view: View) {
+        // 底部安全区：竖屏按设置值；**横屏也必须留**（以前横屏写 0，底排键直接压在手势条上，
+        // 主人报的「底部被裁」有一半是这个）。系统 inset 再叠在它之上。
+        val bottomArea =
+            if (isPortrait()) {
+                dp(settings.bottomAreaDp.toFloat())
+            } else {
+                dp(maxOf(settings.bottomAreaDp.toFloat(), WanwenSpec.BOTTOM_AREA_LANDSCAPE_MIN_DP))
+            }
+        val keyArea = if (isPortrait()) portraitKeyAreaPx() else landscapeKeyAreaPx()
+        // 顶部固定槽 58dp 固定计入总高：切字母 / 数字、候选有无都不改窗口高度，
+        // 槽位本身也不隐藏——数字层同样是这条槽，只是里面换成工具栏。
+        val slot = dp(WanwenSpec.SLOT_BAR_HEIGHT_DP)
+        // 面板 / 菜单**不铺满整屏**（主人：「为什么符号和表情会全屏？」）：它们只铺满键盘这块
+        // （含顶部槽位），不越过键盘顶端；面板自己的标题栏给返回与「收起」。
+        //
+        // 悬浮键盘开着时另算：输入法窗口只留 1px。它一个像素都不显示，作用只有一条——
+        // 让系统继续把输入连接绑在这个服务上（没有它，浮窗里的键无处上屏）。键面在 overlay 里。
+        val height =
+            if (floatingActive) {
+                FloatingKeyboardSpec.IDLE_WINDOW_HEIGHT_PX
+            } else {
+                ImeMetrics.windowHeight(keyArea, slot, bottomArea, insetBottom)
+            }
+        val params = view.layoutParams
+        if (params == null) {
+            view.layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, height)
+        } else if (params.height != height) {
+            params.height = height
+            view.layoutParams = params
+        }
+        // A1：root 永不为底部设 padding（否则 clipToPadding 会把所有子层裁在
+        // height-bottom 露出死灰截断条）；bottom 统一分发给键盘 / 语音 / 全部面板，
+        // 由各层内部用安全的 padding 或内容区留白消化。
+        val layout = ImeBottomInsetPlan.dispatch(floatingActive, bottomArea, insetBottom)
+        // 横屏非小窗时把左右挖孔/系统安全区转为键盘底色容器的左右留白，既用键盘底色填满挖孔区又保护键面不遮挡
+        val padLeft = if (floatingActive || isPortrait()) 0 else insetLeft
+        val padRight = if (floatingActive || isPortrait()) 0 else insetRight
+        if (view.paddingLeft != padLeft || view.paddingRight != padRight || view.paddingBottom != layout.rootPaddingBottom) {
+            view.setPadding(padLeft, 0, padRight, layout.rootPaddingBottom)
+        }
+        keyboardView?.setBottomInset(layout.keyboard)
+        keyboardView?.setVoiceBottomInset(layout.voice)
+        // alpha77：浏览类面板只留 insetBottom，编辑/菜单/键盘选择保留 bottomArea
+        symbolPanel?.setBottomInset(layout.symbol)
+        emojiPanel?.setBottomInset(layout.emoji)
+        textEditPanel?.setBottomInset(layout.textEdit)
+        aiPanel?.setBottomInset(layout.textEdit)
+        commandMenu?.setBottomInset(layout.commandMenu)
+        keyboardSelect?.setBottomInset(layout.keyboardSelect)
+        panelView?.setBottomInset(layout.collection)
+    }
+
+    /** 适配键盘窗口小白条沉浸透明与横屏挖孔屏延展（由键盘自身底色填满挖孔边） */
+    private fun configureImeWindow() {
+        val w = window?.window ?: return
+        runCatching {
+            androidx.core.view.WindowCompat.setDecorFitsSystemWindows(w, false)
+            @Suppress("DEPRECATION")
+            w.navigationBarColor = android.graphics.Color.TRANSPARENT
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                w.isNavigationBarContrastEnforced = false
+            }
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+                val lp = w.attributes
+                val mode =
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                        android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
+                    } else {
+                        android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
+                    }
+                if (lp.layoutInDisplayCutoutMode != mode) {
+                    lp.layoutInDisplayCutoutMode = mode
+                    w.attributes = lp
+                }
+            }
+            androidx.core.view.WindowCompat.getInsetsController(w, w.decorView).isAppearanceLightNavigationBars = true
+        }
+    }
+
+    /**
+     * 竖屏键区高度（与朝向、组合状态无关，只跟设置值有关）。
+     *
+     * 设置值 `keyboardHeightDp` 的口径是「默认底部留白下的整块高度」= 52 槽位 + 键区 + 13 留白，
+     * 所以键区 = 设置值 − 52 − [WanwenSpec.BOTTOM_AREA_DEFAULT_DP]；下限由 4 行 ×
+     * [WanwenSpec.KEY_HEIGHT_MIN_DP] + 顶距 + 3 条垂直键距 顶住。
+     */
+    private fun portraitKeyAreaPx(): Int {
+        // 键高是主 token（微信实测 49dp）：键区 = 4 行 × 键高 + 3 条键距 + 顶距 + 末行下方的呼吸位
+        // （呼吸位给键帽投影，见 WanwenSpec.KEYBOARD_BOTTOM_ROOM_DP）。
+        val keyHeight = dp(settings.keyboardHeightDp.toFloat())
+        val rows =
+            keyboardView?.layout?.rowCount?.takeIf { it in 4..5 }
+                ?: if ((settings.numberRow && !settings.nineKey) || (inputProfile.sensitive && !inputProfile.numeric)) {
+                    5
+                } else {
+                    4
+                }
+        return (rows * keyHeight).toInt() +
+            dp(WanwenSpec.KEYBOARD_TOP_PADDING_DP) +
+            ((rows - 1) * dp(WanwenSpec.KEY_GAP_V_DP)).toInt() +
+            dp(WanwenSpec.KEYBOARD_BOTTOM_ROOM_DP)
+    }
+
+    /** 内容顶边（相对窗口）：从上往下第一个可见的那一行——候选栏，或它上面的部署提示条 */
+    private fun contentTopOffset(): Int {
+        val root = rootView ?: return 0
+        val column = root.getChildAt(0) as? ViewGroup ?: return 0
+        for (index in 0 until column.childCount) {
+            val child = column.getChildAt(index)
+            if (child.visibility == View.VISIBLE && child.height > 0) return child.top
+        }
+        return 0
+    }
+
+    /**
+     * 一行可核对的读数（全部 dp）：根高 / 内容槽 / 键盘 / 面板 / 顶栏。
+     *
+     * 验收要的是数字，不是「看起来对」——日志里直接出读数，截图只是佐证。
+     */
+    private fun logGeometry(what: String) {
+        val root = rootView ?: return
+        val density = resources.displayMetrics.density
+        fun dpText(px: Int) = String.format(Locale.US, "%.1f", px / density)
+        val column = root.getChildAt(0) as? ViewGroup ?: return
+        val content = column.getChildAt(column.childCount - 1)
+        val slot = slotBar
+        val slotTop = slot?.top ?: 0
+        val keysTop = content.top
+        val which = slot?.currentContent?.name?.lowercase() ?: "none"
+        Timber.d(
+            "geom[$what] root=${dpText(root.height)}dp " +
+                "slot=${dpText(slot?.height ?: 0)}dp slotTop=${dpText(slotTop)}dp " +
+                "keysTop=${dpText(keysTop)}dp keys=${dpText(content.height)}dp " +
+                "keyboard=${dpText(keyboardView?.height ?: 0)}dp panel=${dpText(panelView?.height ?: 0)}dp " +
+                "symbols=${dpText(symbolPanel?.height ?: 0)}dp emoji=${dpText(emojiPanel?.height ?: 0)}dp " +
+                "slotShows=$which banner=${dpText(deployBanner?.takeIf { it.visibility == View.VISIBLE }?.height ?: 0)}dp",
+        )
+    }
+
+    /** H1：把当前 settings.hapticMode 下发给所有会触发触感的组件（关闭震动时全局真静音） */
+    private fun applyHapticModes() {
+        val mode = settings.hapticMode
+        keyboardView?.hapticMode = mode
+        topBar?.hapticMode = mode
+        candidateBar?.hapticMode = mode
+        expandedCandidatePanel?.hapticMode = mode
+        commandMenu?.hapticMode = mode
+        keyboardSelect?.hapticMode = mode
+        textEditPanel?.hapticMode = mode
+        aiPanel?.hapticMode = mode
+        symbolPanel?.hapticMode = mode
+        emojiPanel?.hapticMode = mode
+        panelView?.hapticMode = mode
+        deployBanner?.hapticMode = mode
+    }
+
+    /** 设置页改动即时下发：键盘正开着就当场重排，没开就等下次弹出时用新值 */
+    private fun applyPreferences() {
+        // H1：先统一下发触感档位，顶栏 / 候选 / 各面板与键盘共用同一档
+        applyHapticModes()
+        // 「联想」可能刚被改：候选栏要按新状态重画（本地预测随之出现 / 消失）
+        syncCandidatesToUi()
+        // 浮窗有自己的控件实例：主键盘在不在都要先把触感 / 几何发过去
+        floatingWindow?.applySettings()
+        // 动态偏置的开关可能刚被拨动：场景与偏置表按当前输入框重推一遍
+        syncTouchBias()
+        val keyboard = keyboardView ?: return
+        val geometry = geometryForCurrentOrientation()
+        keyboard.hapticMode = settings.hapticMode
+        keyboard.bubbleEnabled = settings.bubbleEnabled
+        keyboard.deformEnabled = settings.deformEnabled
+        // 触控增强关掉要马上回到键帽矩形：命中区不等下一次弹出
+        keyboard.touchEnhance = settings.touchEnhance
+        keyboard.misTouchGuardEnabled = settings.touchGuard
+        keyboard.keySoundEnabled = settings.keySoundEnabled
+        keyboard.oneHandMode = oneHandMode()
+        if (keyboard.layout.id == KeyLayout.letters.id) {
+            val desired = lettersLayout()
+            if (keyboard.layout.rowCount != desired.rowCount) {
+                setLayout(desired)
+            }
+        }
+        keyboard.geometry = geometry
+        rootView?.let { applySizes(it) }
+        Timber.d(
+            "settings applied: h=${settings.keyboardHeightDp} bottom=${settings.bottomAreaDp} " +
+                "side=${geometry.sideDp} gap=${geometry.gapHDp} radius=${geometry.radiusDp} " +
+                "bubble=${settings.bubbleEnabled} deform=${settings.deformEnabled} haptic=${settings.hapticMode.name}",
+        )
+    }
+
+    /**
+     * 按键气泡：键盘控件报上来的是它自己坐标系里的键矩形，这里换算到浮层坐标系。
+     * 两个控件都在同一个根布局里，用窗口坐标差做换算，不猜高度。
+     */
+    private fun showBubble(
+        rect: RectF?,
+        label: String,
+        accent: Boolean = false,
+    ) {
+        val overlay = bubbleView ?: return
+        val keyboard = keyboardView ?: return
+        if (rect == null) {
+            overlay.hide()
+            return
+        }
+        val keyboardPos = IntArray(2)
+        val overlayPos = IntArray(2)
+        keyboard.getLocationInWindow(keyboardPos)
+        overlay.getLocationInWindow(overlayPos)
+        val dx = (keyboardPos[0] - overlayPos[0]).toFloat()
+        val dy = (keyboardPos[1] - overlayPos[1]).toFloat()
+        overlay.show(RectF(rect.left + dx, rect.top + dy, rect.right + dx, rect.bottom + dy), label, accent)
+    }
+
+    /** 把 InputConnection 适配成纯 Kotlin 的 [CursorSlideEditor]：承载 Android 侧调用，决策全在 [CursorSlideMover] */
+    private inner class InputConnectionSlideEditor(
+        private val ic: InputConnection,
+    ) : CursorSlideEditor {
+        override fun extractedText(): CursorTextSnapshot? {
+            val et = runCatching { ic.getExtractedText(ExtractedTextRequest(), 0) }.getOrNull() ?: return null
+            val text = et.text ?: return null
+            return CursorTextSnapshot(text, et.selectionStart, et.selectionEnd)
+        }
+
+        override fun textBeforeCursor(count: Int): CharSequence? =
+            runCatching { ic.getTextBeforeCursor(count, 0) }.getOrNull()
+
+        override fun textAfterCursor(count: Int): CharSequence? =
+            runCatching { ic.getTextAfterCursor(count, 0) }.getOrNull()
+
+        override fun setSelection(
+            start: Int,
+            end: Int,
+        ) {
+            runCatching { ic.setSelection(start, end) }
+        }
+
+        override fun sendDpad(direction: Int) {
+            val code = if (direction < 0) KeyEvent.KEYCODE_DPAD_LEFT else KeyEvent.KEYCODE_DPAD_RIGHT
+            ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, code))
+            ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_UP, code))
+        }
+    }
+
+    /**
+     * 空格左右滑移光标：优先用 ExtractedText 硬夹紧选区，边界不触发系统焦点搜索；
+     * 无 ExtractedText 才在方向确有字符时兜底发 DPAD。返回是否真正移动（供键面 TICK 反馈）。
+     */
+    private fun moveCursorBySpaceSlide(delta: Int): Boolean {
+        if (delta == 0 || !settings.spaceSlideCursor) return false
+        val ic = currentInputConnection ?: return false
+        if (asciiMode) {
+            finishEnglishComposing()
+            englishWord.setLength(0)
+            spacePeriodGuard.clear()
+        }
+        val moved = CursorSlideMover.move(InputConnectionSlideEditor(ic), delta)
+        if (moved) {
+            // 光标已移到句中：顶栏旧词联想立刻作废，避免点它把不相关词打到光标位置
+            localPredictions = emptyList()
+            updateSlot()
+        }
+        return moved
+    }
+
+    override fun onEvaluateInputViewShown(): Boolean = true
+
+    /**
+     * 全屏模式：竖屏、横屏都**不进**。
+     *
+     * 横屏的问题不是「要不要全屏」而是「键盘太高」——全屏会把输入框顶出屏幕，
+     * 所以横屏改成压缩键区高度（见 [applySizes] / [landscapeKeyAreaPx]），
+     * 候选栏与工具栏照留。
+     */
+    override fun onEvaluateFullscreenMode(): Boolean = false
+
+    /**
+     * 内容区从候选栏顶边开始算（有部署提示条时从提示条顶边算）——
+     * 浮窗 / 分屏下窗口高度由系统给，这里只如实上报内容顶边，不再写死任何屏高。
+     */
+    override fun onComputeInsets(outInsets: Insets) {
+        super.onComputeInsets(outInsets)
+        val top = contentTopOffset()
+        outInsets.contentTopInsets = top
+        outInsets.visibleTopInsets = top
+    }
+
+    // ---- 内联自动填充（Android 11+）----
+    //
+    // 与 Bitwarden / 1Password 这类密码管理器的关系只有一条标准协议：
+    // 系统问要什么样的建议 → 我们把远程视图摆进槽里 → 点击由系统转给自动填充服务。
+    // **万文看不到、也不去读密码**；不走任何一家厂商的私有 SDK。
+
+    /**
+     * 系统问「这次要什么样的凭据建议」。**与视图无关**：只回尺寸、条数与样式。
+     *
+     * 这个方法可能比 [onCreateInputView] 更早被调用（那时还没有视图可挂），
+     * 所以它不依赖 controller，照样返回一个合法请求。
+     */
+    @RequiresApi(Build.VERSION_CODES.R)
+    override fun onCreateInlineSuggestionsRequest(uiExtras: Bundle): InlineSuggestionsRequest? =
+        InlineAutofillApi30.request(this, uiExtras)
+
+    /**
+     * 系统的凭据建议到了：只摆位置，把槽让给它。
+     *
+     * 返回 true = 我们处理了。内容一律不碰（远程视图，读了也是空的）。
+     */
+    @RequiresApi(Build.VERSION_CODES.R)
+    override fun onInlineSuggestionsResponse(response: InlineSuggestionsResponse): Boolean {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && inlineController == null) {
+            // 视图还没建：先存着，等 onCreateInputView 把 host 建好再摆。
+            // 不存就会「系统明明给了凭据，候选槽却一直空白」。
+            pendingInlineResponse = response
+            Timber.d("inline: response buffered, controller not ready")
+            return true
+        }
+        InlineAutofillApi30.handle(inlineController, response)
+        return true
+    }
+
+    /**
+     * 清掉当前框的凭据建议并把槽还回去。
+     *
+     * 换框 / 收键盘必须清：远程视图还挂着的话，点它会往**新**输入框里填东西；
+     * 而系统不保证一定再来一条响应（同一个输入框可能一直没有建议）。
+     */
+    private fun clearInlineSuggestions() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            InlineAutofillApi30.clear(inlineController)
+        }
+        pendingInlineResponse = null
+        slotBar?.showInline(false)
+        updateSlot()
+        rootView?.let { applySizes(it) }
+    }
+
+    /** 旋屏：重算总高与键距（横屏 / 竖屏两套几何），并按朝向切换横屏分体布局 */
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        keyboardView?.geometry = geometryForCurrentOrientation()
+        // 浮窗是独立窗口：旋屏 / 分屏后按新屏幕重算尺寸并把位置夹回来
+        floatingWindow?.onConfigurationChanged()
+        // 横 → 竖：收掉自动开的浮窗；竖 → 横：自动弹（用户关过 setting=false 就不弹）
+        applyLandscapeFloatingPolicy()
+        if (keyboardView?.layout?.id == KeyLayout.letters.id) {
+            val desired = lettersLayout()
+            if (keyboardView?.layout !== desired) setLayout(desired)
+        }
+        rootView?.let { applySizes(it) }
+        Timber.d("onConfigurationChanged orientation=${newConfig.orientation} floatingByAuto=$floatingByAuto")
+    }
+
+    /**
+     * 物理返回键：面板开着就先关面板，不退出输入法。
+     *
+     * 只吃 DOWN 不够——`InputMethodService.onKeyUp` 对 BACK 的默认实现会 `hideWindow()`，
+     * 于是「关面板 + 关键盘」一起发生（实测）。DOWN 里记一笔，UP 一起吞掉。
+     */
+    override fun onKeyDown(
+        keyCode: Int,
+        event: KeyEvent?,
+    ): Boolean {
+        if (keyCode != KeyEvent.KEYCODE_BACK) {
+            // 用户开始打字：剪贴板 / 撤销条立刻让位，不打断输入
+            hideClipboardSuggestion()
+        }
+        if (keyCode == KeyEvent.KEYCODE_BACK) {
+            // 逐层退：栈顶是哪一层就关哪一层（候选展开 → 菜单/编辑/键盘选择/面板 → 数字层 → 语音）
+            // 语音是「按住说话」的瞬时层：返回 = 取消这一轮，不参与常规退栈
+            val voice = keyboardView?.isVoiceActive == true
+            val top = layers.top()?.id
+            Timber.d("back: top=$top depth=${layers.depth} voice=$voice panel=${panelKind.name}")
+            if (voice) {
+                keyboardView?.cancelVoice()
+                backConsumedForLayer = true
+                return true
+            }
+            if (layers.popAndClose()) {
+                backConsumedForLayer = true
+                return true
+            }
+            backConsumedForLayer = false
+        }
+        return super.onKeyDown(keyCode, event)
+    }
+
+    override fun onKeyUp(
+        keyCode: Int,
+        event: KeyEvent?,
+    ): Boolean {
+        if (keyCode == KeyEvent.KEYCODE_BACK && backConsumedForLayer) {
+            backConsumedForLayer = false
+            Timber.d("back up consumed (panel already closed)")
+            return true
+        }
+        return super.onKeyUp(keyCode, event)
+    }
+
+    // ---- 输入生命周期 ----
+
+    override fun onStartInput(
+        attribute: EditorInfo,
+        restarting: Boolean,
+    ) {
+        super.onStartInput(attribute, restarting)
+        // 新输入框：浮窗从「先点输入框」恢复到可打字
+        refreshFloatingConnection()
+        finishEnglishComposing()
+        englishWord.setLength(0)
+        spacePeriodGuard.clear()
+        // 先按这一份推一版：键盘还没露出来时的统计 / 学习 / 日志已经该按新档位走
+        inputProfile = InputProfile.of(attribute.inputType, attribute.imeOptions)
+        val inputClass = attribute.inputType and InputType.TYPE_MASK_CLASS
+        val isNullType = inputClass == InputType.TYPE_NULL
+        // 组合串不写进编辑框（见 inlineComposing 的说明）；这里保持 false，不再按输入类型打开
+        inlineComposing = false
+        composingShown = false
+        candidateBar?.setPreedit(null)
+        updateEnterAction(attribute)
+        scope.launch(engineThread) { rime.runOnReady { setNullInputType(isNullType) } }
+    }
+
+    /**
+     * 键盘重新弹出（同一个输入框里收起再唤出只走这里，不走 onStartInputView）。
+     *
+     * 主人报的「点了编辑、收起键盘再打开还停在编辑页」就是少了这个钩子——
+     * 覆盖层状态必须在每次露出时归零，回到键盘页。
+     */
+    override fun onWindowShown() {
+        super.onWindowShown()
+        configureImeWindow()
+        // 输入法窗口重新露出 = 这一段输入是活的：浮窗恢复可打字（之前可能停在「先点输入框」）
+        inputViewLive = true
+        refreshFloatingConnection()
+        // 每次露出都回到干净键盘页（层栈一起清空）
+        closeAiPanel()
+        layers.clear()
+        commandMenu?.close()
+        closeKeyboardSelect()
+        textEditPanel?.close()
+        closePanel()
+        keyboardView?.visibility = View.VISIBLE
+        syncCandidatesToUi()
+        // 从通知栏点「复制验证码」或切屏回前台时焦点回归：补查一次剪贴板变化
+        if (!inputProfile.sensitive) {
+            uiHandler.postDelayed({ readClipboardOnce(repeat = true) }, 220L)
+        }
+    }
+
+    /**
+     * 输入法窗口收起（离开应用 / 点了别处）：浮窗必须立刻退回「先点输入框」。
+     *
+     * 不这么做的话，人已经在桌面上了，浮窗还连着**后台那个**输入框——
+     * 随手点两下就会改掉上一个应用里的草稿，而用户根本没在看着它。
+     */
+    override fun onWindowHidden() {
+        super.onWindowHidden()
+        finishEnglishComposing()
+        inputViewLive = false
+        hideFloatingForSessionEnd()
+        refreshFloatingConnection()
+        Timber.d("window hidden: floating hidden and connection dropped")
+    }
+
+    override fun onStartInputView(
+        info: EditorInfo,
+        restarting: Boolean,
+    ) {
+        super.onStartInputView(info, restarting)
+        inputViewLive = true
+        refreshFloatingConnection()
+        // 新的一次输入会话：上一次录音/识别的晚到结果不许落到这个框里
+        inputSession++
+        finishEnglishComposing()
+        // 键盘真要露出来了，这一份 EditorInfo 最准：键位 / 中英态 / 隐私档位都按它重算
+        inputProfile = InputProfile.of(info.inputType, info.imeOptions)
+        englishWord.setLength(0)
+        spacePeriodGuard.clear()
+        englishAutoSpacePending = false
+        // 换输入框：上一个框的凭据建议不能留着（远程视图还挂着，点它会填到新框里）
+        clearInlineSuggestions()
+        // 词对链从头开始，同时刷新当前是否挂载 .gram 语法模型
+        predictionChain.clear()
+        hasGrammarModelCached = runCatching { !ConfigEngine.current(this).grammar.isNullOrBlank() }.getOrDefault(false)
+        commitUndoGuard.clear()
+        // 换了输入框就先回到键盘，避免上次留在面板页
+        closePanel()
+        closeAiPanel()
+        scope.launch(engineThread) { rime.runOnReady { setCandidatePagingMode(true) } }
+        // 中英态由 applyInputProfile(restarting) 统一裁决：
+        // 同框 restartInput（删空最后一个字母后宿主重启输入等）保留英文态；
+        // 真正换到新输入框时临时英文回中文、持久英文按新框档位重算。
+        shiftState = ShiftState.OFF
+        applyShiftVisual()
+        // 设置页改完回到输入框：这里重算高度与触感，等于「重开键盘生效」
+        keyboardView?.hapticMode = settings.hapticMode
+        keyboardView?.geometry = geometryForCurrentOrientation()
+        keyboardView?.bubbleEnabled = settings.bubbleEnabled
+        keyboardView?.deformEnabled = settings.deformEnabled
+        keyboardView?.touchEnhance = settings.touchEnhance
+        keyboardView?.misTouchGuardEnabled = settings.touchGuard
+        commandMenu?.close()
+        updateEnterAction(info)
+        // 键位与中英态归位（数字框给数字键、密码框给英文直出）
+        applyInputProfile(restarting)
+        // 换输入框 = 场景可能全变了（中文 / 数字 / 密码 / 网址）：偏置按新档位重推
+        syncTouchBias()
+        rootView?.let { applySizes(it) }
+        // 横屏自动弹悬浮键盘（竖屏把自动开的那一个收回去）；无权限时静默回退普通键盘
+        applyLandscapeFloatingPolicy()
+        seedPredictionFromEditor()
+        engineCandidatesStale = false
+        syncCandidatesToUi()
+        // 放在 syncCandidatesToUi 之后：刚复制的验证码/新文本优先展示，不被空闲联想盖住
+        startClipboardWatch()
+        // 「按返回关面板 / 关展开层」会连带收一次键盘，组合串在 onFinishInputView 里被保下来了：
+        // 这里把它接回去，用户看不到「拼音白打了」
+        restoreCompositionIfAlive()
+        recoverStaleDeploy()
+        pullClipboardFromSync()
+    }
+
+    /**
+     * 回车随 imeOptions 变色：动作型绿底白字（发送 / 前往 / 搜索 / 下一项 / 完成），
+     * 普通换行白底深色 ↵。
+     *
+     * `IME_FLAG_NO_ENTER_ACTION` 一票否决——多行输入框（记事本、聊天框正文）
+     * 即使带着 DONE 也只能换行，不能把用户的话发出去。输入连接变化时刷新。
+     */
+    private fun updateEnterAction(info: EditorInfo?) {
+        val options = info?.imeOptions ?: 0
+        val action = options and EditorInfo.IME_MASK_ACTION
+        val noEnterAction = options and EditorInfo.IME_FLAG_NO_ENTER_ACTION != 0
+        val isAction =
+            !noEnterAction &&
+                action != EditorInfo.IME_ACTION_NONE &&
+                action != EditorInfo.IME_ACTION_UNSPECIFIED
+        enterIsAction = isAction
+        enterActionId = if (isAction) action else EditorInfo.IME_ACTION_NONE
+        enterLabel =
+            when (action) {
+                EditorInfo.IME_ACTION_SEND -> "发送"
+                EditorInfo.IME_ACTION_SEARCH -> "搜索"
+                EditorInfo.IME_ACTION_GO -> "前往"
+                EditorInfo.IME_ACTION_NEXT -> "下一项"
+                EditorInfo.IME_ACTION_DONE -> "完成"
+                else -> if (isAction) "完成" else ""
+            }
+        keyboardView?.enterIsAction = isAction
+        keyboardView?.enterLabel = enterLabel
+        Timber.d("enter action: isAction=$isAction label='$enterLabel' imeOptions=0x${options.toString(16)}")
+    }
+
+    /**
+     * 输入会话结束（点了输入框外面 / 换应用）：连接没了，浮窗要立刻退回「先点输入框」，
+     * 不能再显示成可打字。窗口本身留着——用户下次点输入框就能接着用。
+     */
+    override fun onFinishInput() {
+        super.onFinishInput()
+        inputViewLive = false
+        hideFloatingForSessionEnd()
+        refreshFloatingConnection()
+        Timber.d("finishInput: floating hidden and connection dropped")
+    }
+
+    override fun onFinishInputView(finishingInput: Boolean) {
+        Timber.d("finishInputView")
+        inputViewLive = false
+        hideFloatingForSessionEnd()
+        refreshFloatingConnection()
+        // 收键盘 = 这次会话结束：晚到的识别结果不能再往任何输入框里写
+        inputSession++
+        finishEnglishComposing()
+        englishWord.setLength(0)
+        spacePeriodGuard.clear()
+        cancelDeleteSwipe(restoreSelection = false)
+        // 收键盘就把凭据建议 / 剪贴板监听清掉：都不该比这一次输入活得更久
+        clearInlineSuggestions()
+        stopClipboardWatch()
+        persistWordPinyinsIfDirty()
+        SyncScheduler.maybeEnqueueOnKeyboardHide(this)
+        clearClipboardSuggestion()
+        // 同理，录音也不该比这一次输入活得更久：浮层随窗口一起没了，这段就没打算发，
+        // 直接丢弃（这里不 commitText——收键盘时的识别结果没有地方可上屏）
+        cancelVoiceCapture()
+        closeAiPanel()
+        // 返回键关层之后不做「把键盘要回来」：层栈空了就该收键盘（见 restoreAfterBack 的说明）
+        super.onFinishInputView(finishingInput)
+        closePanel()
+        if (composingShown) {
+            currentInputConnection?.finishComposingText()
+            composingShown = false
+        }
+        englishComposing.setLength(0)
+        discardPendingKeys()
+        scope.launch(engineThread) { rime.runOnReady { clearComposition() } }
+        composingText = ""
+        echoBuffer.setLength(0)
+        resetSpatialHints()
+        candidates = emptyList()
+        candidateStreamGeneration++
+        candidateLoadMoreInFlight = false
+        hasPrevPage = false
+        hasNextPage = false
+        // 收键盘：偏置不跨会话留着（下次弹出按新组合串重算）
+        syncTouchBias("")
+        // 一次输入结束：词对链到此为止（下次露出键盘不带上一次的「下一词」）
+        predictionChain.clear()
+        commitUndoGuard.clear()
+        localPredictions = emptyList()
+        localEmailActions = emptyMap()
+        engineCandidatesStale = false
+        candidateBar?.setPreedit(null)
+        floatingWindow?.setPreedit(null)
+        syncCandidatesToUi()
+    }
+
+    /** 键盘重新露出来时，若引擎里组合还活着，就把行内组合与左侧预编辑一起接回去 */
+    private fun restoreCompositionIfAlive() {
+        val preedit = composingText
+        if (preedit.isEmpty()) return
+        scope.launch {
+            val alive = withContext(engineThread) { rime.runOnReady { compositionCached.length } }
+            if (alive > 0) {
+                applyComposing(preedit)
+                Timber.d("composition restored: len=${preedit.length}")
+            }
+        }
+    }
+
+    // ---- 按键 ----
+
+    /** 只有真正把内容打进去的键才算打字键；功能键不计速度。 */
+    private fun countsAsTypingKey(action: KeyAction): Boolean =
+        action is KeyAction.ToRime ||
+            action is KeyAction.Symbol ||
+            action == KeyAction.Space ||
+            action == KeyAction.Backspace
+
+    private fun dispatchKey(key: Key) {
+        // 打字 = 剪贴板提示立刻让位（不能只能靠叉掉）；没有提示时这一句是空转
+        if (clipboardSuggestion != null) hideClipboardSuggestion()
+        // T-154 分段计时起点：这个键从「进派发」到「候选栏画出来」的总时长从这里算
+        val keyInAt = SystemClock.uptimeMillis()
+        // 速度 / 准确率按**打字键**算（不是汉字数）：字母 / 数字 / 符号 / 空格 / 退格。
+        // 切层、开面板、表情、语音、回车这些不是「打进去的字」，不计——
+        // 否则点几次面板就能把键/分刷得很高，指标会变成假的。
+        if (inputProfile.stats && countsAsTypingKey(key.action)) {
+            localStats.onKeyPress(backspace = key.action is KeyAction.Backspace)
+        }
+        if (key.action !is KeyAction.Backspace) {
+            commitUndoGuard.clear()
+        }
+        if (key.action !is KeyAction.Space && key.action != KeyAction.Backspace) {
+            spacePeriodGuard.clear()
+        }
+        when (val action = key.action) {
+            is KeyAction.ToRime -> {
+                // 密码框 / 应用声明「不要个性化学习」：这一下不计数
+                if (inputProfile.stats) localStats.onCharTyped()
+                if (asciiMode) {
+                    commitAsciiLetter(action.value)
+                } else {
+                    // alpha79.3：在已有正文中间直接起打拼音时，自动读取光标前文补种上下文
+                    if (echoBuffer.isEmpty() && composingText.isEmpty() && predictionChain.last == null) {
+                        seedPredictionFromEditor()
+                    }
+                    // alpha75 + alpha79.2：26 键中文落点亚军 + 非法拼音转移自动补邻键（受「智能拼写纠错」总开关与「落点联合纠错」子开关共同控制）
+                    if (correctionOn() && settings.jointCorrection && !isT9Active() && action.value in 'a'.code..'z'.code) {
+                        val pos = spatialInputLen
+                        spatialInputLen++
+                        val edgeAlt =
+                            if (key.spatialAlt in 0..25 && key.spatialAltGap <= WanwenSpec.TOUCH_SPATIAL_GAP_MAX) {
+                                key.spatialAlt
+                            } else {
+                                -1
+                            }
+                        val alt =
+                            if (edgeAlt in 0..25) {
+                                edgeAlt
+                            } else {
+                                val prefixBefore = if (echoBuffer.isNotEmpty()) echoBuffer.toString() else composingText
+                                PinyinTransitionCorrector.suggestAlt(prefixBefore, action.value.toChar())
+                            }
+                        if (alt in 0..25) {
+                            spatialHints.put(pos, alt)
+                            runCatching { Rime.nativeSetSpatialHint(pos, 'a'.code + alt) }
+                        } else if (spatialHints.remove(pos) != null) {
+                            runCatching { Rime.nativeClearSpatialHint(pos) }
+                        }
+                    }
+                    // 先回显（0ms 可见），再交给引擎（结果回来会覆盖成权威 preedit）
+                    echoLetter(action.value)
+                    processRimeKey(action.value, keyInAt)
+                }
+            }
+
+            is KeyAction.T9Digit -> {
+                if (inputProfile.stats) localStats.onCharTyped()
+                handleT9Digit(action.digit, keyInAt)
+            }
+
+            KeyAction.T9Separator -> handleT9Separator(keyInAt)
+
+            KeyAction.T9Clear -> clearT9Input()
+
+            KeyAction.T9Rail -> Unit
+
+            is KeyAction.Symbol -> {
+                if (asciiMode && action.ascii == "'" && inputProfile.allowEnglishComposing) {
+                    appendEnglishComposingChar('\'')
+                    return
+                }
+                finishEnglishComposing()
+                handleSymbol(action)
+                endOneShotAscii()
+            }
+
+            KeyAction.Backspace -> {
+                // 退格不改中英态：AsciiModePolicy.afterBackspace 恒等，空输入连按退格 /
+                // 删空当前英文词再退格都必须留在当前英文态，绝不能被踢回中文。
+                if (asciiMode && englishComposing.isNotEmpty()) {
+                    handleEnglishBackspace()
+                    return
+                }
+                // 落点校准：清掉上一键样本，接下来 2 次上屏不学（手指多半在纠错）
+                keyboardView?.onBackspacePressed()
+                floatingWindow?.onBackspacePressed()
+                if (isT9Active() && t9Digits.isNotEmpty()) {
+                    handleT9Backspace()
+                    return
+                }
+                // T3.2 英文双击空格句号：紧接一次退格撤回成单个空格
+                if (asciiMode) {
+                    val ic = currentInputConnection
+                    val before2 = runCatching { ic?.getTextBeforeCursor(2, 0)?.toString() }.getOrNull().orEmpty()
+                    if (spacePeriodGuard.canUndo(before2) && ic != null) {
+                        spacePeriodGuard.consumeUndo()
+                        spacePeriodGuard.clear()
+                        ic.deleteSurroundingText(2, 0)
+                        spaceGuardBypassClear = true
+                        try {
+                            ic.commitText(" ", 1)
+                        } finally {
+                            spaceGuardBypassClear = false
+                        }
+                        englishWord.setLength(0)
+                        syncTouchBias("")
+                        return
+                    }
+                    spacePeriodGuard.clear()
+                }
+                val inComposition = !asciiMode && (composingText.isNotEmpty() || echoBuffer.isNotEmpty())
+                // 刚误选多字词上屏（2.5s 内、无组合且光标未移走）：一次退格整词撤回并恢复上一词上下文
+                if (!asciiMode && !inComposition) {
+                    val ic = currentInputConnection
+                    val before = runCatching { ic?.getTextBeforeCursor(32, 0)?.toString() }.getOrNull()
+                    val undoWord = commitUndoGuard.consumeIfValid(SystemClock.uptimeMillis(), before)
+                    if (undoWord != null && ic != null) {
+                        ic.deleteSurroundingText(undoWord.length, 0)
+                        predictionChain.popLast()
+                        syncCandidatesToUi()
+                        return
+                    }
+                } else {
+                    commitUndoGuard.clear()
+                }
+                // 退格要连**联想链**一起退：删掉的是已上屏的字，候选栏就不许再挂着
+                // 「上一个词」的联想（T-213：退格后候选残留）。还在组合里的话，
+                // 引擎回包是异步的——先记一笔，等组合排空（applyComposing）再清。
+                // 退格优先关闭联想（可选开关）：候选栏挂着联想词时先关联想、不删输入框里的字
+                if (!asciiMode && !inComposition && settings.backspaceDismissPrediction && localPredictions.isNotEmpty()) {
+                    predictionChain.clear()
+                    clearPredictionsAfterBackspace()
+                    return
+                }
+                if (!asciiMode) echoBackspace()
+                if (predictionChain.onBackspace(hasComposition = inComposition)) {
+                    clearPredictionsAfterBackspace()
+                }
+                if (asciiMode) {
+                    englishAutoSpacePending = false
+                    removeEnglishLetter()
+                    sendDownUpKeyEvents(KeyEvent.KEYCODE_DEL)
+                    syncTouchBias("")
+                    keyboardView?.post { syncEnglishAutoCap() }
+                } else {
+                    if (!isT9Active() && spatialInputLen > 0) {
+                        spatialInputLen--
+                        if (spatialHints.remove(spatialInputLen) != null) {
+                            runCatching { Rime.nativeClearSpatialHint(spatialInputLen) }
+                        }
+                    }
+                    processRimeKey(RimeKeyMapping.RimeKey_BackSpace, keyInAt)
+                }
+                // 临时英文删错字母 / 删空也不回中文（AsciiModePolicy.afterBackspace）；
+                // 仅空格 / 标点 / 回车（endOneShotAscii）或再点 ⇧ 才结束临时英文
+            }
+
+            KeyAction.Space -> {
+                if (asciiMode) {
+                    englishAutoSpacePending = false
+                    finishEnglishComposing()
+                    val ic = currentInputConnection
+                    val before = runCatching { ic?.getTextBeforeCursor(4, 0)?.toString() }.getOrNull().orEmpty()
+                    val eligible =
+                        !inputProfile.sensitive &&
+                            !inputProfile.numeric &&
+                            !inputProfile.email &&
+                            !inputProfile.url
+                    val replace =
+                        if (settings.doubleSpacePeriod) {
+                            spacePeriodGuard.onSpace(SystemClock.uptimeMillis(), before, eligible)
+                        } else {
+                            spacePeriodGuard.clear()
+                            false
+                        }
+                    spaceGuardBypassClear = true
+                    try {
+                        if (replace && ic != null) {
+                            ic.deleteSurroundingText(1, 0)
+                            commitText(". ")
+                        } else {
+                            commitText(" ")
+                        }
+                    } finally {
+                        spaceGuardBypassClear = false
+                    }
+                } else {
+                    val topRow = displayRows.firstOrNull()
+                    if ((composingText.isNotEmpty() || echoBuffer.isNotEmpty()) &&
+                        topRow != null &&
+                        topRow.engineIndex > 0
+                    ) {
+                        selectCandidateOnPage(0)
+                    } else {
+                        processRimeKey(RimeKeyMapping.RimeKey_space, keyInAt)
+                    }
+                }
+                endOneShotAscii()
+                syncEnglishAutoCap()
+            }
+
+            // 语音入口：空格长按（KeyboardView 先拦截）、工具栏/菜单麦克风；空格短按只出空格
+            KeyAction.Voice -> onVoice()
+
+            KeyAction.Enter -> {
+                finishEnglishComposing()
+                englishWord.setLength(0)
+                spacePeriodGuard.clear()
+                englishAutoSpacePending = false
+                sendReturn()
+                endOneShotAscii()
+                keyboardView?.post { syncEnglishAutoCap() }
+            }
+
+            KeyAction.SwitchLayer -> switchLayer()
+
+            // 123 / ←：切数字键盘 ↔ 回字母层（同一高度，总高不跳）
+            KeyAction.OpenNumbers -> setLayout(KeyLayout.numbers)
+
+            KeyAction.OpenLetters -> {
+                val target =
+                    when {
+                        inputProfile.sensitive && !inputProfile.numeric -> lettersLayout()
+                        asciiMode || !settings.nineKey -> lettersLayout()
+                        else -> KeyLayout.t9
+                    }
+                setLayout(target)
+            }
+
+            // 底排「😊」：直接开表情面板
+            KeyAction.OpenEmoji -> togglePanel(PanelKind.EMOJI)
+
+            KeyAction.OpenPanel -> togglePanel(PanelKind.SYMBOL)
+
+            KeyAction.ToggleAscii -> toggleAscii()
+
+            KeyAction.Shift -> handleShift()
+        }
+    }
+
+    private fun isT9Active(): Boolean =
+        keyboardView?.layout === KeyLayout.t9 || floatingWindow?.layout === KeyLayout.t9
+
+    private fun resetT9State() {
+        t9Digits.setLength(0)
+        t9LockedSyllable = null
+        t9LockedPrefix = null
+        refreshT9Rail()
+    }
+
+    /** 清空 26 键落点亚军表（清串 / 上屏 / 引擎组合排空时调用） */
+    private fun resetSpatialHints() {
+        spatialInputLen = 0
+        spatialHints.clear()
+        runCatching { Rime.nativeClearSpatialHints() }
+    }
+
+    private fun validateT9Lock() {
+        val prefix = t9LockedPrefix
+        if (prefix != null && !t9Digits.startsWith(prefix)) {
+            t9LockedSyllable = null
+            t9LockedPrefix = null
+        }
+    }
+
+    /** 把当前数字段的可选音节（或空闲标点）送到左列合并槽 */
+    private fun refreshT9Rail() {
+        val raw = t9Digits.toString()
+        val segment = if (raw.endsWith("'")) "" else raw.substringAfterLast('\'')
+        val items =
+            when {
+                segment.isEmpty() -> t9RailPunctuation
+                else -> T9Pinyin.syllablesFor(segment).ifEmpty { listOf("…") }
+            }
+        val decoded = if (segment.isEmpty()) null else T9Pinyin.decode(segment)
+        val selected =
+            t9LockedSyllable?.takeIf { it in items }
+                ?: decoded?.let { d -> items.firstOrNull { d.startsWith(it) } }
+        keyboardView?.setT9Rail(items, selected)
+        floatingWindow?.setT9Rail(items, selected)
+    }
+
+    /**
+     * T9 原生多路径解码：数字 2–9 直接送进 RIME 的 `wanwen_t9` 派生方案，
+     * 由 `speller/algebra`（xlit 字母→数字）在引擎侧展开所有可能音节，
+     * 再由万象词级模型打分；不再用 [T9Pinyin.decode] 硬锁成一条拼音路径。
+     */
+    private fun handleT9Digit(
+        digit: Int,
+        keyInAt: Long = SystemClock.uptimeMillis(),
+    ) {
+        if (asciiMode || digit !in 2..9) return
+        val keyCode = T9InputKey.rimeKeyCodeOf(digit)
+        t9Digits.append(digit)
+        validateT9Lock()
+        echoLetter(keyCode)
+        processRimeKey(keyCode, keyInAt)
+        refreshT9Rail()
+    }
+
+    private fun handleT9Separator(keyInAt: Long = SystemClock.uptimeMillis()) {
+        if (t9Digits.isEmpty() || t9Digits.last() == '\'') return
+        t9Digits.append('\'')
+        validateT9Lock()
+        echoLetter('\''.code)
+        processRimeKey('\''.code, keyInAt)
+        refreshT9Rail()
+    }
+
+    /**
+     * 左列合并槽回调：alpha75 起，有数字串时点选某个音节 = 原生锁定该首音节
+     * （把该音节数字码放分隔符前、余下数字继续喂给 `wanwen_t9` 多路径解码），
+     * 不再只是发一个分隔符；空闲时上屏标点。
+     */
+    private fun onT9RailPick(item: String) {
+        if (t9Digits.isNotEmpty()) {
+            lockT9Syllable(item)
+            return
+        }
+        if (item in t9RailPunctuation) {
+            val ascii =
+                when (item) {
+                    "，" -> ","
+                    "。" -> "."
+                    "？" -> "?"
+                    "！" -> "!"
+                    "、" -> "\\"
+                    "：" -> ":"
+                    "；" -> ";"
+                    "…" -> "."
+                    else -> item
+                }
+            dispatchKey(
+                Key(
+                    label = item,
+                    kind = KeyKind.LETTER,
+                    action = KeyAction.Symbol(item, ascii, ascii[0].code),
+                ),
+            )
+        }
+    }
+
+    /** 九键左侧音节栏锁定：重建组合串喂给原生 wanwen_t9，并保留首音节过滤锁 */
+    private fun lockT9Syllable(syllable: String) {
+        if (syllable !in t9RailPunctuation && syllable != "…") {
+            val locked = T9RailLock.inputWithLockedSyllable(t9Digits.toString(), syllable)
+            if (locked != null) {
+                refeedT9Composition(locked, syllable)
+                Timber.d("t9 lock: syllable=$syllable input=${locked.digits}")
+                return
+            }
+        }
+        handleT9Separator()
+    }
+
+    /** 把九键当前组合串替换成锁定后的新串：逐字退格并重新送进引擎（保持 batch 顺序） */
+    private fun refeedT9Composition(
+        locked: T9LockedInput,
+        syllable: String,
+    ) {
+        val oldLen = t9Digits.length
+        t9Digits.setLength(0)
+        repeat(oldLen) {
+            echoBackspace()
+            processRimeKey(RimeKeyMapping.RimeKey_BackSpace)
+        }
+        // 退格清空组合区会触发 resetT9State，锁状态在重新喂入前再登记
+        t9LockedSyllable = syllable
+        t9LockedPrefix = locked.digits.substring(0, locked.lockedPrefixEnd)
+        t9Digits.append(locked.digits)
+        for (ch in locked.digits) {
+            val keyCode = if (ch == '\'') '\''.code else T9InputKey.rimeKeyCodeOf(ch - '0')
+            echoLetter(keyCode)
+            processRimeKey(keyCode)
+        }
+        refreshT9Rail()
+    }
+
+    private fun clearT9Input() {
+        val count = t9Digits.length
+        if (count == 0) return
+        t9Digits.setLength(0)
+        t9LockedSyllable = null
+        t9LockedPrefix = null
+        repeat(count) {
+            echoBackspace()
+            processRimeKey(RimeKeyMapping.RimeKey_BackSpace)
+        }
+        refreshT9Rail()
+        syncTouchBias("")
+    }
+
+    private fun handleT9Backspace() {
+        if (t9Digits.isEmpty()) return
+        t9Digits.setLength(t9Digits.length - 1)
+        validateT9Lock()
+        echoBackspace()
+        processRimeKey(RimeKeyMapping.RimeKey_BackSpace)
+        refreshT9Rail()
+    }
+
+    /** 英文态字母：上档 ONCE / LOCKED 时出大写，ONCE 用完即复位 */
+    private fun commitAsciiLetter(value: Int) {
+        val letter = value.toChar()
+        val text = if (shiftState == ShiftState.OFF) letter else letter.uppercaseChar()
+        if (inputProfile.allowEnglishComposing) {
+            appendEnglishComposingChar(text)
+        } else {
+            commitText(text.toString())
+        }
+        if (shiftState == ShiftState.ONCE) {
+            shiftState = ShiftState.OFF
+            applyShiftVisual()
+        }
+    }
+
+    /** 纯英文组合中：给缓冲词加一个字母/撇号并立刻 setComposingText（所见即所得） */
+    private fun appendEnglishComposingChar(c: Char) {
+        englishComposing.append(c)
+        EnglishSuggester.ensureLoaded(applicationContext)
+        val ic = currentInputConnection
+        if (ic != null) {
+            runCatching { ic.setComposingText(englishComposing.toString(), 1) }
+            composingShown = true
+        }
+        localPredictions = emptyList()
+        candidateBar?.setPreedit(null)
+        floatingWindow?.setPreedit(null)
+        syncTouchBias("")
+        syncCandidatesToUi()
+        updateSlot()
+    }
+
+    /** 英文退格：删缓冲最后一个字符并同步 composing / 候选；删空则 finish 清候选 */
+    private fun handleEnglishBackspace() {
+        if (englishComposing.isEmpty()) return
+        englishComposing.deleteCharAt(englishComposing.length - 1)
+        val ic = currentInputConnection
+        if (englishComposing.isEmpty()) {
+            runCatching { ic?.finishComposingText() }
+            composingShown = false
+            englishWord.setLength(0)
+            spacePeriodGuard.clear()
+            localPredictions = emptyList()
+            candidateBar?.setPreedit(null)
+            floatingWindow?.setPreedit(null)
+        } else {
+            runCatching { ic?.setComposingText(englishComposing.toString(), 1) }
+            composingShown = true
+        }
+        syncTouchBias("")
+        syncCandidatesToUi()
+        updateSlot()
+    }
+
+    /**
+     * 安全结束英文 composing：保留用户原样敲入的词，再清空缓冲与候选。
+     * 直接按空格 / 标点 / 回车、切中英、切输入框、收起键盘、光标移动都走这里。
+     */
+    private fun finishEnglishComposing() {
+        if (englishComposing.isEmpty()) return
+        val committed = englishComposing.toString()
+        if (inputProfile.learn && !inputProfile.sensitive) {
+            EnglishSuggester.recordCommitted(committed)
+            lastEnglishWord?.let { prev -> EnglishSuggester.recordPair(prev, committed) }
+        }
+        lastEnglishWord = committed
+        val ic = currentInputConnection
+        runCatching { ic?.finishComposingText() }
+        englishComposing.setLength(0)
+        composingShown = false
+        if (asciiMode) {
+            localPredictions = emptyList()
+            candidates = emptyList()
+            candidateBar?.setPreedit(null)
+            floatingWindow?.setPreedit(null)
+            syncCandidatesToUi()
+            updateSlot()
+            syncTouchBias("")
+        }
+    }
+
+    private fun englishComposingActive(): Boolean =
+        englishComposing.isNotEmpty() && asciiMode && inputProfile.allowEnglishComposing
+
+    /** 点击英文候选：整词替换当前 composing 并补空格 */
+    private fun commitEnglishSuggestion(word: String) {
+        if (inputProfile.learn && !inputProfile.sensitive) {
+            EnglishSuggester.recordCommitted(word)
+            lastEnglishWord?.let { prev -> EnglishSuggester.recordPair(prev, word) }
+        }
+        lastEnglishWord = word
+        englishComposing.setLength(0)
+        localPredictions = emptyList()
+        candidates = emptyList()
+        candidateStreamGeneration++
+        candidateLoadMoreInFlight = false
+        highlighted = 0
+        hasPrevPage = false
+        hasNextPage = false
+        engineCandidatesStale = false
+        composingShown = false
+        if (inputProfile.logText) Timber.d("english suggestion commit: '$word'")
+        spaceGuardBypassClear = true
+        try {
+            commitText("$word ")
+        } finally {
+            spaceGuardBypassClear = false
+        }
+        if (settings.doubleSpacePeriod) {
+            spacePeriodGuard.armAfterAutoSpace(SystemClock.uptimeMillis())
+        }
+        englishAutoSpacePending = true
+        syncCandidatesToUi()
+    }
+
+    /**
+     * 上档。
+     *
+     * - 中文态：进临时英文（不清空中文态，按词结束自动回来）
+     * - 英文态：走 [ShiftCycle] 的三态循环——锁定→解除、单次→（慢点）解除 /（快点）锁定、
+     *   未上档→（快点）锁定 /（慢点）单次。旧实现在 ONCE 上再点仍落 ONCE，等于关不掉
+     *   （主人原话：「英文的大小写切换经常卡住」）
+     */
+    private fun handleShift() {
+        val now = SystemClock.uptimeMillis()
+        if (!asciiMode) {
+            // setAsciiMode 会把 lastShiftTapMs 清零：这一下是「进临时英文」，不算英文态双击的第一下
+            val oneShot = AsciiModePolicy.enterOneShot()
+            setAsciiMode(oneShot.ascii, oneShot = oneShot.oneShot)
+            return
+        }
+        val gap = if (lastShiftTapMs == 0L) Long.MAX_VALUE else now - lastShiftTapMs
+        shiftState = ShiftCycle.next(shiftState, gap, WanwenSpec.SHIFT_DOUBLE_TAP_MS)
+        lastShiftTapMs = now
+        applyShiftVisual()
+    }
+
+    /**
+     * 上档视觉下发到**两个键盘**：普通键盘与悬浮键盘读的是同一个 [shiftState]。
+     *
+     * 只画一边会出现「浮窗里没标记、其实已经是大写」这种看不出来的状态。
+     */
+    private fun applyShiftVisual() {
+        val armed = shiftState != ShiftState.OFF
+        val locked = shiftState == ShiftState.LOCKED
+        keyboardView?.setShiftVisual(armed = armed, locked = locked)
+        floatingWindow?.setShiftVisual(armed = armed, locked = locked)
+    }
+
+    /** 临时英文的结束点：只有空格 / 标点 / 回车（退格不结束，空输入退格更不能回中文） */
+    private fun endOneShotAscii() {
+        if (!asciiOneShot) return
+        val next = AsciiModePolicy.endOneShot(AsciiModePolicy.State(ascii = asciiMode, oneShot = asciiOneShot))
+        setAsciiMode(next.ascii, oneShot = next.oneShot)
+    }
+
+    /**
+     * 标点 / 数字：英文态直接上半角；中文态没有组合时直接上屏键面字，
+     * 正在组合时交给引擎的 punctuator（顺序与上屏时机由引擎保证）。
+     */
+    private fun handleSymbol(symbol: KeyAction.Symbol) {
+        if (asciiMode) {
+            finishEnglishComposing()
+            val ic = currentInputConnection
+            val before = runCatching { ic?.getTextBeforeCursor(2, 0)?.toString() }.getOrNull().orEmpty()
+            if (ic != null && EnglishTypingAssist.shouldTrimAutoSpaceBefore(symbol.ascii, before, englishAutoSpacePending)) {
+                ic.deleteSurroundingText(1, 0)
+            }
+            englishAutoSpacePending = false
+            commitSymbol(symbol.ascii)
+            return
+        }
+        scope.launch(engineThread) {
+            awaitKeyQueueDrained()
+            val composing = rime.runOnReady { compositionCached.length }
+            if (composing > 0) {
+                rime.runOnReady {
+                    processKey(
+                        KeyValue(symbol.rimeValue),
+                        KeyModifiers.Empty,
+                        isVirtual = true,
+                    )
+                }
+            } else {
+                withContext(Dispatchers.Main.immediate) {
+                    commitSymbol(symbol.text)
+                }
+            }
+        }
+    }
+
+    /**
+     * 所有引擎按键的统一入口：只入队，不启动协程。
+     * 消费端（单协程）按 [KeyBatchQueue] 把连续同类型键合并为一批，
+     * 中间键只推进引擎上下文，最后一批只触发一次 Compose。
+     */
+    /** 会话收口 / 清空组合 / 切方案：废弃尚未消费的按键，杜绝 pending 永久 >0 误拦候选。 */
+    private fun discardPendingKeys() {
+        keyBatchSignal.trySend(Unit)
+        // 已入队的按键作废：队列计数按真实丢弃数递减；在飞批次会自行 -batch.size
+        val dropped = keyBatchQueue.size()
+        if (dropped > 0) {
+            keyBatchQueue.clear()
+            pendingKeyCount.addAndGet(-dropped).coerceAtLeast(0)
+        }
+        // 队列被作废时补复位取消位，避免没有下一批 poll 复位导致后续构建永远中止
+        Rime.nativeResetCancelCompose()
+        keyEmitCoalescer.reset()
+    }
+
+    private fun processRimeKey(value: Int, keyInAt: Long = SystemClock.uptimeMillis()) {
+        // 部署空闲门：只记时间，不做任何事。任何要 deploy 的路径都先 DeployGate.awaitIdle()，
+        // 保证「打字过程中不部署」——deploy 与按键共用同一把锁，部署期间每个键都在排队。
+        DeployGate.noteKey()
+        pendingKeyCount.incrementAndGet()
+        keyBatchQueue.enqueue(value, keyInAt)
+        keyBatchSignal.trySend(Unit)
+    }
+
+    /** P4.1：消费一个可合并批次（连续字母 / 九键数字 / 连续退格），末批一次构图。 */
+    private suspend fun handleKeyBatch(batch: KeyBatch) {
+        val started = SystemClock.uptimeMillis()
+        var handled = 0
+        var failure: Throwable? = null
+        try {
+            rime.runOnReady {
+                handled = processKeyBatch(batch.values, modifiers = 0u, isVirtual = true)
+            }
+            if (handled < batch.size) {
+                // 引擎不处理的键（例如组合删空后的剩余退格）：逐一转发给编辑框，绝不丢键。
+                withContext(Dispatchers.Main.immediate) {
+                    for (i in handled until batch.size) forwardUnhandledRimeKey(batch.values[i])
+                }
+            }
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
+        } catch (e: Throwable) {
+            failure = e
+            Timber.w(e, "rime key batch failed (kind=${batch.kind}, n=${batch.size})")
+        } finally {
+            val remaining = pendingKeyCount.addAndGet(-batch.size).coerceAtLeast(0)
+            val now = SystemClock.uptimeMillis()
+            // P4.2：队列还有键时默认压制中间帧；退格连删完全压制；最后一键（remaining==0）
+            // 必刷新。stale guard 双重守门：队列非空时不允许滞后响应覆盖本地回显。
+            val suppress =
+                keyEmitCoalescer.shouldSuppress(
+                    pendingCount = remaining + 1,
+                    nowMs = now,
+                    isBackspace = batch.kind == KeyBatchKind.BACKSPACE,
+                )
+            val allowUi = EchoStaleGuard.shouldApplyEnginePreedit(remaining)
+            if (!suppress && allowUi) {
+                keyEmitCoalescer.markEmitted(now)
+                runCatching { rime.runOnReady { flushResponseNow() } }
+                    .onFailure { Timber.e(it, "flushResponseNow failed (pending=%d batch=%d)", remaining, batch.size) }
+            }
+            val cost = now - started
+            if (failure == null) {
+                keyCostSum += cost
+                keyCostCount++
+                keyCostMax = maxOf(keyCostMax, cost)
+                if (cost >= 25) Timber.w("rime batch %d keys %d ms", batch.size, cost)
+                if (keyCostCount % 20 == 0) {
+                    Timber.i(
+                        "rime batch avg %.1f ms, max %d ms, n=%d",
+                        keyCostSum.toDouble() / keyCostCount,
+                        keyCostMax,
+                        keyCostCount,
+                    )
+                }
+            }
+        }
+    }
+
+    /** 按键队列排空等待：直接走引擎的符号 / 回车 / 选词必须排在已入队按键之后 */
+    private suspend fun awaitKeyQueueDrained() {
+        // 消费协程会按批把真实剩余数扣掉；给 5s 上限防止异常计数把整条输入链卡死
+        val deadline = SystemClock.uptimeMillis() + 5_000L
+        while (pendingKeyCount.get() > 0 && SystemClock.uptimeMillis() < deadline) delay(2L)
+        val leaked = pendingKeyCount.get()
+        if (leaked > 0) {
+            Timber.w("key queue drain timeout: pending=%d, resetting", leaked)
+            pendingKeyCount.set(0)
+            keyBatchQueue.clear()
+            keyEmitCoalescer.reset()
+        }
+    }
+
+    /** 批次里未处理的 Rime 键转发给编辑框（退格删空后继续删正文 / 空格 / 字母兜底）。 */
+    private fun forwardUnhandledRimeKey(value: Int) {
+        val keyCode = RimeKeyMapping.valToKeyCode(value)
+        when {
+            value == RimeKeyMapping.RimeKey_Return -> sendEnterToEditor()
+            keyCode != KeyEvent.KEYCODE_UNKNOWN -> sendDownUpKeyEvents(keyCode)
+            value > 0 -> commitText(value.toChar().toString())
+            else -> Timber.w("Unhandled batch key: $value")
+        }
+    }
+
+    /** 还在引擎队列里的按键数 */
+    private val pendingKeyCount = AtomicInteger(0)
+
+    private var keyCostSum = 0L
+    private var keyCostCount = 0
+    private var keyCostMax = 0L
+
+    /**
+     * 直接上屏。
+     *
+     * 组合中**不能**先 `finishComposingText()`——那会把组合串（`ni hao`）留成正文，
+     * 再 `commitText` 就变成「ni hao你好」。`commitText` 本身会替换组合区。
+     */
+    /**
+     * 清空编辑框：前后各删到没有为止。
+     *
+     * `deleteSurroundingText` 一次删太多会被部分 App 拒绝，所以按 1000 字一段循环，
+     * 最多 100 段（10 万字），并在一次 batch edit 里完成——避免每删一段触发一次重排。
+     */
+    private fun clearEditor() {
+        currentInputConnection?.finishComposingText()
+        val ic = currentInputConnection ?: return
+        ic.beginBatchEdit()
+        try {
+            for (i in 0 until 100) {
+                val before = ic.getTextBeforeCursor(1000, 0)?.length ?: 0
+                val after = ic.getTextAfterCursor(1000, 0)?.length ?: 0
+                if (before == 0 && after == 0) break
+                ic.deleteSurroundingText(before, after)
+            }
+        } finally {
+            ic.endBatchEdit()
+        }
+    }
+
+    /**
+     * 打开轻量 AI 重写 / 翻译浮层：抓取选中文本，无选区时兜底光标前最近 500 字。
+     * 密码 / 邮箱 / 网址框强制熔断；请求失败只显示脱敏中文，不打印正文与密钥。
+     */
+    private fun openAiPanel() {
+        if (!inputProfile.allowOnlineAi) {
+            toast(if (inputProfile.sensitive) "敏感输入框不可使用在线 AI" else "邮箱或网址输入框不可使用在线 AI")
+            return
+        }
+        val ic = currentInputConnection ?: return
+        val panel = aiPanel ?: return
+        if (panel.visibility == View.VISIBLE) {
+            closeAiPanel()
+            return
+        }
+        finishEnglishComposing()
+        val selected = runCatching { ic.getSelectedText(0)?.toString() }.getOrNull().orEmpty()
+        if (selected.length > 2000) {
+            toast("选中文字太长，请控制在 2000 字以内")
+            return
+        }
+        val before = runCatching { ic.getTextBeforeCursor(500, 0)?.toString() }.getOrNull().orEmpty()
+        val source = if (selected.isNotBlank()) selected else before.takeLast(500)
+        aiSourceSnapshot = selected
+        aiSourceHadSelection = selected.isNotBlank()
+        aiSourceText = source
+        aiResultText = ""
+        aiUndoSource = null
+        aiUndoResult = null
+        cancelAiGeneration()
+        panel.prepare(source, TranslateLanguage.byId(settings.aiTargetLang))
+        panel.setUndoAvailable(false)
+        panel.visibility = View.VISIBLE
+        layers.push(layer(LAYER_AI) { closeAiPanel() })
+        if (source.isNotBlank()) {
+            requestAiGeneration()
+        } else {
+            panel.setInfo("")
+        }
+    }
+
+    private fun closeAiPanel() {
+        cancelAiGeneration()
+        aiPanel?.visibility = View.GONE
+        layers.remove(LAYER_AI)
+    }
+
+    private fun openAiSettings() {
+        val intent =
+            Intent(this, MainActivity::class.java)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                .putExtra(WanwenAppUi.EXTRA_ROUTE, "keyboard/ai")
+        runCatching { startActivity(intent) }.onFailure { toast("打开 AI 服务设置失败") }
+    }
+
+    private fun cancelAiGeneration() {
+        val call = aiCall
+        aiCall = null
+        val job = aiJob
+        aiJob = null
+        runCatching { call?.cancel() }
+        runCatching { job?.cancel() }
+    }
+
+    private fun stopAiGeneration() {
+        cancelAiGeneration()
+        aiPanel?.setStopped()
+    }
+
+    /** 按浮层当前模式 / 风格 / 目标语言发起一次流式改写或翻译 */
+    private fun requestAiGeneration() {
+        val panel = aiPanel ?: return
+        if (panel.visibility != View.VISIBLE) return
+        if (!inputProfile.allowOnlineAi) {
+            panel.setError(if (inputProfile.sensitive) "敏感输入框不可使用在线 AI" else "此输入框不可使用在线 AI")
+            return
+        }
+        if (!settings.llmEnabled) {
+            panel.setError("未开启 AI 重写与翻译", needsConfig = true)
+            return
+        }
+        val cfg = LlmConfig(settings.asrBaseUrl, settings.asrApiKey, settings.llmModel)
+        if (!cfg.ready) {
+            panel.setError("请先配置通用接口与对话模型", needsConfig = true)
+            return
+        }
+        if (aiSourceText.isBlank()) {
+            panel.setError("先在输入框里输入要处理的话")
+            return
+        }
+        cancelAiGeneration()
+        val call = LlmCall()
+        aiCall = call
+        val session = inputSession
+        val mode = panel.mode
+        val style = panel.style
+        val language = panel.language
+        val userPrompt =
+            when (mode) {
+                AiAssistPanel.Mode.REWRITE -> LlmPrompt.rewritePrompt(style, aiSourceText)
+                AiAssistPanel.Mode.TRANSLATE -> LlmPrompt.translatePrompt(language, aiSourceText)
+            }
+        val temperature = if (mode == AiAssistPanel.Mode.TRANSLATE) 0.2 else 0.5
+        aiResultText = ""
+        panel.setGenerating(true)
+        aiJob =
+            scope.launch(Dispatchers.IO) {
+                try {
+                    val result =
+                        LlmClient.streamChat(
+                            cfg = cfg,
+                            systemPrompt = LlmPrompt.SYSTEM_PROMPT,
+                            userPrompt = userPrompt,
+                            temperature = temperature,
+                            maxTokens = 512,
+                            call = call,
+                        ) { delta ->
+                            if (delta.isEmpty()) return@streamChat
+                            uiHandler.post {
+                                if (aiCall !== call || session != inputSession) return@post
+                                val now = aiPanel ?: return@post
+                                if (now.visibility != View.VISIBLE) return@post
+                                aiResultText += delta
+                                now.appendDelta(delta)
+                            }
+                        }
+                    uiHandler.post {
+                        if (aiCall !== call || session != inputSession) return@post
+                        aiCall = null
+                        aiJob = null
+                        if (result.isBlank()) {
+                            panel.setError("模型没有返回内容")
+                        } else {
+                            aiResultText = result
+                            panel.setResult(result)
+                            panel.setUndoAvailable(aiUndoSource != null)
+                        }
+                    }
+                } catch (_: LlmCancelledException) {
+                    // 停止 / 收键盘 / 切输入框：面板状态已由调用方更新
+                } catch (error: Throwable) {
+                    uiHandler.post {
+                        if (aiCall !== call || session != inputSession) return@post
+                        aiCall = null
+                        aiJob = null
+                        panel.setError(LlmErrorText.describe(error))
+                    }
+                }
+            }
+    }
+
+    /** 用当前流式结果覆盖原文 / 选区；文本变化即拒绝，替换后保留一步撤销快照 */
+    private fun replaceAiResult() {
+        val panel = aiPanel ?: return
+        if (!inputProfile.allowOnlineAi) {
+            panel.setError(if (inputProfile.sensitive) "敏感输入框不可使用在线 AI" else "此输入框不可使用在线 AI")
+            return
+        }
+        val result = aiResultText.trim()
+        if (result.isEmpty()) {
+            panel.setError("还没有可替换的结果")
+            return
+        }
+        val ic = currentInputConnection ?: return
+        val original = if (aiSourceHadSelection) aiSourceSnapshot else aiSourceText
+        if (aiSourceHadSelection) {
+            val selectedNow = runCatching { ic.getSelectedText(0)?.toString() }.getOrNull().orEmpty()
+            if (selectedNow != aiSourceSnapshot) {
+                panel.setError("选区已变化，未替换")
+                return
+            }
+            commitText(result)
+        } else {
+            val before =
+                runCatching { ic.getTextBeforeCursor(aiSourceText.length + 8, 0)?.toString() }
+                    .getOrNull().orEmpty()
+            if (aiSourceText.isNotEmpty() && !before.endsWith(aiSourceText)) {
+                panel.setError("原文已变化，未替换")
+                return
+            }
+            if (aiSourceText.isNotEmpty()) ic.deleteSurroundingText(aiSourceText.length, 0)
+            commitText(result)
+        }
+        aiUndoSource = original
+        aiUndoResult = result
+        aiSourceText = result
+        aiSourceSnapshot = ""
+        aiSourceHadSelection = false
+        panel.setSource(result)
+        panel.setUndoAvailable(true)
+        panel.setInfo("已替换，可一步撤销")
+    }
+
+    /** 一步撤销最近一次 AI 替换（仅当光标前仍是那次结果时才允许） */
+    private fun undoAiResult() {
+        val panel = aiPanel ?: return
+        val result = aiUndoResult ?: return
+        val original = aiUndoSource ?: return
+        val ic = currentInputConnection ?: return
+        val before =
+            runCatching { ic.getTextBeforeCursor(result.length + 8, 0)?.toString() }
+                .getOrNull().orEmpty()
+        if (!before.endsWith(result)) {
+            panel.setError("文本已变化，无法撤销")
+            return
+        }
+        ic.deleteSurroundingText(result.length, 0)
+        commitText(original)
+        aiUndoResult = null
+        aiUndoSource = null
+        aiSourceText = original
+        aiSourceSnapshot = ""
+        aiSourceHadSelection = false
+        panel.setSource(original)
+        panel.setUndoAvailable(false)
+        panel.setInfo("已撤销")
+    }
+
+    /**
+     * 删除光标前一个完整字符（grapheme）：BreakIterator 处理代理对与组合 emoji，
+     * 不留半个乱码；没有选区信息时退回一次普通 DEL。
+     */
+    private fun deleteOneGrapheme() {
+        val ic = currentInputConnection
+        if (ic == null) {
+            sendDownUpKeyEvents(KeyEvent.KEYCODE_DEL)
+            return
+        }
+        val selected = runCatching { ic.getSelectedText(0)?.toString() }.getOrNull()
+        if (!selected.isNullOrEmpty()) {
+            ic.commitText("", 1)
+            return
+        }
+        val before = runCatching { ic.getTextBeforeCursor(64, 0)?.toString() }.getOrNull()
+        if (before.isNullOrEmpty()) {
+            sendDownUpKeyEvents(KeyEvent.KEYCODE_DEL)
+            return
+        }
+        val count =
+            runCatching {
+                val bi = BreakIterator.getCharacterInstance()
+                bi.setText(before)
+                val start = bi.preceding(before.length)
+                if (start >= 0) (before.length - start).coerceIn(1, before.length) else fallbackGraphemeLength(before)
+            }.getOrDefault(fallbackGraphemeLength(before))
+        ic.deleteSurroundingText(count, 0)
+    }
+
+    private fun fallbackGraphemeLength(text: String): Int {
+        if (text.isEmpty()) return 1
+        val last = text[text.length - 1]
+        if (Character.isLowSurrogate(last) && text.length >= 2 && Character.isHighSurrogate(text[text.length - 2])) {
+            return 2
+        }
+        return 1
+    }
+
+    private fun commitText(text: String) {
+        if (englishComposing.isNotEmpty()) finishEnglishComposing()
+        val ic = currentInputConnection
+        if (inputProfile.logText) {
+            Timber.d("ui commit: '$text' ic=" + (ic != null))
+        } else {
+            Timber.d("ui commit: len=${text.length} ic=" + (ic != null))
+        }
+        if (ic == null) return
+        ic.commitText(text, 1)
+        if (!spaceGuardBypassClear) {
+            spacePeriodGuard.clear()
+            englishAutoSpacePending = false
+        }
+        updateEnglishWordAfterCommit(text)
+        // 落点校准：真的上屏了才算一次「离开退格」的字符
+        keyboardView?.onCharCommitted()
+        floatingWindow?.onCharCommitted()
+        composingShown = false
+        // 面板插入 / 符号上屏也走这里：中文词组照样进词对链，标点则把链断掉
+        learnPair(text)
+        // 符号面板的「最近」只记纯符号（词、字母、数字不进）。密码框 / 敏感框 stats=false，不记。
+        if (inputProfile.stats) {
+            val symbol = text.trim()
+            if (SymbolHistory.isPureSymbol(symbol)) SymbolHistory.record(this, symbol)
+        }
+        // 上屏之后链已经变了（符号断链 / 词换了 prev），候选栏必须立刻按新链重算：
+        // 不刷的话旧的联想会一直挂着——点了「！」之后那一行还写着「你好 → ！」
+        // 这种已经用过的候选，点它会把「！」再打一遍。
+        // 这里只重算候选，不碰组合串，所以不会反过来再进 commitText。
+        syncCandidatesToUi()
+        if (asciiMode) syncTouchBias("") else pushTypingContext()
+    }
+
+    /**
+     * 符号上屏：开符号在「光标后没有对应闭符号」时自动补全并把光标放在中间。
+     *
+     * 例：全新光标打「（」→ 上屏「（）」，光标在括号中；光标后已有「）」时只插「（」，
+     * 不重复补成「（））」。选中文本时不套壳，走普通上屏，避免改选区。
+     */
+    private fun commitSymbol(text: String) {
+        val ic = currentInputConnection ?: return
+        // 符号面板的成对格（如「（）」）直接作为完整一对插入并居中光标
+        SmartSymbolPair.splitPair(text)?.let { (open, close) ->
+            commitPairedSymbol(ic, open, close)
+            return
+        }
+        val close = SmartSymbolPair.closingFor(text)
+        val selected = ic.getSelectedText(0)
+        val after = ic.getTextAfterCursor(1, 0)?.toString().orEmpty()
+        if (close != null && selected.isNullOrEmpty() && SmartSymbolPair.shouldPair(text, after)) {
+            commitPairedSymbol(ic, text, close)
+            return
+        }
+        commitText(text)
+    }
+
+    private fun commitPairedSymbol(
+        ic: InputConnection,
+        open: String,
+        close: String,
+    ) {
+        val pair = open + close
+        val before = runCatching { ic.getTextBeforeCursor(4096, 0)?.length }.getOrNull()
+        if (inputProfile.logText) {
+            Timber.d("symbol pair: '$pair' before=$before")
+        } else {
+            Timber.d("symbol pair: len=${pair.length} before=${before ?: -1}")
+        }
+        ic.commitText(pair, 1)
+        spacePeriodGuard.clear()
+        englishWord.setLength(0)
+        // 落点校准：配对符号也是一次上屏
+        keyboardView?.onCharCommitted()
+        floatingWindow?.onCharCommitted()
+        // 光标左移 1 格落在开闭符号中间；无选区信息时安全退回，不崩溃
+        val cursor = before?.let { SmartSymbolPair.cursorAfterPair(it, open) }
+        if (cursor != null) {
+            val moved = runCatching { ic.setSelection(cursor, cursor) }.getOrDefault(false)
+            if (!moved) {
+                repeat(close.length) {
+                    ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_DPAD_LEFT))
+                    ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_UP, KeyEvent.KEYCODE_DPAD_LEFT))
+                }
+            }
+        }
+        composingShown = false
+        learnPair(open)
+        if (inputProfile.stats && SymbolHistory.isPureSymbol(open)) {
+            SymbolHistory.record(this, open)
+        }
+        syncCandidatesToUi()
+        if (asciiMode) syncTouchBias("")
+    }
+
+    /** 回车：有组合就先让它上屏，否则把回车本身交给引擎 / 编辑框 */
+    /**
+     * 回车 / 换行。
+     *
+     * 三条分支（`updateEnterAction` 已经按 EditorInfo 判好）：
+     * 1. 还有组合串 → 先上屏组合，这一下不算回车（不让拼音丢掉）；
+     * 2. 动作型（发送 / 搜索 / 前往 / 下一项 / 完成）→ `performEditorAction`，由输入框执行语义；
+     * 3. 普通回车 → `commitText("\n")`：**在光标处插入换行**，不动 selection，
+     *    多行输入框因此保留光标位置（以前走 RIME 的 Return 键，单行框会丢选区、多行框靠引擎转发）。
+     */
+    private fun sendReturn() {
+        val ic = currentInputConnection
+        scope.launch(engineThread) {
+            awaitKeyQueueDrained()
+            val composing = rime.runOnReady { compositionCached.length }
+            when (ImeEnterPolicy.decide(composing > 0, enterIsAction, enterActionId)) {
+                ImeEnterPolicy.Kind.COMMIT_COMPOSITION -> rime.runOnReady { commitComposition() }
+                ImeEnterPolicy.Kind.PERFORM_ACTION -> ic?.performEditorAction(enterActionId)
+                // 多行：在光标处插换行，不动 selection；单行框由编辑器自己决定是否吞掉
+                ImeEnterPolicy.Kind.NEWLINE -> ic?.commitText("\n", 1)
+            }
+        }
+    }
+
+    private fun switchLayer() {
+        val current = keyboardView?.layout
+        setLayout(if (current === KeyLayout.symbols) lettersLayout() else KeyLayout.symbols)
+    }
+
+    // ---- 顶栏 / 宫格菜单 / 面板（符号 · 表情 · 剪贴板 · 常用语）----
+
+    /**
+     * 切键位层：字母 / 符号 / 数字。
+     *
+     * 数字键盘与字母键盘**同一高度**（都是四排、同一个内容槽位），
+     * 所以切过去只是键面换掉，输入法总高与键区位置一像素都不动。
+     */
+    private fun setLayout(layout: KeyLayout) {
+        val keyboard = keyboardView ?: return
+        val oldRows = keyboard.layout.rowCount
+        val wasT9 = keyboard.layout === KeyLayout.t9
+        val toT9 = layout === KeyLayout.t9
+        if (wasT9 != toT9) {
+            resetT9State()
+            syncRimeSchemaForLayout(layout)
+        }
+        switchCalibrationSlotIfNeeded(layout)
+        val wasNumbers = keyboard.layout.id == "numbers"
+        val toNumbers = layout.id == "numbers"
+        if (wasNumbers != toNumbers) {
+            crossFadeLayer(keyboard, layout, intoNumbers = toNumbers)
+        } else {
+            keyboard.layout = layout
+        }
+        // 4 排 ⇄ 5 排切换（如普通框切密码框、密码框切符号层再切回）时立刻重算键区总高，杜绝键帽比例拉伸或压扁
+        if (oldRows != layout.rowCount) {
+            rootView?.let { applySizes(it) }
+        }
+        // 数字层是层栈里的一层：返回键从数字键盘退回字母层；同时顶栏切换为高频快捷符号条
+        if (toNumbers) {
+            layers.push(layer(LAYER_NUMBERS) { setLayout(lettersLayout()) })
+            topBar?.quickSymbols = listOf(":", "/", "%", ",", "=", "(", ")")
+        } else {
+            layers.remove(LAYER_NUMBERS)
+            topBar?.quickSymbols = emptyList()
+        }
+        // 换层 = 键位换了：两套键盘的待提交样本作废（同一坐标系里的拇指偏移保留）
+        keyboardView?.clearTouchPending()
+        // 浮窗里始终使用紧凑非分体键位：换层（字母 ⇄ 数字）两边一起同步
+        floatingWindow?.layout = if (layout.id == KeyLayout.letters.id) lettersLayout(forFloating = true) else layout
+        floatingWindow?.clearTouchPending()
+        commandMenu?.close()
+        closeKeyboardSelect()
+        if (layout === KeyLayout.t9) refreshT9Rail()
+        // 槽位可见性由 updateSlot 统一决定：数字层永远收起；字母层只有真的有内容时才出现。
+        updateSlot()
+        syncTouchBias("")
+    }
+
+    /**
+     * 按当前键位切换 Rime 方案：九键用 userDir 动态派生的 `wanwen_t9`，其余回 `rime_mint`。
+     * 切方案前清掉组合串，避免把旧方案输入带进新方案；部署未完成时失败会记 pending，
+     * 部署结束（onDeployProgress(false)）后再补一次选择。
+     */
+    private fun syncRimeSchemaForLayout(layout: KeyLayout) {
+        val target =
+            if (layout === KeyLayout.t9) ConfigEngine.T9_SCHEMA_ID else WanwenSpec.DEFAULT_SCHEMA_ID
+        if (target == activeRimeSchema && pendingSchemaId == null) return
+        activeRimeSchema = target
+        pendingSchemaId = target
+        scope.launch(engineThread) {
+            awaitKeyQueueDrained()
+            rime.runOnReady {
+                // 覆盖升级 / 进程重启后引擎实际选中方案可能不是默认：只按缓存判断会一直错着
+                val actual = runCatching { selectedSchemaId() }.getOrDefault("")
+                if (actual == target) {
+                    if (pendingSchemaId == target) pendingSchemaId = null
+                    setCandidatePagingMode(true)
+                    Timber.i("rime schema ready: %s", target)
+                    return@runOnReady
+                }
+                discardPendingKeys()
+                clearComposition()
+                val ok = selectSchema(target)
+                if (ok) {
+                    if (pendingSchemaId == target) pendingSchemaId = null
+                    setRuntimeOption("ascii_mode", asciiMode)
+                    setCandidatePagingMode(true)
+                    Timber.i("rime schema switched: %s (was %s)", target, actual)
+                } else {
+                    Timber.w("rime schema switch pending deploy: %s (was %s)", target, actual)
+                }
+            }
+        }
+    }
+
+    /**
+     * 字母层 ⇄ 数字键盘层：左右 12dp 交叉淡入，总时长 [WanwenSpec.ANIM_LAYER_SWITCH_MS]。
+     *
+     * 两块是同一个 View 的不同排版，所以要「退场 → 换层 → 进场」两段走；
+     * 进用 decelerate、出用 accelerate，方向与手势一致（进数字层从右来、回字母层从左来）。
+     */
+    private fun crossFadeLayer(
+        keyboard: KeyboardView,
+        layout: KeyLayout,
+        intoNumbers: Boolean,
+    ) {
+        val shift = dp(WanwenSpec.ANIM_LAYER_SWITCH_OFFSET_DP).toFloat()
+        val half = WanwenSpec.ANIM_LAYER_SWITCH_MS / 2
+        val outShift = if (intoNumbers) -shift else shift
+        keyboard.animate().cancel()
+        keyboard.animate()
+            .alpha(0f)
+            .translationX(outShift)
+            .setDuration(half)
+            .setInterpolator(PathInterpolator(0.4f, 0f, 1f, 1f))
+            .withEndAction {
+                keyboard.layout = layout
+                keyboard.translationX = -outShift
+                keyboard.animate()
+                    .alpha(1f)
+                    .translationX(0f)
+                    .setDuration(half)
+                    .setInterpolator(PathInterpolator(0.2f, 0f, 0f, 1f))
+                    .start()
+            }.start()
+    }
+
+    /** 顶栏右侧五个核心动作的唯一入口（菜单由品牌「万」入口调用） */
+    private fun onTopAction(action: TopAction) {
+        when (action) {
+            TopAction.KEYBOARD -> toggleKeyboardSelect()
+            TopAction.EDIT -> toggleTextEdit()
+            TopAction.EMOJI -> togglePanel(PanelKind.EMOJI)
+            TopAction.VOICE -> onVoice()
+            TopAction.HIDE -> hideKeyboard()
+        }
+    }
+
+    /** 键盘选择面板要做的三件事 */
+    private val kbdSelectHost =
+        object : KbdSelectHost {
+            override fun onPickKbd(option: KbdOption) {
+                when (option) {
+                    // 26 键 / 9 键：切到对应中文布局；英文仍走 26 键
+                    KbdOption.PINYIN -> {
+                        settings.nineKey = false
+                        setLayout(lettersLayout())
+                        if (asciiMode) setAsciiMode(false, oneShot = false)
+                    }
+
+                    KbdOption.NINE -> {
+                        settings.nineKey = true
+                        setLayout(KeyLayout.t9)
+                        if (asciiMode) setAsciiMode(false, oneShot = false)
+                    }
+
+                    KbdOption.ENGLISH -> {
+                        setLayout(lettersLayout())
+                        if (!asciiMode) setAsciiMode(true, oneShot = false)
+                    }
+
+                    KbdOption.FLOATING -> {
+                        // 开 → 关：设置置 false（留在普通键盘，自动逻辑不再弹回来）
+                        // 关 → 开：设置置 true 并显示（横屏手动开的那一个，不该被下一轮自动逻辑判成多余）
+                        if (isFloatingKeyboardShown()) {
+                            hideFloatingKeyboard(byUser = true)
+                        } else {
+                            if (showFloatingKeyboard()) {
+                                floatingUserPreferred = true
+                                floatingByAuto = false
+                            }
+                        }
+                    }
+                }
+                closeKeyboardSelect()
+            }
+
+            override fun onOpenSystemImePicker() = switchToNextIme()
+
+            override fun onFloatingState(): Boolean = isFloatingKeyboardShown()
+        }
+
+    /** 键盘选择的开关（再点同一个入口 = 收起） */
+    private fun toggleKeyboardSelect() {
+        val panel = keyboardSelect ?: return
+        if (panel.isOpen()) {
+            closeKeyboardSelect()
+            return
+        }
+        textEditPanel?.close()
+        closePanel()
+        commandMenu?.close()
+        panel.open(keyboardView?.layout?.id ?: KeyLayout.letters.id, asciiMode)
+        layers.push(layer(LAYER_KEYBOARD) { closeKeyboardSelect() })
+    }
+
+    private fun closeKeyboardSelect() {
+        keyboardSelect?.close()
+        layers.remove(LAYER_KEYBOARD)
+    }
+
+    /** 品牌钮：开宫格菜单（先收面板，菜单永远从键盘态打开） */
+    private fun openCommandMenu() {
+        textEditPanel?.close()
+        val menu = commandMenu ?: return
+        if (menu.isOpen()) {
+            menu.close()
+            return
+        }
+        dismissCandidates()
+        bubbleView?.hide()
+        closePanel()
+        closeKeyboardSelect()
+        menu.open()
+        layers.push(layer(LAYER_MENU) { menu.close() })
+    }
+
+    /** 宫格菜单里的一格 */
+    private fun onMenuCommand(command: MenuCommand) {
+        commandMenu?.close()
+        when (command) {
+            MenuCommand.EMOJI -> openPanel(PanelKind.EMOJI)
+            MenuCommand.EDIT -> toggleTextEdit()
+            MenuCommand.SYMBOL -> openPanel(PanelKind.SYMBOL)
+            MenuCommand.NUMBERS -> setLayout(KeyLayout.numbers)
+            MenuCommand.KEYBOARD -> toggleKeyboardSelect()
+            MenuCommand.CLIPBOARD -> openPanel(PanelKind.CLIPBOARD)
+            MenuCommand.PHRASE -> openPanel(PanelKind.PHRASE)
+            // 设置落到 App「键盘」页（设置不是一个独立目的地，IA §1）
+            MenuCommand.SETTINGS -> openAppSettings(MainActivity.TAB_SETTINGS)
+            MenuCommand.ABOUT -> openAppSettings(MainActivity.TAB_ME)
+        }
+    }
+
+    /**
+     * 切换键盘：先试「下一个输入法」。
+     *
+     * `InputMethodManager.switchToNextInputMethod` 要的是窗口 token，输入法里拿不到，
+     * 用 [InputMethodService.switchToNextInputMethod] 这个自带 token 的入口；
+     * 系统只装了一个输入法时它返回 false，那就弹选择器（至少让用户看见发生了什么）。
+     */
+    /** 弹系统输入法选择器（与键盘选择面板底栏「系统输入法」语义一致） */
+    private fun switchToNextIme() {
+        runCatching {
+            val imm = getSystemService(Context.INPUT_METHOD_SERVICE) as? android.view.inputmethod.InputMethodManager
+            if (imm != null) {
+                imm.showInputMethodPicker()
+            } else {
+                switchToNextInputMethod(false)
+            }
+        }.onFailure { Timber.w(it, "switch ime failed") }
+    }
+
+    private fun hasVoicePlugin(): Boolean = runCatching { pluginRegistry.asrPlugin() != null }.getOrDefault(false)
+
+    /**
+     * 顶栏「编辑」：打开 / 收起文字编辑面板。
+     *
+     * 与其它面板互斥：打开它时先把符号 / 表情 / 宫格菜单收掉，避免两层叠着。
+     */
+    private fun toggleTextEdit() {
+        val editor = textEditPanel ?: return
+        if (editor.isOpen()) {
+            closeTextEdit()
+            return
+        }
+        closePanel()
+        closeAiPanel()
+        commandMenu?.close()
+        closeKeyboardSelect()
+        editor.selecting = false
+        selectionAnchor = -1
+        selectionFocus = -1
+        editor.open()
+        layers.push(layer(LAYER_EDIT) { closeTextEdit() })
+    }
+
+    /**
+     * 收起文字编辑面板：**收面板与移层必须成对**。
+     *
+     * 面板自己的返回钮、顶栏再点一次「编辑」都走这里；只 GONE 不移层会让 LAYER_EDIT
+     * 留在栈顶，下一次物理返回先被空层吃掉（主人报的「返回要按两次」）。
+     */
+    private fun closeTextEdit() {
+        closeAiPanel()
+        textEditPanel?.close()
+        selectionAnchor = -1
+        selectionFocus = -1
+        layers.remove(LAYER_EDIT)
+    }
+
+    /**
+     * 文字编辑面板的动作。
+     *
+     * 光标移动 / 扩选走 `sendKeyEvent(DPAD + 可选 SHIFT)`——这是编辑器自己实现的一套，
+     * 各 App 的 EditText 都支持；全选 / 复制 / 剪切 / 粘贴走 `performContextMenuAction`，
+     * 由编辑器提供（不支持时静默无效，不会崩）。
+     */
+    /**
+     * 选择模式下按字扩选：读编辑器当前 selection，把**活动端**挪 [delta] 个字。
+     *
+     * 单独维护 [selectionAnchor] / [selectionFocus]，确保向左扩选（delta = -1）时
+     * 锚点固定在起点、活动端持续向左推进，不会在第二次左移时反向折叠回光标。
+     */
+    private fun extendSelection(delta: Int) {
+        val ic = currentInputConnection ?: return
+        val extracted = runCatching { ic.getExtractedText(ExtractedTextRequest(), 0) }.getOrNull() ?: return
+        val text = extracted.text ?: return
+        val start = extracted.selectionStart.coerceIn(0, text.length)
+        val end = extracted.selectionEnd.coerceIn(0, text.length)
+        val selMin = minOf(start, end)
+        val selMax = maxOf(start, end)
+        val synced =
+            selectionAnchor >= 0 &&
+                selectionFocus >= 0 &&
+                minOf(selectionAnchor, selectionFocus) == selMin &&
+                maxOf(selectionAnchor, selectionFocus) == selMax
+        if (!synced) {
+            selectionAnchor = start
+            selectionFocus = end
+        }
+        val target = (selectionFocus + delta).coerceIn(0, text.length)
+        selectionFocus = target
+        runCatching {
+            ic.setSelection(minOf(selectionAnchor, target), maxOf(selectionAnchor, target))
+        }.onFailure { Timber.w(it, "extendSelection failed") }
+    }
+
+    /** 兜底：Ctrl+字母（全选/复制/剪切/粘贴），给不认 contextMenuAction 的编辑器 */
+    private fun sendCtrlKey(code: Int) {
+        val ic = currentInputConnection ?: return
+        val meta = KeyEvent.META_CTRL_ON or KeyEvent.META_CTRL_LEFT_ON
+        ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_DOWN, code, 0, meta))
+        ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_UP, code, 0, meta))
+    }
+
+    private fun onEditAction(action: EditAction) {
+        val ic = currentInputConnection ?: return
+        when (action) {
+            EditAction.LEFT, EditAction.RIGHT, EditAction.UP, EditAction.DOWN -> {
+                val selecting = textEditPanel?.selecting == true
+                if (selecting && (action == EditAction.LEFT || action == EditAction.RIGHT)) {
+                    // 选择模式：直接改 selection，不指望编辑器认合成出来的 SHIFT+DPAD
+                    // （以前那条路径在多数 EditText 上被忽略，所以「选择」看起来没反应）
+                    extendSelection(if (action == EditAction.LEFT) -1 else 1)
+                } else {
+                    val code =
+                        when (action) {
+                            EditAction.LEFT -> KeyEvent.KEYCODE_DPAD_LEFT
+                            EditAction.RIGHT -> KeyEvent.KEYCODE_DPAD_RIGHT
+                            EditAction.UP -> KeyEvent.KEYCODE_DPAD_UP
+                            else -> KeyEvent.KEYCODE_DPAD_DOWN
+                        }
+                    val meta = if (selecting) KeyEvent.META_SHIFT_ON else 0
+                    ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_DOWN, code, 0, meta))
+                    ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_UP, code, 0, meta))
+                }
+            }
+
+            EditAction.TOGGLE_SELECT ->
+                textEditPanel?.let {
+                    it.selecting = !it.selecting
+                    selectionAnchor = -1
+                    selectionFocus = -1
+                }
+
+            EditAction.SELECT_ALL -> {
+                if (!ic.performContextMenuAction(android.R.id.selectAll)) {
+                    sendCtrlKey(KeyEvent.KEYCODE_A)
+                }
+            }
+
+            EditAction.CLEAR_ALL -> clearEditor()
+
+            EditAction.POLISH -> openAiPanel()
+
+            EditAction.COPY -> {
+                if (!ic.performContextMenuAction(android.R.id.copy)) sendCtrlKey(KeyEvent.KEYCODE_C)
+            }
+
+            EditAction.CUT -> {
+                if (!ic.performContextMenuAction(android.R.id.cut)) sendCtrlKey(KeyEvent.KEYCODE_X)
+            }
+
+            EditAction.PASTE -> {
+                if (!ic.performContextMenuAction(android.R.id.paste)) sendCtrlKey(KeyEvent.KEYCODE_V)
+            }
+
+            EditAction.DELETE -> {
+                ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_DEL))
+                ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_UP, KeyEvent.KEYCODE_DEL))
+            }
+
+            EditAction.LINE_START -> {
+                val meta = if (textEditPanel?.selecting == true) KeyEvent.META_SHIFT_ON else 0
+                ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MOVE_HOME, 0, meta))
+                ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_UP, KeyEvent.KEYCODE_MOVE_HOME, 0, meta))
+            }
+
+            EditAction.LINE_END -> {
+                val meta = if (textEditPanel?.selecting == true) KeyEvent.META_SHIFT_ON else 0
+                ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MOVE_END, 0, meta))
+                ic.sendKeyEvent(KeyEvent(0L, 0L, KeyEvent.ACTION_UP, KeyEvent.KEYCODE_MOVE_END, 0, meta))
+            }
+
+            EditAction.UNDO -> {
+                if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M || !ic.performContextMenuAction(android.R.id.undo)) {
+                    sendCtrlKey(KeyEvent.KEYCODE_Z)
+                }
+            }
+
+            EditAction.REDO -> {
+                if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M || !ic.performContextMenuAction(android.R.id.redo)) {
+                    sendCtrlKey(KeyEvent.KEYCODE_Y)
+                }
+            }
+        }
+    }
+
+    /**
+     * 语音入口（工具栏圆钮 / 宫格菜单）：常驻可见，点一下打开同一块语音浮层。
+     *
+     * 能不能录由 [startVoiceCapture] 判——密码框、没开在线识别、没填接口、没授权，
+     * 各自弹一句具体的话。这里不再自己判一遍，免得两处判据走岔。
+     */
+    private fun onVoice() {
+        val view = keyboardView
+        if (view == null) {
+            toast("键盘还没准备好，再试一次")
+            return
+        }
+        view.beginVoice()
+    }
+
+    /**
+     * 开始录音。键盘在画出浮层之前问这一句，false 就一个像素都不画。
+     *
+     * 判据全部收在这里：敏感框 → 开关 → 接口三格 → 麦克风权限 → 设备占线。
+     * 每条都说清「为什么不行、去哪儿改」，不叠通用的一句「语音不可用」。
+     */
+    private fun startVoiceCapture(): Boolean {
+        voiceStartError = null
+        if (inputProfile.sensitive) {
+            // 密码框不开口：这一段话会被送到外面，敏感输入一个字节都不该流出去
+            keyboardView?.showVoiceError("密码框不启用语音")
+            return false
+        }
+        if (voiceRecorder != null || voiceBusy) {
+            keyboardView?.showVoiceError("正在识别，请稍候")
+            return false
+        }
+        if (!settings.asrOnline) {
+            keyboardView?.showVoiceError("在线语音未开启：设置 → 语音")
+            return false
+        }
+        val config = AsrConfig(settings.asrEffectiveBaseUrl, settings.asrEffectiveApiKey, settings.asrModel)
+        if (!config.ready) {
+            keyboardView?.showVoiceError("先到 设置 → 语音 填 ASR 地址和模型名")
+            return false
+        }
+        val granted =
+            ContextCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) ==
+                PackageManager.PERMISSION_GRANTED
+        if (!granted) {
+            keyboardView?.showVoiceError("请到 万文 App → 配置 → 语音 授权麦克风")
+            return false
+        }
+        voiceStartError = null
+        // 真实 RMS 只给界面画波形：每 100ms 一次，UI 线程合并；不写文件、不参与识别
+        val recorder =
+            PcmRecorder(this) { level ->
+                uiHandler.post { keyboardView?.setVoiceLevel(level) }
+            }
+        val session = inputSession
+        voiceRecorder = recorder
+        voiceSession = session
+        // 起录的硬件调用放 IO：通过校验后立刻返回 true，语音浮层先弹出；
+        // 若起录期间用户已取消/切框，后台看到代次或 recorder 身份变了就丢弃。
+        voiceStartJob =
+            scope.launch(Dispatchers.IO) {
+                val result = recorder.start()
+                if (result !is PcmStartResult.Ok) {
+                    val reason = result.failureMessage ?: "麦克风打开失败"
+                    withContext(Dispatchers.Main.immediate) {
+                        if (voiceRecorder === recorder) {
+                            voiceRecorder = null
+                            voiceStartError = reason
+                            keyboardView?.showVoiceError(reason)
+                        }
+                    }
+                    return@launch
+                }
+                if (voiceSession != session || voiceRecorder !== recorder) {
+                    recorder.cancel()
+                }
+            }
+        return true
+    }
+
+    /**
+     * 结束录音：取消（上滑）的不发请求；正常结束把这段 WAV 交给识别接口，结果直接上屏。
+     *
+     * 网络在后台线程跑（[AsrClient] 全是阻塞调用），回来再切主线程 `commitText`。
+     * 出错只说 HTTP 状态与对方正文的前 200 字，**密钥与音频绝不进提示、也不进日志**。
+     */
+    private fun finishVoiceCapture(cancelled: Boolean) {
+        val recorder = voiceRecorder ?: run {
+            // 浮层已经切到「正在识别」，但没有录音可收：起录失败过就保留原错误，
+            // 绝不再用笼统的「录音没准备好」把真实原因覆盖掉（V3）。
+            if (!cancelled) {
+                val preserved = voiceStartError
+                keyboardView?.showVoiceError(preserved ?: "录音没准备好", createIfMissing = false)
+            }
+            return
+        }
+        val startJob = voiceStartJob
+        voiceStartJob = null
+        if (cancelled) {
+            voiceRecorder = null
+            scope.launch(Dispatchers.IO) {
+                startJob?.join()
+                recorder.cancel()
+                Timber.d("voice cancelled")
+            }
+            return
+        }
+        val config = AsrConfig(settings.asrEffectiveBaseUrl, settings.asrEffectiveApiKey, settings.asrModel)
+        val session = voiceSession
+        val startedAt = SystemClock.uptimeMillis()
+        voiceBusy = true
+        voiceJob?.cancel()
+        voiceJob =
+            scope.launch(Dispatchers.IO) {
+                try {
+                    // start 在 IO 上跑，等它落地再 stop；stop/WAV 组装都在后台，主线程已返回给动画
+                    startJob?.join()
+                    val wav = recorder.stop()
+                    if (wav != null) {
+                        withContext(Dispatchers.Main.immediate) {
+                            if (voiceRecorder === recorder) voiceRecorder = null
+                        }
+                    }
+                    if (wav == null) {
+                        withContext(Dispatchers.Main.immediate) {
+                            val owned = voiceRecorder === recorder
+                            if (owned) voiceRecorder = null
+                            if (owned && session == voiceSession) {
+                                voiceBusy = false
+                                keyboardView?.showVoiceError("太短，没听清", createIfMissing = false)
+                            }
+                        }
+                        return@launch
+                    }
+                    // 长语音：20 秒一段、串行上传、拼接去重。单段失败不会丢掉整段话；
+                    // 第一段就失败才当整体失败（没有可上屏的内容）。
+                    val result =
+                        ChunkedTranscriber(maxSegmentMs = 20_000, overlapMs = 0, maxRetries = 2)
+                            .transcribeStreaming(
+                                wav,
+                                transcribe = { segment, onDelta ->
+                                    AsrClient.transcribeStreaming(config, segment, onDelta)
+                                },
+                                onProgress = { partial, completed, total ->
+                                    // 先让用户看到字；不提交、不动组合，最终仍以 result.text 为准
+                                    uiHandler.post {
+                                        if (session == voiceSession && voiceBusy) {
+                                            keyboardView?.showVoicePartial(partial, completed, total)
+                                        }
+                                    }
+                                },
+                            )
+                    postVoiceOutcome(session, startedAt) {
+                        if (voiceRecorder === recorder) voiceRecorder = null
+                        val text = result.text.trim()
+                        if (text.isNotEmpty()) {
+                            commitText(text)
+                            if (inputProfile.stats) localStats.onVoiceText(text)
+                            if (result.failedIndex == null) {
+                                keyboardView?.showVoiceSuccess()
+                            } else {
+                                keyboardView?.showVoiceError(
+                                    "已输入 ${text.length} 字，第 ${result.failedIndex + 1}/${result.segmentCount} 段没认出来",
+                                    createIfMissing = false,
+                                )
+                            }
+                        } else {
+                            keyboardView?.showVoiceError("没听清，再说一遍", createIfMissing = false)
+                        }
+                    }
+                } catch (e: kotlinx.coroutines.CancellationException) {
+                    throw e
+                } catch (e: Exception) {
+                    Timber.w(e, "asr failed")
+                    val reason = AsrErrorText.describe(e)
+                    postVoiceOutcome(session, startedAt) {
+                        if (voiceRecorder === recorder) voiceRecorder = null
+                        keyboardView?.showVoiceError(reason, createIfMissing = false)
+                    }
+                }
+            }
+    }
+
+    /**
+     * 结果回主线程，但**至少让「正在识别」停 [WanwenSpec.VOICE_MIN_PROCESSING_MS]**：
+     * 网络秒回或秒失败时，卡片不能闪一下就没；用户要看到「它在识别」。
+     */
+    private fun postVoiceOutcome(
+        session: Int,
+        startedAt: Long,
+        block: () -> Unit,
+    ) {
+        val wait = (WanwenSpec.VOICE_MIN_PROCESSING_MS - (SystemClock.uptimeMillis() - startedAt)).coerceAtLeast(0L)
+        uiHandler.postDelayed({
+            if (session != inputSession) {
+                Timber.d("asr result dropped: session %d != %d", session, inputSession)
+                if (session == voiceSession) {
+                    voiceRecorder = null
+                    voiceBusy = false
+                    keyboardView?.dismissVoice()
+                }
+                return@postDelayed
+            }
+            voiceBusy = false
+            block()
+        }, wait)
+    }
+
+    /** 收键盘 / 服务销毁时把录音器与在途识别一起收掉：避免麦克风泄漏或切框后语音被误锁死 */
+    private fun cancelVoiceCapture() {
+        voiceJob?.cancel()
+        voiceJob = null
+        voiceBusy = false
+        val startJob = voiceStartJob
+        voiceStartJob = null
+        val recorder = voiceRecorder ?: return
+        voiceRecorder = null
+        // 不阻塞主线程：切框/收键盘时后台等起录落地后再 cancel
+        scope.launch(Dispatchers.IO) {
+            startJob?.join()
+            recorder.cancel()
+            Timber.d("voice recorder dropped with input view")
+        }
+    }
+
+    // ---- 剪贴板提示（C-方案） ----
+    //
+    // 只做三件事：输入视图出现时读一次、输入视图活着时监听一次变化、候选槽空闲时显示一次。
+    // 密码框 / 敏感框一次都不读；日志只记 len 与 hash，不记原文；落盘只有哈希。
+
+    /** alpha76：弹键盘时异步拉一次跨设备剪贴板（1.5s 超时，断网静默放弃） */
+    private fun pullClipboardFromSync() {
+        if (!settings.syncClipboard || settings.syncPassphrase.isEmpty()) return
+        val account = com.osfans.trime.wanwen.account.AccountStore(this)
+        if (!account.isLoggedIn && settings.webdavUrl.isBlank()) return
+        scope.launch(Dispatchers.IO) {
+            val text = runCatching { ClipboardSyncClient.pull(settings, account) }.getOrNull() ?: return@launch
+            uiHandler.post {
+                if (!inputViewLive || inputProfile.sensitive) return@post
+                val now = System.currentTimeMillis()
+                val current =
+                    runCatching { currentInputConnection?.getTextBeforeCursor(200, 0)?.toString() }.getOrNull()
+                val suggestion =
+                    clipboardPolicy.evaluate(
+                        text = text,
+                        sensitive = false,
+                        passwordField = inputProfile.sensitive,
+                        currentInput = current,
+                        clipTimestampMs = now,
+                        nowMs = now,
+                    ) ?: return@post
+                if (slotBusyForClipboard()) {
+                    clipboardPending = suggestion
+                    clipboardPendingAt = SystemClock.uptimeMillis()
+                } else {
+                    showClipboardSuggestion(suggestion)
+                }
+            }
+        }
+    }
+
+    /** 开始监听剪贴板；每个输入视图会话一次 */
+    private fun startClipboardWatch() {
+        stopClipboardWatch()
+        clipboardReadThisSession = false
+        clearClipboardSuggestion()
+        val manager = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager ?: return
+        val listener =
+            ClipboardManager.OnPrimaryClipChangedListener {
+                // 通知栏点「复制验证码」时焦点可能短暂还在通知栏，200ms 读空则 850ms 补读一次
+                uiHandler.postDelayed(
+                    {
+                        if (!readClipboardOnce(repeat = true)) {
+                            uiHandler.postDelayed({ readClipboardOnce(repeat = true) }, 650L)
+                        }
+                    },
+                    200L,
+                )
+            }
+        runCatching { manager.addPrimaryClipChangedListener(listener) }
+        clipboardListener = listener
+        // Android 10+ 刚获焦时首次读取可能拿不到权限（返回 false）：220ms 自动补读一次，
+        // 避免同 App 换框不走 onWindowShown 时漏弹剪贴板/验证码提示。
+        if (!readClipboardOnce(repeat = false)) {
+            uiHandler.postDelayed({ readClipboardOnce(repeat = true) }, 220L)
+        }
+    }
+
+    /** 停止监听；收键盘 / 换框 / 销毁都要调，否则会跨会话读剪贴板 */
+    private fun stopClipboardWatch() {
+        val listener = clipboardListener ?: return
+        clipboardListener = null
+        val manager = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager ?: return
+        runCatching { manager.removePrimaryClipChangedListener(listener) }
+    }
+
+    /**
+     * 读一次剪贴板。返回 true 表示成功拿到了非空剪贴板（无论是否需要展示）；
+     * 返回 false 表示当前窗口可能尚未恢复剪贴板读权限（可由调用方延迟补读一次）。
+     */
+    private fun readClipboardOnce(repeat: Boolean): Boolean {
+        if (!inputViewLive) return true
+        if (inputProfile.sensitive) return true
+        if (!repeat) {
+            if (clipboardReadThisSession) return true
+            clipboardReadThisSession = true
+        }
+        val manager = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager ?: return true
+        val description = runCatching { manager.primaryClipDescription }.getOrNull()
+        val markedSensitive = description?.extras?.getBoolean(ClipDescription.EXTRA_IS_SENSITIVE, false) == true
+        if (markedSensitive) return true
+        val clip = runCatching { manager.primaryClip }.getOrNull() ?: return false
+        val clipDescription = clip.description
+        val sensitive =
+            clipDescription?.extras?.getBoolean(ClipDescription.EXTRA_IS_SENSITIVE, false) == true
+        if (sensitive) return true
+        val text =
+            runCatching {
+                if (clip.itemCount <= 0) null else clip.getItemAt(0).coerceToText(this)?.toString()
+            }.getOrNull()
+        // 唯一一次剪贴板读取：服务读到的非敏感文本分发给面板写历史（面板不再自己监听）
+        if (!text.isNullOrBlank() && settings.clipboardHistoryEnabled && !inputProfile.sensitive) {
+            panelView?.recordClipboardText(text)
+        }
+        // alpha76：键盘打开期间非敏感新复制异步推一次 E2EE 剪贴板同步（关键盘即停）
+        if (!text.isNullOrBlank() && settings.syncClipboard && !sensitive && !inputProfile.sensitive) {
+            val account = com.osfans.trime.wanwen.account.AccountStore(this)
+            scope.launch(Dispatchers.IO) {
+                runCatching { ClipboardSyncClient.push(settings, account, text, false, inputProfile.sensitive) }
+            }
+        }
+        val clipTimestamp =
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) clipDescription?.timestamp else null
+        val current =
+            runCatching { currentInputConnection?.getTextBeforeCursor(200, 0)?.toString() }.getOrNull()
+        val suggestion =
+            clipboardPolicy.evaluate(
+                text = text,
+                sensitive = sensitive,
+                passwordField = inputProfile.sensitive,
+                currentInput = current,
+                clipTimestampMs = clipTimestamp,
+            )
+        if (suggestion == null) return true
+        // 正在打字组合或部署词库时不抢候选槽，先存 pending；空闲联想不挡新复制的剪贴板/验证码
+        if (slotBusyForClipboard()) {
+            clipboardPending = suggestion
+            clipboardPendingAt = SystemClock.uptimeMillis()
+            Timber.d("clip pending hash=%d len=%d", suggestion.hash, suggestion.charCount)
+            return true
+        }
+        showClipboardSuggestion(suggestion)
+        return true
+    }
+
+    /** 正在组合 / 有引擎候选 / 部署中：不允许剪贴板提示打断 */
+    private fun slotBusyForClipboard(): Boolean =
+        composingText.isNotEmpty() ||
+            echoBuffer.isNotEmpty() ||
+            candidates.isNotEmpty() ||
+            quickUtility != null ||
+            deployProgressShown
+
+    /**
+     * 候选槽现在是不是该显示候选栏（剪贴板提示激活且非组合态时，剪贴板优先于空闲联想）。
+     *
+     * - 有新鲜 [clipboardPending] 时，空闲联想不得阻塞 [updateSlot] 释放 pending；
+     * - 撤销条激活时豁免空闲联想，避免异步刷新瞬间把「已粘贴 · 撤销」盖掉。
+     */
+    private fun slotBusy(): Boolean {
+        if (slotBusyForClipboard()) return true
+        if (quickUtility != null) return true
+        return SlotPolicy.localPredictionBlocks(
+            hasLocalPredictions = localPredictions.isNotEmpty(),
+            clipboardSuggestionShowing = clipboardSuggestion != null,
+            pendingFresh = clipboardPending != null && pendingFresh(),
+            undoActive = suggestionStrip?.isActive == true,
+        )
+    }
+
+    /** 待显示的还值不值得等：过了 [WanwenSpec.CLIPBOARD_PENDING_TTL_MS] 就当没出现过 */
+    private fun pendingFresh(): Boolean {
+        val pending = clipboardPending ?: return false
+        val age = SystemClock.uptimeMillis() - clipboardPendingAt
+        if (age in 0 until WanwenSpec.CLIPBOARD_PENDING_TTL_MS) return true
+        clipboardPending = null
+        clipboardPendingAt = 0L
+        Timber.d("clip pending expired hash=%d", pending.hash)
+        return false
+    }
+
+    private fun showClipboardSuggestion(suggestion: ClipboardSuggestion) {
+        // 同一道门放在真正显示处，防止别的调用点绕过 readClipboardOnce
+        if (slotBusyForClipboard()) {
+            clipboardPending = suggestion
+            clipboardPendingAt = SystemClock.uptimeMillis()
+            return
+        }
+        clipboardPending = null
+        clipboardPendingAt = 0L
+        clipboardSuggestion = suggestion
+        suggestionStrip?.showClipboard(suggestion.text, suggestion.preview, suggestion.label)
+        slotBar?.showSuggestion(true)
+        updateSlot()
+        rootView?.let { applySizes(it) }
+        // 显示本身**不记「已提示」**：主人要的是「键盘打开期间、未在候选时也可以显示」，
+        // 以前一显示就写死哈希，同一条内容（刚复制的地址 / 验证码）8 秒后消失就再也回不来。
+        // 只有粘贴、点叉才记（见 onClipboardPaste / onClipboardDismiss）；落盘只存哈希，不存原文。
+        scheduleClipboardDismiss(WanwenSpec.CLIPBOARD_HINT_HOLD_MS)
+        Timber.d("clip show hash=%d len=%d", suggestion.hash, suggestion.charCount)
+    }
+
+    /**
+     * 收起正在显示的提示条（打字 / 候选让位 / 超时）。
+     *
+     * **只收显示中的那一条，不动 [clipboardPending]**：候选占用不是「用户处理掉了」，
+     * 等槽空出来还得再露（验证码场景）。
+     */
+    private fun hideClipboardSuggestion() {
+        clipboardDismissToken++
+        val had = clipboardSuggestion != null || deleteSwipeUndoText != null || suggestionStrip?.isActive == true
+        clipboardSuggestion = null
+        deleteSwipeUndoText = null
+        suggestionStrip?.hide()
+        slotBar?.showSuggestion(false)
+        if (!had) return
+        // 提示消失后槽位换成工具栏 / 候选：updateSlot 判内容，再把根高对齐
+        updateSlot()
+        rootView?.let { applySizes(it) }
+    }
+
+    /** 会话结束 / 换输入框：显示中的和待显示的一起清掉 */
+    private fun clearClipboardSuggestion() {
+        clipboardPending = null
+        clipboardPendingAt = 0L
+        hideClipboardSuggestion()
+    }
+
+    private fun scheduleClipboardDismiss(delayMs: Long) {
+        val token = ++clipboardDismissToken
+        uiHandler.postDelayed(
+            {
+                if (token == clipboardDismissToken) hideClipboardSuggestion()
+            },
+            delayMs,
+        )
+    }
+
+    private fun onClipboardPaste() {
+        val restore = deleteSwipeUndoText
+        if (restore != null && clipboardSuggestion == null) {
+            deleteSwipeUndoText = null
+            hideClipboardSuggestion()
+            commitText(restore)
+            return
+        }
+        val suggestion = clipboardSuggestion ?: return
+        val text = suggestion.text
+        clipboardUndoText = text
+        clipboardUndoChars = text.length
+        // 先记已提示再上屏：commitText 会触发 syncCandidatesToUi，不能让它把条又画回来
+        clipboardPolicy.markSeen(suggestion)
+        settings.clipboardPromptedHash = suggestion.hash
+        clipboardPending = null
+        clipboardPendingAt = 0L
+        hideClipboardSuggestion()
+        commitText(text)
+        // 撤销条占槽：清掉刚算出的空闲联想，并让 slotBusy 豁免撤销态
+        localPredictions = emptyList()
+        suggestionStrip?.showUndo(text.length)
+        slotBar?.showSuggestion(true)
+        updateSlot()
+        scheduleClipboardDismiss(WanwenSpec.CLIPBOARD_UNDO_HOLD_MS)
+        Timber.d("clip paste len=%d", text.length)
+    }
+
+    private fun onClipboardDismiss() {
+        clipboardSuggestion?.let {
+            clipboardPolicy.markSeen(it)
+            settings.clipboardPromptedHash = it.hash
+        }
+        // 点叉 = 用户处理掉了：待显示的那条也不许再回来
+        clipboardPending = null
+        clipboardPendingAt = 0L
+        hideClipboardSuggestion()
+    }
+
+    private fun onClipboardUndo() {
+        val text = clipboardUndoText
+        val count = clipboardUndoChars
+        clipboardUndoText = null
+        clipboardUndoChars = 0
+        if (text == null || count <= 0) {
+            hideClipboardSuggestion()
+            return
+        }
+        val ic = currentInputConnection
+        val before = runCatching { ic?.getTextBeforeCursor(count, 0)?.toString() }.getOrNull()
+        if (ic != null && before == text) {
+            runCatching { ic.deleteSurroundingText(count, 0) }
+            Timber.d("clip undo len=%d", count)
+        } else {
+            Timber.d("clip undo skipped: cursor moved")
+        }
+        hideClipboardSuggestion()
+    }
+
+    private fun toast(text: String) {
+        Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
+    }
+
+    /** 设置 / 插件 / 关于入口：打开 App 并落到指定 tab */
+    private fun openAppSettings(tab: Int) {
+        runCatching {
+            startActivity(
+                Intent(this, MainActivity::class.java)
+                    .putExtra(MainActivity.EXTRA_TAB, tab)
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+            )
+        }.onFailure { Timber.w(it, "open settings failed") }
+    }
+
+    private fun hideKeyboard() {
+        // 收起键盘 = 把所有层一起收掉（层栈空了，下次露出就是干净的键盘页）
+        layers.clear()
+        textEditPanel?.close()
+        commandMenu?.close()
+        closeKeyboardSelect()
+        closePanel()
+        dismissCandidates()
+        requestHideSelf(0)
+    }
+
+    // ---- 悬浮键盘（T-179）----
+    //
+    // 与普通键盘不是两套键盘：浮窗里就是同一个 KeyboardView + 同一个 KeyLayout，
+    // 按键回调进来走 [dispatchKey]，上屏仍由 currentInputConnection 完成。
+    // 换掉的只有「窗口」这一层——输入法窗口缩到 1px（保住输入连接），键面浮在 overlay 里。
+
+    /** 设置页调用：真的把窗口加进 WindowManager。没权限 / 系统拒绝都返回 false，不假装成功 */
+    fun showFloatingKeyboard(): Boolean {
+        if (!FloatingKeyboardPermission.canDraw(this)) {
+            Timber.d("floating show refused: no overlay permission")
+            return false
+        }
+        val window =
+            floatingWindow
+                ?: FloatingKeyboardWindow(
+                    context = this,
+                    settings = settings,
+                    onKey = ::dispatchFloatingKey,
+                    onSelectCandidate = ::selectCandidateOnPage,
+                    onPage = ::changePage,
+                    onClose = { hideFloatingKeyboard(byUser = true) },
+                    onVoiceUnavailable = { toast("悬浮键盘暂不支持语音，请用完整键盘") },
+                    onHideIme = { dismissFloatingWindowAndIme() },
+                    onCursorSlide = ::moveCursorBySpaceSlide,
+                    onT9RailPick = ::onT9RailPick,
+                    onLoadMore = ::loadMoreCandidates,
+                ).also { created ->
+                    floatingWindow = created
+                    val baseLayout = keyboardView?.layout
+                    created.layout =
+                        if (baseLayout == null || baseLayout.id == KeyLayout.letters.id) {
+                            lettersLayout(forFloating = true)
+                        } else {
+                            baseLayout
+                        }
+                    created.onDeleteSwipe = ::handleDeleteSwipe
+                    created.onCalibrationUpdated = { state -> maybeSaveCalibration(state) }
+                    created.applyTouchCalibration(loadCalibrationState(calibrationSlot))
+                }
+        val shown = window.show(hasConnection = inputViewLive && currentInputConnection != null)
+        if (!shown) {
+            Timber.w("floating show failed")
+            return false
+        }
+        // 输入法窗口缩到 1px：键盘不再占屏幕下半屏，同一个键盘不会出现两份
+        rootView?.let { applySizes(it) }
+        requestShowSelf(0)
+        Timber.d("floating shown; ime window collapsed")
+        return true
+    }
+
+    /**
+     * F2：悬浮窗关闭按钮（✕）的唯一服务端兜底。
+     *
+     * 先无条件把浮窗从 WindowManager 摘掉并清自动/偏好状态，再收起输入法窗口；
+     * 不再只靠 `requestHideSelf(0)`——无输入会话状态下系统不会回调 `onWindowHidden`，
+     * 旧实现会让浮窗钉死在屏幕上关不掉。
+     */
+    fun dismissFloatingWindowAndIme() {
+        floatingWindow?.hide()
+        floatingByAuto = false
+        floatingUserPreferred = false
+        rootView?.let { applySizes(it) }
+        hideKeyboard()
+    }
+
+    /** 关掉浮窗并把输入法窗口还回正常高度（输入框还focus着时，完整键盘会直接回来） */
+    fun hideFloatingKeyboard(byUser: Boolean = true) {
+        val window = floatingWindow ?: return
+        window.hide()
+        if (byUser) {
+            // 用户主动点「停靠」/键盘选择关闭 = 他要贴底键盘：
+            // 清掉用户悬浮偏好、同时关掉横屏自动，避免下一轮 onStartInputView 又弹回来
+            floatingUserPreferred = false
+            floatingByAuto = false
+            settings.landscapeAutoFloating = false
+        }
+        if (keyboardView?.layout?.id == KeyLayout.letters.id) {
+            val desired = lettersLayout(forFloating = false)
+            if (keyboardView?.layout !== desired) setLayout(desired)
+        }
+        rootView?.let { applySizes(it) }
+        Timber.d("floating hidden byUser=%s userPreferred=%s", byUser, floatingUserPreferred)
+    }
+
+    /**
+     * 输入会话结束（窗口隐藏 / finishInput / finishInputView）：立刻隐藏浮窗本身。
+     *
+     * 不能只把浮窗压成「先点输入框」——退出输入框 / 切桌面后它仍然盖在别人上面。
+     * 用户悬浮偏好与横屏自动设置都保留，下次 onStartInputView 再按策略恢复。
+     */
+    private fun hideFloatingForSessionEnd() {
+        val window = floatingWindow ?: return
+        if (!FloatingLandscapePolicy.shouldHideOnSessionEnd(window.isShowing)) return
+        window.hide()
+        floatingByAuto = false
+        rootView?.let { applySizes(it) }
+        Timber.d("floating hidden: input session ended (userPreferred=%s)", floatingUserPreferred)
+    }
+
+    /**
+     * 横屏自动悬浮 / 竖屏收起 / 恢复用户悬浮偏好（策略见 [FloatingLandscapePolicy]）。
+     *
+     * 递归防护：`showFloatingKeyboard()` 里会 `requestShowSelf(0)`，系统可能再走一次
+     * `onStartInputView` → 又调到这里；用 [applyingFloating] 挡一层，状态本身也幂等。
+     */
+    private fun applyLandscapeFloatingPolicy() {
+        if (applyingFloating) return
+        val landscape = !isPortrait()
+        val permission = FloatingKeyboardPermission.canDraw(this)
+        val showing = isFloatingKeyboardShown()
+        if (FloatingLandscapePolicy.shouldShowOnStart(
+                landscape,
+                permission,
+                settings.landscapeAutoFloating,
+                showing,
+                floatingUserPreferred,
+                inputViewLive,
+            )
+        ) {
+            applyingFloating = true
+            try {
+                val byAuto = !floatingUserPreferred
+                if (showFloatingKeyboard()) floatingByAuto = byAuto
+            } finally {
+                applyingFloating = false
+            }
+            Timber.d(
+                "floating shown on input start (landscape=%s permission=%s userPreferred=%s byAuto=%s)",
+                landscape, permission, floatingUserPreferred, floatingByAuto,
+            )
+            return
+        }
+        if (FloatingLandscapePolicy.shouldHideOnPortrait(landscape, showing, floatingByAuto)) {
+            applyingFloating = true
+            try {
+                hideFloatingKeyboard(byUser = false)
+            } finally {
+                applyingFloating = false
+            }
+            floatingByAuto = false
+            Timber.d("floating auto-hidden (portrait)")
+        }
+    }
+
+    fun isFloatingKeyboardShown(): Boolean = floatingWindow?.isShowing == true
+
+    private fun calibrationLandscape(): Boolean =
+        resources.configuration.orientation == Configuration.ORIENTATION_LANDSCAPE
+
+    private fun calibrationSlotForLayout(layout: KeyLayout): TouchCalibrationSlot =
+        if (layout === KeyLayout.t9) TouchCalibrationSlot.T9 else TouchCalibrationSlot.LETTERS
+
+    private fun loadCalibrationState(slot: TouchCalibrationSlot): ThumbOffsetCalibrator.State? =
+        settings.loadTouchCalibration(calibrationLandscape(), resources.displayMetrics.density, slot)
+
+    private fun maybeSaveCalibration(state: ThumbOffsetCalibrator.State) {
+        val total = state.leftSamples + state.rightSamples
+        if (total % 4 == 0) persistCalibration(state)
+    }
+
+    private fun persistCalibration(state: ThumbOffsetCalibrator.State) {
+        settings.saveTouchCalibration(
+            calibrationLandscape(),
+            resources.displayMetrics.density,
+            state,
+            calibrationSlot,
+        )
+    }
+
+    /** 26 键与九键独立 EMA：换槽前保存旧槽，换槽后恢复（无存档 = 清零）新槽 */
+    private fun switchCalibrationSlotIfNeeded(layout: KeyLayout) {
+        val target = calibrationSlotForLayout(layout)
+        if (target == calibrationSlot) return
+        keyboardView?.calibrationState()?.let { persistCalibration(it) }
+        floatingWindow?.calibrationState()?.let { persistCalibration(it) }
+        calibrationSlot = target
+        val state = loadCalibrationState(target)
+        keyboardView?.applyTouchCalibration(state)
+        floatingWindow?.applyTouchCalibration(state)
+        Timber.d("touch calibration slot switched: %s samples=%s", target, state?.let { it.leftSamples + it.rightSamples })
+    }
+
+    /** 设置页「重置触控校准」入口：同步清零主键盘、浮窗与磁盘持久化中的 EMA 落点偏移 */
+    fun resetTouchCalibration() {
+        settings.clearTouchCalibration()
+        keyboardView?.resetTouchCalibration()
+        floatingWindow?.resetTouchCalibration()
+        Timber.i("touch calibration reset by user")
+    }
+
+    /** 读取主键盘当前的实时 EMA 校准数据（供「边缘触控」设置页查看学习状态） */
+    fun touchCalibrationState(): com.osfans.trime.wanwen.touch.ThumbOffsetCalibrator.State? =
+        keyboardView?.calibrationState()
+
+    private val floatingActive: Boolean get() = floatingWindow?.isShowing == true
+
+    /**
+     * 浮窗里的键：没有输入连接就**不收**，并把浮窗切回「先点输入框」。
+     *
+     * 拒在服务这一层而不是只置灰界面：`currentInputConnection` 是唯一真相，
+     * 界面上看起来能按、按下去没上屏，是最坏的一种失败。
+     */
+    private fun dispatchFloatingKey(key: Key) {
+        val live = inputViewLive && currentInputConnection != null
+        if (!FloatingKeyboardRules.acceptKey(floatingActive, live)) {
+            floatingWindow?.setConnection(false)
+            Timber.d("floating key rejected: hasConnection=%s", live)
+            return
+        }
+        dispatchKey(key)
+    }
+
+    /** 把「这一段输入活不活」同步给浮窗（窗口状态 + 连接状态一起判，缺一不可） */
+    private fun refreshFloatingConnection() {
+        floatingWindow?.setConnection(inputViewLive && currentInputConnection != null)
+    }
+
+    /** 收候选展开层（同时出栈）：所有收起路径都走这里，栈里不会留一层「已关掉的」 */
+    private fun dismissCandidates() {
+        candidateBar?.dismissPopup()
+        layers.remove(LAYER_CANDIDATES)
+    }
+
+    /** 再点同一个入口 = 回键盘 */
+    private fun togglePanel(kind: PanelKind) {
+        if (panelKind == kind) {
+            closePanel()
+        } else {
+            openPanel(kind)
+        }
+    }
+
+    /** 当前该露的面板视图（键盘区那块槽位里的三个之一） */
+    private fun panelViewFor(kind: PanelKind): View? =
+        when (kind) {
+            PanelKind.SYMBOL -> symbolPanel
+            PanelKind.EMOJI -> emojiPanel
+            PanelKind.CLIPBOARD, PanelKind.PHRASE -> panelView
+            PanelKind.NONE -> null
+        }
+
+    /** 三个面板视图（收起时一起复位） */
+    private fun allPanels(): List<View> = listOfNotNull(panelView, symbolPanel, emojiPanel)
+
+    /**
+     * 键盘区让位给面板：面板顶到同一块高度。
+     *
+     * 面板铺满 stage（含顶部槽位）——它们自己的标题栏给左上返回与「收起键盘」，
+     * 全输入法每个面板只有一个返回落点，不会出现两个返回钮。
+     * 切换 0ms：不做 y / alpha 位移（面板在手指下，动一下就是「不跟手」）。
+     */
+    private fun openPanel(kind: PanelKind) {
+        if (kind == PanelKind.EMOJI && !settings.emojiPanelEnabled) {
+            toast("表情面板已关闭")
+            return
+        }
+        closeAiPanel()
+        textEditPanel?.close()
+        bubbleView?.hide()
+        dismissCandidates()
+        keyboardView?.visibility = View.GONE
+        val target = panelViewFor(kind)
+        // 先复位再露出来：上一次收起可能还在动画里，不能带着半透明进来
+        for (view in allPanels()) {
+            view.animate().cancel()
+            view.alpha = 1f
+            view.translationY = 0f
+            if (view !== target) view.visibility = View.GONE
+        }
+        if (target === panelView) {
+            when (kind) {
+                PanelKind.CLIPBOARD -> {
+                    panelView?.openClipTab(0)
+                    panelView?.refresh()
+                }
+
+                PanelKind.PHRASE -> {
+                    panelView?.openClipTab(1)
+                    panelView?.refresh()
+                }
+
+                else -> Unit
+            }
+        }
+        target?.visibility = View.VISIBLE
+        // 先认下面板已开再露出来：搜索框可能在 VISIBLE 那一刻就拿到焦点
+        panelKind = kind
+        // 表情面板：「最近」为空时落到「笑脸」，不再给用户一屏空白
+        if (kind == PanelKind.EMOJI) emojiPanel?.onShown()
+        rootView?.let { applySizes(it) }
+        // 键盘/面板切换 0ms：面板铺开后立即定格，不做 y/alpha 位移（避免手指下跳与「先矮后高」）
+        target?.alpha = 1f
+        target?.translationY = 0f
+        layers.push(layer(LAYER_PANEL) { closePanel() })
+        Timber.d("panel open: ${kind.name} depth=${layers.depth}")
+        rootView?.post { logGeometry("panel open:${kind.name}") }
+    }
+
+    /**
+     * 收起面板：键盘立刻回来（面板是「盖」在键盘上的），直接切换避免高度/内容错位。
+     */
+    private fun closePanel() {
+        layers.remove(LAYER_PANEL)
+        if (panelKind == PanelKind.NONE) {
+            for (view in allPanels()) {
+                view.animate().cancel()
+                view.visibility = View.GONE
+                view.alpha = 1f
+                view.translationY = 0f
+            }
+            return
+        }
+        val closing = panelKind
+        val target = panelViewFor(closing)
+        panelView?.exitSearchMode()
+        panelSearchMode = false
+        Timber.d("panel close: ${closing.name}")
+        keyboardView?.visibility = View.VISIBLE
+        slotBar?.visibility = View.VISIBLE
+        panelKind = PanelKind.NONE
+        updateSlot()
+        // 收起同样 0ms：先回键盘高度再让面板消失，避免窗口/内容在动画期间错位
+        if (target != null) target.visibility = View.GONE
+        for (view in allPanels()) {
+            view.animate().cancel()
+            view.alpha = 1f
+            view.translationY = 0f
+            if (view !== target) view.visibility = View.GONE
+        }
+        val root = rootView
+        root?.let { applySizes(it) }
+        root?.post { logGeometry("panel close") }
+    }
+
+    /**
+     * 点完就收面板时延后一点：手指还按在面板上，键盘立刻露出来会让抬手那一下
+     * 落到键盘上（实测会多打出一个字母）。120ms 等这次触摸序列走完，用户看不出延迟。
+     */
+    private fun hideAfterTap() {
+        panelView?.postDelayed({ closePanel() }, WanwenSpec.PANEL_CLOSE_DELAY_MS)
+    }
+
+    /**
+     * 面板里点一个格子 / 「插入」。
+     *
+     * 符号与表情连点居多，插完留在面板里；剪贴板插一条后收起面板，
+     * 让用户直接看见上屏结果、接着打字（[collapse] = true）。
+     */
+    private fun insertFromPanel(
+        text: String,
+        collapse: Boolean,
+    ) {
+        if (inputProfile.logText) {
+            Timber.d("panel insert: '$text' collapse=$collapse")
+        } else {
+            Timber.d("panel insert: len=${text.length} collapse=$collapse")
+        }
+        if (text.isEmpty()) return
+        if (SmartSymbolPair.isPairedToken(text)) {
+            commitSymbol(text)
+        } else {
+            commitText(text)
+        }
+        if (collapse) hideAfterTap()
+    }
+
+    /** 中文 ⇄ 英文：状态在 IME 存活期保持 */
+    private fun toggleAscii() {
+        val next = AsciiModePolicy.userToggle(AsciiModePolicy.State(ascii = asciiMode, oneShot = asciiOneShot))
+        setAsciiMode(next.ascii, oneShot = next.oneShot)
+    }
+
+    private fun setAsciiMode(
+        value: Boolean,
+        oneShot: Boolean,
+    ) {
+        // 中文全键忘切英文时，点「中/英」保留刚敲的纯英文字母串，无缝转入英文输入态
+        val pendingEnglish =
+            if (!asciiMode && value && !isT9Active()) {
+                val raw = echoBuffer.toString().ifEmpty { composingText }.trim()
+                if (raw.isNotEmpty() && raw.all { it in 'a'..'z' || it in 'A'..'Z' || it == '\'' }) {
+                    raw
+                } else {
+                    ""
+                }
+            } else {
+                ""
+            }
+        asciiMode = value
+        asciiOneShot = oneShot && value
+        shiftState = ShiftState.OFF
+        // 中英切换是「上一次点 ⇧」的断点：不清零的话，中文态刚点过 ⇧，切到英文第一次点 ⇧
+        // 就会被算成双击、直接锁定（主人说的「大小写切换卡住」有一半是这个）
+        lastShiftTapMs = 0L
+        if (composingShown) {
+            if (pendingEnglish.isEmpty()) {
+                currentInputConnection?.finishComposingText()
+            } else {
+                currentInputConnection?.setComposingText("", 1)
+            }
+            composingShown = false
+        }
+        discardPendingKeys()
+        scope.launch(engineThread) { rime.runOnReady { clearComposition() } }
+        composingText = ""
+        echoBuffer.setLength(0)
+        resetSpatialHints()
+        candidates = emptyList()
+        candidateStreamGeneration++
+        candidateLoadMoreInFlight = false
+        highlighted = 0
+        hasPrevPage = false
+        hasNextPage = false
+        englishWord.setLength(0)
+        englishComposing.setLength(0)
+        spacePeriodGuard.clear()
+        englishAutoSpacePending = false
+        // 英文态按当前词前缀算偏置；中文态回来再按新组合串重算
+        syncTouchBias("")
+        // 中英切换 = 样本口径换了：待提交样本作废；已学偏移留着，切回来不用重新学
+        keyboardView?.clearTouchPending()
+        floatingWindow?.clearTouchPending()
+        // 英文态没有中文下一词可言：本地预测与词对链一起清掉
+        predictionChain.clear()
+        commitUndoGuard.clear()
+        localPredictions = emptyList()
+        engineCandidatesStale = false
+        candidateBar?.setPreedit(null)
+        floatingWindow?.setPreedit(null)
+        if (pendingEnglish.isNotEmpty()) {
+            if (inputProfile.allowEnglishComposing) {
+                englishComposing.append(pendingEnglish)
+                currentInputConnection?.setComposingText(pendingEnglish, 1)
+                composingShown = true
+                EnglishSuggester.ensureLoaded(applicationContext)
+            } else {
+                commitText(pendingEnglish)
+            }
+        }
+        syncCandidatesToUi()
+        applyShiftVisual()
+        keyboardView?.asciiMode = value
+        floatingWindow?.asciiMode = value
+        resetT9State()
+        if (!inputProfile.numeric) {
+            val desired = if (value || !settings.nineKey) lettersLayout() else KeyLayout.t9
+            if (keyboardView?.layout !== desired) setLayout(desired)
+        }
+        if (value && !oneShot && pendingEnglish.isEmpty()) syncEnglishAutoCap()
+    }
+
+    /** 英文句首自动大写：非临时英文、开启开关、非敏感/邮箱/URL/数字框且当前未上档时自动切 ONCE */
+    private fun syncEnglishAutoCap() {
+        if (!asciiMode || asciiOneShot || !settings.englishAutoCap) return
+        if (shiftState != ShiftState.OFF) return
+        val eligible =
+            !inputProfile.sensitive &&
+                !inputProfile.numeric &&
+                !inputProfile.email &&
+                !inputProfile.url
+        if (!eligible) return
+        val before = runCatching { currentInputConnection?.getTextBeforeCursor(16, 0)?.toString() }.getOrNull().orEmpty()
+        if (EnglishTypingAssist.shouldAutoCap(before, eligible = true)) {
+            shiftState = ShiftState.ONCE
+            applyShiftVisual()
+        }
+    }
+
+    /**
+     * 按 [inputProfile] 摆好键位与中英态：数字框给数字键盘、密码 / 邮箱 / 网址给英文直出，
+     * 新的普通文本框回到中文。
+     *
+     * **顺序是先 layout 再 ascii**：[setAsciiMode] 会清组合串与候选，反着做等于白清一遍。
+     * 两项都已经对了就不动——同一个输入框里反复收放键盘，不该每次都把候选清空。
+     */
+    private fun applyInputProfile(restarting: Boolean = false) {
+        // 换输入框 / 换档位：待提交样本作废；已学偏移保留（同一块屏幕上的拇指偏差没变）
+        keyboardView?.clearTouchPending()
+        floatingWindow?.clearTouchPending()
+        val profile = inputProfile
+        resetT9State()
+        // 密码框自动抑制按键放大气泡，防止旁观窥屏
+        keyboardView?.bubbleEnabled = settings.bubbleEnabled && !profile.sensitive
+        // 同框 restartInput 保留用户当前的中英态（含临时英文）；真正换框才按档位重置
+        val state = AsciiModePolicy.State(ascii = asciiMode, oneShot = asciiOneShot)
+        val want = AsciiModePolicy.onFieldStart(state, profile.ascii, restarting)
+        val layout =
+            when {
+                profile.numeric && profile.sensitive && settings.passwordShuffleDigits -> {
+                    val current = keyboardView?.layout
+                    if (restarting && current != null && current.id == "numbers") {
+                        current
+                    } else {
+                        KeyLayout.shuffledNumbers()
+                    }
+                }
+                profile.numeric -> KeyLayout.numbers
+                profile.sensitive -> lettersLayout()
+                want.ascii -> lettersLayout()
+                settings.nineKey -> KeyLayout.t9
+                else -> lettersLayout()
+            }
+        if (keyboardView?.layout !== layout) setLayout(layout)
+        if (asciiMode != want.ascii || asciiOneShot != want.oneShot) {
+            setAsciiMode(want.ascii, oneShot = want.oneShot)
+        }
+        syncRimeSchemaForLayout(keyboardView?.layout ?: layout)
+    }
+
+    /**
+     * 候选栏里点一条。
+     *
+     * 显示行里 **本地预测排在引擎候选前面**，序号不能直接喂给引擎：本地那几条必须
+     * 按文本直接上屏（引擎里根本没有它们），引擎的那几条要还原成它在引擎页里的序号。
+     */
+    private fun selectCandidateOnPage(index: Int) {
+        val row = displayRows.getOrNull(index)
+        if (row != null && row.quickKind != null) {
+            commitQuickUtility(row)
+            return
+        }
+        if (row != null && row.engineIndex == T9_RAW_DIGITS_INDEX) {
+            clearT9Input()
+            commitToEditor(row.text)
+            return
+        }
+        if (row != null && row.engineIndex < 0) {
+            commitLocalPrediction(row.text)
+            return
+        }
+        val engineIndex = row?.engineIndex ?: index
+        val global = row?.global == true
+        if (inputProfile.stats) localStats.onCandidatePicked(engineIndex == 0)
+        scope.launch(engineThread) {
+            awaitKeyQueueDrained()
+            rime.runOnReady { selectCandidate(engineIndex, global = global) }
+        }
+    }
+
+    /**
+     * 点一条**本地预测**上屏：不走引擎——它不是引擎的候选，`selectCandidate` 选不到。
+     *
+     * 落字之后引擎那份候选属于上一个词（引擎不知道我们刚刚直出了什么），先作废，
+     * 等下一次按键引擎重新给候选；这期间候选栏只显示本地的新链。
+     */
+    private fun commitLocalPrediction(word: String) {
+        if (englishComposingActive()) {
+            commitEnglishSuggestion(word)
+            return
+        }
+        if (inputProfile.logText) Timber.d("local predict commit: '$word'")
+        val emailAction = localEmailActions[word]
+        if (asciiMode && emailAction == null) {
+            commitEnglishSuggestion(word)
+            return
+        }
+        // alpha79.3：点选上下文「纠错」候选时清掉当前误触组合串，避免错拼污染词-拼音映射
+        if (composingText.isNotEmpty() || echoBuffer.isNotEmpty()) {
+            discardPendingKeys()
+            scope.launch(engineThread) { rime.runOnReady { clearComposition() } }
+            composingText = ""
+            echoBuffer.setLength(0)
+        }
+        candidates = emptyList()
+        candidateStreamGeneration++
+        candidateLoadMoreInFlight = false
+        highlighted = 0
+        hasPrevPage = false
+        hasNextPage = false
+        engineCandidatesStale = true
+        if (emailAction != null) {
+            emailDomainSource.record(emailAction)
+            if (inputProfile.logText) Timber.d("email suffix commit: '${emailAction.insertText}'")
+            commitToEditor(emailAction.insertText)
+        } else {
+            commitToEditor(word)
+        }
+    }
+
+    /**
+     * 点快捷工具行：rq/sj 先清掉中文组合串再直出日期/时间；四则运算删掉光标前算式再上屏结果。
+     */
+    private fun commitQuickUtility(row: DisplayRow) {
+        val kind = row.quickKind ?: return
+        val ic = currentInputConnection
+        if (kind == QuickUtilityKind.CALC && row.quickExpressionLength > 0 && ic != null) {
+            val tail =
+                runCatching { ic.getTextBeforeCursor(row.quickExpressionLength, 0)?.toString() }.getOrNull()
+            if (tail != null && tail.endsWith("=")) {
+                ic.deleteSurroundingText(row.quickExpressionLength, 0)
+            }
+        }
+        if (composingText.isNotEmpty() || echoBuffer.isNotEmpty()) {
+            discardPendingKeys()
+            scope.launch(engineThread) { rime.runOnReady { clearComposition() } }
+        }
+        if (inputProfile.logText) Timber.d("quick utility commit: kind=${kind.name} '${row.text}'")
+        commitToEditor(row.text)
+    }
+
+    private fun changePage(backward: Boolean) {
+        scope.launch(engineThread) {
+            rime.runOnReady { changeCandidatePage(backward) }
+        }
+    }
+
+    /**
+     * 候选栏横向流式追加：只向引擎取下一段全局候选拼在尾部，不动 RIME 当前页，
+     * 因此 CandidateBar 保留 scrollX；展开网格仍独立走 requestExpandedCandidates。
+     */
+    private fun loadMoreCandidates(): Boolean {
+        if (candidateLoadMoreInFlight || !hasNextPage || candidates.isEmpty()) return false
+        if (candidates.size >= CANDIDATE_STREAM_LIMIT) return false
+        candidateLoadMoreInFlight = true
+        val generation = candidateStreamGeneration
+        val offset = candidates.size
+        val count = minOf(20, CANDIDATE_STREAM_LIMIT - offset)
+        scope.launch(engineThread) {
+            val list =
+                runCatching { rime.runOnReady { getCandidates(offset, count).toList() } }
+                    .getOrDefault(emptyList())
+            uiHandler.post {
+                if (generation != candidateStreamGeneration) return@post
+                candidateLoadMoreInFlight = false
+                if (list.isEmpty()) {
+                    hasNextPage = false
+                } else {
+                    candidates = candidates + list
+                    hasNextPage = list.size >= count && candidates.size < CANDIDATE_STREAM_LIMIT
+                }
+                syncCandidatesToUi(preserveScroll = true)
+            }
+        }
+        return true
+    }
+
+    /**
+     * 展开层要一段候选：`getCandidates(offset, count)` 取的是**从全局第 offset 条起**的
+     * `count` 条（`getCandidates` 内部走 `rime_candidate_list_from_index`，没有条数上限），
+     * 与候选栏的「页内序号」不是一回事，所以上屏走 [selectCandidateGlobal]。
+     *
+     * - `offset = 0`：首次展开，建弹层（[CandidateBar.submitExpanded]）；
+     * - `offset > 0`：滚到底后追加的一段（[CandidateBar.appendExpanded]）。
+     */
+    private fun requestExpandedCandidates(
+        offset: Int,
+        count: Int,
+    ) {
+        if (count <= 0 || offset < 0) return
+        // 调试闸门（与 wanwen_debug_dump 同一套 Settings.Global 开关）：把**首段**夹到 N 条。
+        // 只对 offset=0 生效——追加段的「返回条数 == 请求条数」判到底逻辑不能被它改写。
+        val debugLimit =
+            runCatching { Settings.Global.getInt(contentResolver, EXPAND_LIMIT_KEY, 0) }.getOrDefault(0)
+        val effective = if (offset == 0 && debugLimit > 0) minOf(count, debugLimit) else count
+        // 首段要带上候选栏里已经显示的本地预测（展开层不能比收起时少几条）；
+        // 追加段从「已经拿到的引擎候选条数」接着取——本地那几条不占引擎的序号。
+        val local = if (offset == 0) currentLocalPredictions() else emptyList()
+        val engineOffset = if (offset == 0) 0 else expandRows.count { it.engineIndex >= 0 }
+        Timber.d("expand request: offset=$offset count=$effective engine=$engineOffset local=${local.size}")
+        scope.launch(engineThread) {
+            val list =
+                runCatching { rime.runOnReady { getCandidates(engineOffset, effective).toList() } }
+                    .getOrDefault(emptyList())
+            Timber.d("expand segment: offset=$offset requested=$effective got=${list.size}")
+            // 本段的行：首段把本地预测排在最前并按文本去重；追加段对已有行做跨段去重，保留引擎 comment
+            val rows = ArrayList<DisplayRow>(list.size + local.size)
+            if (offset == 0) {
+                val seen = HashSet<String>(list.size + local.size)
+                for (word in local) if (seen.add(word)) rows += DisplayRow(word, -1)
+                list.forEachIndexed { i, candidate ->
+                    if (seen.add(candidate.text)) {
+                        rows += DisplayRow(candidate.text, engineOffset + i, candidate.comment.trim())
+                    }
+                }
+            } else {
+                val seen = expandRows.mapTo(HashSet(expandRows.size + list.size)) { it.text }
+                list.forEachIndexed { i, candidate ->
+                    if (seen.add(candidate.text)) {
+                        rows += DisplayRow(candidate.text, engineOffset + i, candidate.comment.trim())
+                    }
+                }
+            }
+            // 首段：第一页时 highlighted 就是全局序号；翻过页就不知道页首偏移，宁可不标
+            val selected = if (offset == 0 && !hasPrevPage) highlightIn(rows, list) else -1
+            // 弹层必须在界面线程建（PopupWindow / 动画器都只能在 Looper 线程跑）
+            candidateBar?.post {
+                if (offset == 0) {
+                    expandRows = rows
+                    candidateBar?.submitExpanded(rows.map { CandidateProto(it.text, it.comment, "") }, selected)
+                } else {
+                    expandRows = expandRows + rows
+                    candidateBar?.appendExpanded(offset, rows.map { CandidateProto(it.text, it.comment, "") }, count)
+                }
+            }
+        }
+    }
+
+    /**
+     * 展开层里点一条：序号是**展开层累积表的全局序号**（本地预测在最前面），
+     * 同样要先换算——本地那几条直接上屏，其余还原成引擎的全局序号。
+     */
+    private fun selectCandidateGlobal(index: Int) {
+        if (index < 0) return
+        val row = expandRows.getOrNull(index)
+        if (row != null && row.engineIndex < 0) {
+            commitLocalPrediction(row.text)
+            return
+        }
+        val engineIndex = row?.engineIndex ?: index
+        if (inputProfile.stats) localStats.onCandidatePicked(engineIndex == 0)
+        scope.launch(engineThread) {
+            rime.runOnReady { selectCandidate(engineIndex, global = true) }
+        }
+    }
+
+    /** 长按候选词动作：以词定字（首字 / 末字）或删除用户词 / 联想词 */
+    private fun handleCandidateLongPressAction(
+        index: Int,
+        action: CandidateAction,
+        global: Boolean,
+    ) {
+        val row = (if (global) expandRows else displayRows).getOrNull(index) ?: return
+        when (action) {
+            CandidateAction.FIRST_CHAR, CandidateAction.LAST_CHAR -> {
+                val text = row.text
+                if (text.isEmpty()) return
+                val ch =
+                    if (action == CandidateAction.FIRST_CHAR) {
+                        String(Character.toChars(text.codePointAt(0)))
+                    } else {
+                        String(Character.toChars(Character.codePointBefore(text, text.length)))
+                    }
+                if (composingText.isNotEmpty() || echoBuffer.isNotEmpty()) {
+                    scope.launch(engineThread) { rime.runOnReady { clearComposition() } }
+                }
+                commitLocalPrediction(ch)
+            }
+
+            CandidateAction.DELETE -> {
+                val prev = predictionChain.last
+                val localRemoved = prev != null && localBigram.remove(prev, row.text)
+                val localDemoted = localBigram.demote(row.text)
+                val rerankerForgot = candidateReranker.forget(row.text)
+                persistWordPinyinsIfDirty()
+                if (row.engineIndex >= 0) {
+                    val idx = row.engineIndex
+                    scope.launch(engineThread) {
+                        val ok = runCatching { rime.runOnReady { deleteCandidate(idx, global) } }.getOrDefault(false)
+                        uiHandler.post {
+                            syncCandidatesToUi()
+                            val msg =
+                                when {
+                                    ok -> "已删除「${row.text}」"
+                                    localRemoved || rerankerForgot -> "已移出常用记忆「${row.text}」"
+                                    else -> "已降权「${row.text}」"
+                                }
+                            toast(msg)
+                        }
+                    }
+                } else {
+                    localPredictions = currentLocalPredictions()
+                    syncCandidatesToUi()
+                    toast(if (localRemoved || localDemoted || rerankerForgot) "已移出联想「${row.text}」" else "无法删除「${row.text}」")
+                }
+            }
+        }
+    }
+
+    /** 将学习到的词-拼音映射异步原子落盘（仅脏数据时写盘，零主线程阻塞） */
+    private fun persistWordPinyinsIfDirty() {
+        if (!::wordPinyinFile.isInitialized || !candidateReranker.consumeDirty()) return
+        val payload = candidateReranker.encodeWordPinyins()
+        val target = wordPinyinFile
+        scope.launch(Dispatchers.IO) {
+            runCatching {
+                val tmp = File(target.parentFile, "${target.name}.tmp")
+                tmp.writeText(payload, Charsets.UTF_8)
+                if (!tmp.renameTo(target)) {
+                    target.writeText(payload, Charsets.UTF_8)
+                    tmp.delete()
+                }
+            }
+        }
+    }
+
+    // ---- 部署失败提示条（屏 08）----
+
+    private fun onDeployState(state: RimeMessage.DeployMessage.State) {
+        when (state) {
+            // 进度条由 daemon 的共用状态驱动（见 onDeployProgress）：这里只记一笔
+            RimeMessage.DeployMessage.State.Start -> {
+                Timber.i("Rime deploy: start")
+                DeployRecovery.begin(deployBuildDir())
+            }
+
+            RimeMessage.DeployMessage.State.Success -> {
+                Timber.i("Rime deploy: success")
+                DeployRecovery.finish(deployBuildDir())
+                deployFailed = false
+                applyDeployState()
+            }
+
+            RimeMessage.DeployMessage.State.Failure -> {
+                Timber.w("Rime deploy: failure")
+                deployFailed = true
+                applyDeployState()
+            }
+        }
+    }
+
+    /**
+     * 部署进度（不论谁发起）：候选栏换成「正在准备词库…」+ 不确定进度条。
+     *
+     * 部署完成后候选栏要立刻按新语料重画——`syncCandidatesToUi` 顺带把顶栏互斥也算一遍。
+     */
+    private fun onDeployProgress(active: Boolean) {
+        if (deployProgressShown == active) return
+        deployProgressShown = active
+        candidateBar?.setDeploying(active)
+        floatingWindow?.setDeploying(active)
+        updateSlot()
+        if (!active) {
+            // 部署结束必须让当前布局对应的方案真正落到引擎（即使之前选成过也不信任缓存）
+            pendingSchemaId?.let { target ->
+                val layout = if (target == ConfigEngine.T9_SCHEMA_ID) KeyLayout.t9 else lettersLayout()
+                activeRimeSchema = ""
+                syncRimeSchemaForLayout(layout)
+            }
+            syncCandidatesToUi()
+        }
+        Timber.d("deploy progress: $active")
+    }
+
+    /** 失败且没被关掉时才占高度；成功路径上整块 GONE，候选栏上方一像素都不多 */
+    private fun applyDeployState() {
+        deployBanner?.visibility = if (deployFailed && !bannerDismissed) View.VISIBLE else View.GONE
+        candidateBar?.setPlaceholder(if (deployFailed) "词库未就绪" else null)
+    }
+
+    private fun retryDeploy() {
+        deployFailed = false
+        bannerDismissed = false
+        applyDeployState()
+        scope.launch(engineThread) { rime.runOnReady { deploy() } }
+    }
+
+    private fun dismissDeployBanner() {
+        bannerDismissed = true
+        applyDeployState()
+    }
+
+    // ---- 引擎消息 ----
+
+    private fun onRimeMessage(message: RimeMessage<*>) {
+        when (message) {
+            is RimeMessage.CommitTextMessage -> commitToEditor(message.data.text)
+
+            is RimeMessage.CompositionMessage -> {
+                composingText = message.data.preedit ?: ""
+                applyComposing(composingText)
+            }
+
+            is RimeMessage.PagedCandidatesMessage -> {
+                if (!EchoStaleGuard.shouldApplyEngineCandidates(pendingKeyCount.get())) {
+                    Timber.d("stale paged candidates skipped: pending=%d", pendingKeyCount.get())
+                    return
+                }
+                candidates = message.data.candidates.toList()
+                candidateStreamBase = candidates.size
+                candidateStreamGeneration++
+                candidateLoadMoreInFlight = false
+                highlighted = message.data.highlighted
+                hasPrevPage = message.data.hasPrevPage
+                hasNextPage = message.data.hasNextPage
+                // 引擎重新给了候选：本地直出上屏造成的那份过期候选可以退场了
+                engineCandidatesStale = false
+                syncCandidatesToUi()
+            }
+
+            is RimeMessage.BulkCandidatesMessage -> {
+                if (!EchoStaleGuard.shouldApplyEngineCandidates(pendingKeyCount.get())) {
+                    Timber.d("stale bulk candidates skipped: pending=%d", pendingKeyCount.get())
+                    return
+                }
+                candidates = message.data.candidates.toList()
+                candidateStreamBase = candidates.size
+                candidateStreamGeneration++
+                candidateLoadMoreInFlight = false
+                highlighted = message.data.highlighted
+                hasPrevPage = false
+                hasNextPage = false
+                engineCandidatesStale = false
+                syncCandidatesToUi()
+            }
+
+            // 引擎的 schema 消息直接忽略：输入界面不显示任何方案标识
+            is RimeMessage.SchemaMessage -> Unit
+
+            is RimeMessage.KeyMessage -> forwardKeyToEditor(message.data)
+
+            is RimeMessage.DeployMessage -> onDeployState(message.data)
+
+            else -> Unit
+        }
+    }
+
+    /**
+     * 组合串写进编辑框（行内，带下划线），**同时**在候选行左侧显示这几个字母。
+     *
+     * 那一行高度恒为 52dp：组合中出现、上屏后清空，键盘顶边一像素都不动。
+     */
+    /**
+     * 本地回显缓冲：按键按下**立刻**把字母画到拼音行，不等引擎。
+     *
+     * 为什么要它：引擎一次按键在这台机器上要 25–163ms（core translator 本身），
+     * 等它回来再刷新，手指已经离开、看起来就是「不跟手」。其它输入法（小企鹅 / 微信）
+     * 都是先本地回显、引擎结果回来再替换。这里只动**显示**，不动编辑框里的组合串
+     * （那仍由引擎的 preedit 决定），所以不会出现「多打一个字母」。
+     */
+    private val echoBuffer = StringBuilder()
+
+    /** 按键立即回显一个字母（仅中文态；英文态本来就直出）。[rimeKeySym] 是 ASCII/RIME keysym，不是 Android KeyEvent keyCode */
+    private fun echoLetter(rimeKeySym: Int) {
+        if (rimeKeySym !in 0x20..0x7E) return
+        echoBuffer.append(rimeKeySym.toChar())
+        val text = echoBuffer.toString()
+        candidateBar?.setPreedit(text)
+        floatingWindow?.setPreedit(text)
+        updateSlot()
+        // 本地回显先于引擎结果：偏置跟着回显走，按键当下就能感到「下一个字母更好按」
+        syncTouchBias(text)
+    }
+
+    /** 退格时同步缩回回显，避免「删了字拼音还在」 */
+    private fun echoBackspace() {
+        if (echoBuffer.isEmpty()) return
+        echoBuffer.setLength(echoBuffer.length - 1)
+        val text = echoBuffer.toString()
+        candidateBar?.setPreedit(text.ifEmpty { null })
+        floatingWindow?.setPreedit(text.ifEmpty { null })
+        updateSlot()
+        syncTouchBias(text)
+    }
+
+    /**
+     * 动态偏置（实验）：把「开不开 / 这个输入框许不许 / 这串拼音偏向哪些字母」推给键盘。
+     *
+     * 三条口径：
+     * - 只在**中文普通文本框**生效：英文态、数字键位、密码 / 敏感框、URL / email
+     *   （后两者在 [InputProfile] 里已经是 `ascii = true`）一律清掉偏置；
+     * - 开关关着时推全 0 + `enabled = false`，手势层走旧路径——手感与不开这个实验完全一致；
+     * - 同一串不重算：候选行每帧都会被刷新，但偏置只跟组合串有关。
+     */
+    private fun updateEnglishWordAfterCommit(text: String) {
+        if (!asciiMode) {
+            englishWord.setLength(0)
+            return
+        }
+        val allLetters = text.isNotEmpty() && text.all { it in 'a'..'z' || it in 'A'..'Z' }
+        if (!allLetters) {
+            englishWord.setLength(0)
+            return
+        }
+        for (c in text) {
+            englishWord.append(c.lowercaseChar())
+            if (englishWord.length > EnglishBiasCalculator.MAX_TAIL_LETTERS) {
+                englishWord.deleteCharAt(0)
+            }
+        }
+    }
+
+    private fun removeEnglishLetter() {
+        if (englishWord.isNotEmpty()) englishWord.setLength(englishWord.length - 1)
+    }
+
+    // ---- T3.4 退格左滑快删（组合态清串 / 非组合态选区预览删除）----
+
+    private fun handleDeleteSwipe(
+        phase: BackspaceSwipePhase,
+        steps: Int,
+        cancelled: Boolean,
+    ) {
+        if (!settings.backspaceSwipeDelete) {
+            if (phase == BackspaceSwipePhase.CANCEL || phase == BackspaceSwipePhase.COMMIT) {
+                cancelDeleteSwipe(restoreSelection = phase == BackspaceSwipePhase.CANCEL)
+            }
+            return
+        }
+        when (phase) {
+            BackspaceSwipePhase.START -> beginDeleteSwipe()
+            BackspaceSwipePhase.UPDATE -> updateDeleteSwipe(steps, cancelled)
+            BackspaceSwipePhase.COMMIT -> commitDeleteSwipe()
+            BackspaceSwipePhase.CANCEL -> cancelDeleteSwipe(restoreSelection = true)
+        }
+    }
+
+    private fun beginDeleteSwipe() {
+        val ic = currentInputConnection
+        deleteSwipeActive = true
+        deleteSwipeSelected = 0
+        deleteSwipeT9 = isT9Active() && t9Digits.isNotEmpty()
+        deleteSwipeComposing =
+            deleteSwipeT9 || (!asciiMode && (composingText.isNotEmpty() || echoBuffer.isNotEmpty()))
+        deleteSwipeBefore = ""
+        if (deleteSwipeComposing || ic == null) return
+        val et = runCatching { ic.getExtractedText(ExtractedTextRequest(), 0) }.getOrNull() ?: return
+        if (et.selectionStart < 0 || et.selectionEnd < 0) return
+        val start = et.startOffset + et.selectionStart
+        val end = et.startOffset + et.selectionEnd
+        deleteSwipeOrigStart = start
+        deleteSwipeOrigEnd = end
+        deleteSwipeAnchorLeft = minOf(start, end)
+        deleteSwipeAnchorRight = maxOf(start, end)
+        deleteSwipeBefore =
+            runCatching { ic.getTextBeforeCursor(512, 0)?.toString() }.getOrNull().orEmpty()
+    }
+
+    private fun updateDeleteSwipe(
+        steps: Int,
+        cancelled: Boolean,
+    ) {
+        if (!deleteSwipeActive || deleteSwipeComposing) return
+        val ic = currentInputConnection ?: return
+        if (cancelled || steps <= 0) {
+            deleteSwipeSelected = 0
+            runCatching { ic.setSelection(deleteSwipeOrigStart, deleteSwipeOrigEnd) }
+            return
+        }
+        val count = GraphemeSelection.countBefore(deleteSwipeBefore, steps)
+        deleteSwipeSelected = count
+        val left = (deleteSwipeAnchorLeft - count).coerceAtLeast(0)
+        runCatching { ic.setSelection(left, deleteSwipeAnchorRight) }
+    }
+
+    private fun commitDeleteSwipe() {
+        if (!deleteSwipeActive) return
+        deleteSwipeActive = false
+        if (deleteSwipeComposing) {
+            val wasT9 = deleteSwipeT9
+            deleteSwipeComposing = false
+            deleteSwipeT9 = false
+            if (wasT9) clearT9Input() else clearCompositionForDelete()
+            return
+        }
+        val ic = currentInputConnection
+        val count = deleteSwipeSelected
+        deleteSwipeSelected = 0
+        if (ic != null && count > 0) {
+            val deletedText =
+                if (!inputProfile.sensitive && count >= 2 && deleteSwipeBefore.length >= count) {
+                    deleteSwipeBefore.takeLast(count)
+                } else {
+                    null
+                }
+            val deleted = runCatching { ic.commitText("", 1) }.isSuccess
+            if (!deleted) runCatching { ic.deleteSurroundingText(count, 0) }
+            if (predictionChain.onBackspace(hasComposition = false)) {
+                clearPredictionsAfterBackspace()
+            }
+            syncCandidatesToUi()
+            if (!deletedText.isNullOrEmpty()) {
+                deleteSwipeUndoText = deletedText
+                val preview = deletedText.replace('\n', ' ').let { if (it.length > 18) it.take(18) + "…" else it }
+                clipboardSuggestion = null
+                suggestionStrip?.showClipboard(deletedText, preview, "撤回删除")
+                slotBar?.showSuggestion(true)
+                updateSlot()
+                scheduleClipboardDismiss(WanwenSpec.CLIPBOARD_UNDO_HOLD_MS)
+            }
+        }
+    }
+
+    private fun cancelDeleteSwipe(restoreSelection: Boolean) {
+        if (!deleteSwipeActive) return
+        deleteSwipeActive = false
+        if (restoreSelection && !deleteSwipeComposing) {
+            currentInputConnection?.let { ic ->
+                runCatching { ic.setSelection(deleteSwipeOrigStart, deleteSwipeOrigEnd) }
+            }
+        }
+        deleteSwipeSelected = 0
+        deleteSwipeComposing = false
+        deleteSwipeT9 = false
+    }
+
+    /** 组合态退格左滑松手：一次清空当前组合拼音与候选，随后回落普通输入态 */
+    private fun clearCompositionForDelete() {
+        val ic = currentInputConnection
+        if (composingShown) {
+            ic?.finishComposingText()
+            composingShown = false
+        }
+        discardPendingKeys()
+        scope.launch(engineThread) { rime.runOnReady { clearComposition() } }
+        composingText = ""
+        echoBuffer.setLength(0)
+        resetSpatialHints()
+        candidates = emptyList()
+        candidateStreamGeneration++
+        candidateLoadMoreInFlight = false
+        highlighted = 0
+        hasPrevPage = false
+        hasNextPage = false
+        if (predictionChain.onBackspace(hasComposition = true)) {
+            clearPredictionsAfterBackspace()
+        }
+        candidateBar?.setPreedit(null)
+        floatingWindow?.setPreedit(null)
+        updateSlot()
+        syncCandidatesToUi()
+        syncTouchBias("")
+        Timber.d("composition cleared by backspace swipe")
+    }
+
+    private fun pushTypingContext() {
+        val composingActive =
+            composingText.isNotEmpty() || echoBuffer.isNotEmpty() || t9Digits.isNotEmpty()
+        val t9 = isT9Active()
+        val t9Composing = t9 && t9Digits.isNotEmpty()
+        val wordLen = if (asciiMode) englishWord.length else 0
+        keyboardView?.applyTypingContext(composingActive, asciiMode, wordLen, t9, t9Composing)
+        floatingWindow?.applyTypingContext(composingActive, asciiMode, wordLen, t9, t9Composing)
+    }
+
+    /**
+     * 动态偏置：中文用拼音先验、英文用 Bigram/Trigram 偏置，九键另带 2–9 轻量偏置。
+     *
+     * - 开关关着 / 数字·密码框：推全 0 + 关闭，手势层走旧路径；
+     * - 英文态（非密码 / 纯数字）接通 [EnglishBiasCalculator]；
+     * - 九键组合态接通 [T9DigitBiasCalculator]；
+     * - 同一缓存键不重算；每次调用顺带同步打字态上下文（让 250ms / 300ms 停顿与功能键收边生效）。
+     */
+    private fun syncTouchBias(preedit: String = composingText) {
+        pushTypingContext()
+        val on = settings.touchBias
+        if (on && asciiMode && !inputProfile.numeric && !inputProfile.sensitive) {
+            val prefix =
+                if (englishComposing.isNotEmpty()) {
+                    englishComposing.toString().lowercase().takeLast(EnglishBiasCalculator.MAX_TAIL_LETTERS)
+                } else {
+                    englishWord.toString()
+                }
+            val key = "en:$prefix"
+            if (touchBiasKey != key) {
+                touchBiasKey = key
+                val bias = englishBias.computeBias(prefix)
+                keyboardView?.applyTouchBias(true, true, bias, T9DigitBiasCalculator.NONE)
+                floatingWindow?.applyTouchBias(true, true, bias, T9DigitBiasCalculator.NONE)
+            }
+            return
+        }
+        val allowed = on && !asciiMode && !inputProfile.numeric && !inputProfile.ascii && !inputProfile.sensitive
+        if (!allowed) {
+            if (touchBiasKey != null) {
+                touchBiasKey = null
+                keyboardView?.applyTouchBias(false, false, PinyinBiasCalculator.NONE, T9DigitBiasCalculator.NONE)
+                floatingWindow?.applyTouchBias(false, false, PinyinBiasCalculator.NONE, T9DigitBiasCalculator.NONE)
+            }
+            return
+        }
+        val t9 = isT9Active()
+        val t9Bias =
+            if (t9 && t9Digits.isNotEmpty()) {
+                t9DigitBias.computeBias(t9Digits.toString())
+            } else {
+                T9DigitBiasCalculator.NONE
+            }
+        val scheme = runCatching { ConfigEngine.current(this).pinyinScheme }.getOrDefault(PinyinScheme.FULL)
+        val key = "zh:$preedit|t9:" + (if (t9) t9Digits.toString() else "") + "|s:" + scheme.name
+        if (touchBiasKey == key) return
+        touchBiasKey = key
+        // alpha75：双拼模式下暂停全拼韵母偏置（键位按双拼编码走，全拼偏置会误导）
+        val bias =
+            if (scheme == PinyinScheme.FULL) pinyinBias.computeBias(preedit) else PinyinBiasCalculator.NONE
+        keyboardView?.applyTouchBias(true, true, bias, t9Bias)
+        floatingWindow?.applyTouchBias(true, true, bias, t9Bias)
+    }
+
+    private fun applyComposing(preedit: String) {
+        // P4.2：队列里还有待处理按键时，引擎回来的这帧已滞后：禁止拿它覆盖本地回显
+        // （echoBuffer / 候选栏 preedit / 浮窗 preedit）；只保留内部 composingText，
+        // 等队列排空后的最后一帧（remaining==0）再统一对齐音节分隔与候选。
+        val pending = pendingKeyCount.get()
+        if (!EchoStaleGuard.shouldApplyEnginePreedit(pending)) {
+            Timber.d("stale engine preedit skipped: pending=%d len=%d", pending, preedit.length)
+            return
+        }
+        // 引擎结果到了就以它为准（含音节分隔、上屏后的清空），本地回显跟着同步
+        echoBuffer.setLength(0)
+        echoBuffer.append(preedit)
+        // 组合中按过退格、现在组合排空了：联想链跟着作废（否则候选栏把旧词的联想又画回来）
+        if (predictionChain.onComposition(preedit)) clearPredictionsAfterBackspace()
+        if (preedit.isEmpty()) resetSpatialHints()
+        val bar = candidateBar
+        bar?.setPreedit(preedit)
+        floatingWindow?.setPreedit(preedit)
+        updateSlot()
+        // 组合串变了：重算拼音偏置（同一串在计算器里命中缓存）
+        syncTouchBias(preedit)
+        if (!inlineComposing) return
+        val ic = currentInputConnection ?: return
+        if (preedit.isEmpty()) {
+            if (composingShown) {
+                ic.finishComposingText()
+                composingShown = false
+            }
+        } else {
+            ic.setComposingText(preedit, 1)
+            composingShown = true
+        }
+    }
+
+    private fun syncCandidatesToUi(preserveScroll: Boolean = false) {
+        // T-154：这次刷新若是对某个键的响应，就量「submit → 候选栏可见」
+        val perf = PerfTrace.claim()
+        if (perf != null) perf.submitAt = SystemClock.uptimeMillis()
+        // 上屏后引擎那份候选属于上一个词：等它重新给之前，先只露本地的
+        val engine = if (engineCandidatesStale) emptyList() else candidates
+        localPredictions = currentLocalPredictions()
+        quickUtility = currentQuickUtility()
+        if (localPredictions.isNotEmpty() && inputProfile.logText) {
+            // 验收要的是读数：谁给的、给了哪几条，一眼能对上
+            Timber.d(
+                "local predict: " + localPredictions.joinToString("/") +
+                    " (prev=" + predictionChain.last + " " + predictionChain.describe() + ")",
+            )
+        }
+        displayRows = buildDisplayRows(engine, localPredictions, quickUtility)
+        val t9Lock = t9LockedSyllable
+        if (isT9Active() && t9Lock != null) {
+            displayRows = T9RailLock.filterByLockedSyllable(displayRows, t9Lock) { it.comment }
+        }
+        if (isT9Active() && t9Digits.isNotEmpty()) {
+            val rawDigits = t9Digits.toString().filter { it.isDigit() }
+            if (rawDigits.length >= 2 && displayRows.none { it.text == rawDigits }) {
+                displayRows = displayRows + DisplayRow(rawDigits, T9_RAW_DIGITS_INDEX, "数字")
+            }
+        }
+        val rows = displayRows.map { CandidateProto(it.text, it.comment, "") }
+        val highlightedRow = highlightIn(displayRows, engine)
+        candidateBar?.submit(rows, highlightedRow, hasPrevPage, hasNextPage, preserveScroll)
+        // 浮窗自带一条候选栏（浮窗显示时主键盘只有 1px，候选必须浮在这里才看得见）
+        floatingWindow?.submit(rows, highlightedRow, hasPrevPage, hasNextPage, preserveScroll)
+        updateSlot()
+        if (perf != null) PerfTrace.attachDraw(candidateBar, perf)
+        // TODO(AI 重排)：组合停顿 300 ms 后按设置里的模式调一次重排——
+        //   服务端统一 → WanwenApi.rerank()；本机直连 → WanwenApi.chatCompletion()。
+        //   本轮只做配置与接线（设置页「测试连接」可验证连通性），这里不动候选顺序。
+    }
+
+    /**
+     * 候选栏这一帧的行：**联想在前**，引擎候选按顺序追加，文本重复的不再出现
+     * （联想与引擎候选都给「人民」时只留一条，点了走联想——不经过引擎也知道该落什么字）。
+     */
+    /** 当前帧的快捷工具读数（rq / sj 看组合串，四则运算只看英文或数字态的光标前文本） */
+    private fun currentQuickUtility(): QuickUtilityResult? {
+        if (!settings.quickCalculator) return null
+        val preedit = echoBuffer.toString().ifEmpty { composingText }
+        val textBefore =
+            if (asciiMode || inputProfile.numeric) {
+                runCatching {
+                    currentInputConnection
+                        ?.getTextBeforeCursor(QuickUtilitySource.MAX_EXPR_CHARS + 16, 0)
+                        ?.toString()
+                }.getOrNull()
+            } else {
+                null
+            }
+        return quickUtilitySource.evaluate(preedit, textBefore, System.currentTimeMillis())
+    }
+
+    private fun buildDisplayRows(
+        engine: List<CandidateProto>,
+        local: List<String>,
+        quick: QuickUtilityResult? = null,
+    ): List<DisplayRow> {
+        val rows = ArrayList<DisplayRow>(engine.size + local.size + 1)
+        val seen = HashSet<String>(engine.size + local.size + 1)
+        for (word in local) {
+            if (seen.add(word)) rows += DisplayRow(word, -1)
+        }
+        val engineRows = ArrayList<DisplayRow>(engine.size)
+        engine.forEachIndexed { index, candidate ->
+            if (seen.add(candidate.text)) {
+                engineRows +=
+                    DisplayRow(
+                        candidate.text,
+                        index,
+                        candidate.comment.trim(),
+                        global = index >= candidateStreamBase,
+                    )
+            }
+        }
+        // 规范化候选管线：上下文候选重排（受 contextRerank 控制；关闭时仍保留长按降权）与前文感知双轨纠错（独立受 correctionOn 控制）解耦
+        if (!asciiMode && engineRows.isNotEmpty() && local.isEmpty()) {
+            val needContextHistory = settings.contextRerank || correctionOn()
+            val history = if (needContextHistory) predictionChain.history() else emptyList()
+            val prev = history.lastOrNull()
+            val prev1 = if (history.size >= 2) history[history.size - 2] else null
+            val bigramScored = if (prev != null) localBigram.topNextScored(prev, 12) else emptyList()
+            val trigramScored =
+                if (prev1 != null && prev != null) {
+                    localBigram.topNextTrigramScored(prev1, prev, 8)
+                } else {
+                    emptyList()
+                }
+            val externalDemoted = localBigram.demotedSnapshot()
+            if (settings.contextRerank) {
+                val reranked =
+                    candidateReranker.rerankScored(
+                        items = engineRows,
+                        textOf = { it.text },
+                        bigramTop = bigramScored,
+                        trigramTop = trigramScored,
+                        hasGrammarModel = hasGrammarModelCached,
+                        externalDemoted = externalDemoted,
+                    )
+                rows.addAll(reranked)
+            } else {
+                rows.addAll(
+                    candidateReranker.applyDemotions(
+                        items = engineRows,
+                        textOf = { it.text },
+                        externalDemoted = externalDemoted,
+                    ),
+                )
+            }
+            if (correctionOn()) {
+                val rawPinyin = echoBuffer.toString().ifEmpty { composingText }
+                val triTexts = trigramScored.map { it.text }
+                val biTexts = bigramScored.map { it.text }
+                val contextNext =
+                    if (triTexts.isEmpty()) biTexts else (triTexts + biTexts).distinct()
+                val corrected =
+                    candidateReranker.findContextCorrection(
+                        rawPinyin = rawPinyin,
+                        contextNextWords = contextNext,
+                        existingTopText = rows.firstOrNull()?.text,
+                    )
+                if (corrected != null && rows.take(2).none { it.text == corrected }) {
+                    val insertAt = 1.coerceAtMost(rows.size)
+                    rows.add(insertAt, DisplayRow(corrected, -1, "纠错"))
+                }
+            }
+        } else {
+            rows.addAll(engineRows)
+        }
+        if (quick == null) return rows
+        // 快捷工具不覆盖已有候选文本（去重后按类型插入）：日期/时间放候选次位，计算结果放首位
+        val quickRows =
+            quick.items
+                .filter { item -> rows.none { it.text == item } }
+                .map { item ->
+                    DisplayRow(
+                        text = item,
+                        engineIndex = QUICK_UTILITY_INDEX,
+                        quickKind = quick.kind,
+                        quickExpressionLength = quick.expressionLength,
+                    )
+                }
+        if (quickRows.isEmpty()) return rows
+        if (quick.kind == QuickUtilityKind.CALC) {
+            return ArrayList<DisplayRow>(rows.size + quickRows.size).apply {
+                addAll(quickRows)
+                addAll(rows)
+            }
+        }
+        val insertAt = if (rows.isEmpty()) 0 else 1.coerceAtMost(rows.size)
+        return ArrayList<DisplayRow>(rows.size + quickRows.size).apply {
+            addAll(rows.take(insertAt))
+            addAll(quickRows)
+            addAll(rows.drop(insertAt))
+        }
+    }
+
+    /**
+     * 引擎高亮的那条在**显示行**里的位置；没有（引擎候选被本地去重掉了）就按文本找。
+     *
+     * **本地预测在场时一律返回 -1（不画高亮）**，两个原因：
+     * 1. 候选栏把「高亮那条」当成可视窗口的起点（`CandidateBar.layoutItems` 的 `start`），
+     *    本地预测排在引擎候选前面，一标引擎那条就把最前面的本地预测挤出屏幕——
+     *    实测就是这样：学到的「人民」明明在列表里，栏里却从「国内」开始画；
+     * 2. 空格上屏的是引擎的候选，不是本地预测，标谁都误导。
+     */
+    private fun highlightIn(
+        rows: List<DisplayRow>,
+        engine: List<CandidateProto>,
+    ): Int {
+        if (rows.firstOrNull()?.engineIndex?.let { it < 0 } == true) return -1
+        if (highlighted == 0 && rows.firstOrNull()?.let { it.engineIndex >= 0 } == true) {
+            return 0
+        }
+        val exact = rows.indexOfFirst { it.engineIndex == highlighted }
+        if (exact >= 0) return exact
+        val text = engine.getOrNull(highlighted)?.text ?: return -1
+        return rows.indexOfFirst { it.text == text }
+    }
+
+    /**
+     * 槽位里该露谁。
+     *
+     * - 有组合串 / 有候选 / 词库正在编译 → 露候选
+     * - 其余（空闲、数字键盘层、搜索模式）→ 有剪贴板提示就露提示条，没有再退到工具栏
+     *
+     * 优先级由 [SlotPolicy] 判（内联凭据 > 候选 > 剪贴板 > 工具栏）。高度与「谁在里面」
+     * 无关：槽位恒 [WanwenSpec.SLOT_BAR_HEIGHT_DP]，而且**永远可见**——数字层不再把槽收起
+     * （收起会让键区多吃 58dp，切层时整个键盘高度跳一下；主人报的「先数字键盘再键入符号
+     * 返回」高度打架就是这个）。
+     */
+    private fun updateSlot(animate: Boolean = true) {
+        val slot = slotBar ?: return
+        val hasCandidates = slotBusy()
+        // 有候选时不允许剪贴板条占着候选的位置。但**不能把它丢了**：退回 pending，
+        // 候选一清空就再露出来——这就是「复制验证码时正好有候选」那条路。
+        if (hasCandidates && slot.isShowingSuggestion) {
+            clipboardDismissToken++
+            clipboardSuggestion?.let {
+                clipboardPending = it
+                clipboardPendingAt = SystemClock.uptimeMillis()
+            }
+            clipboardSuggestion = null
+            suggestionStrip?.hide()
+            slot.showSuggestion(false)
+        }
+        // 槽位永远在：不隐藏、不组合加高。
+        if (slot.visibility != View.VISIBLE) {
+            slot.visibility = View.VISIBLE
+            rootView?.let { applySizes(it) }
+        }
+        candidateBar?.setPlaceholder(null)
+        if (hasCandidates) {
+            val activePreedit = echoBuffer.toString().ifEmpty { composingText }.ifEmpty { null }
+            candidateBar?.setPreedit(activePreedit)
+            if (!slot.isShowingCandidates) slot.showCandidates(true, animate)
+            logSlotChange(slot)
+            return
+        }
+        candidateBar?.setPreedit(null)
+        if (slot.isShowingCandidates) slot.showCandidates(false, animate)
+        // 键盘打开且槽空闲：把「占位时存下来」的待显示那条露出来。
+        // 打字（onKeyDown）与候选出现只收显示中的条，pending 一直留到这一刻；
+        // 超过 TTL 的当作没出现过，不让几分钟前的复制突然弹出来。
+        val pending = clipboardPending
+        if (pending != null && !slot.isShowingSuggestion && !slot.isShowingInline && pendingFresh()) {
+            showClipboardSuggestion(pending)
+        }
+        logSlotChange(slot)
+    }
+
+    /** 上一次记进日志的槽内容：只在真的换人时打一行读数，不每次按键都刷 */
+    private var lastSlotContent: SlotContent? = null
+
+    private fun logSlotChange(slot: SlotBar) {
+        val content = slot.currentContent
+        if (content == lastSlotContent) return
+        lastSlotContent = content
+        Timber.d(
+            "slot -> ${content.name.lowercase()} " +
+                "(cand=${candidates.size} local=${localPredictions.size} preeditLen=${composingText.length} " +
+                "deploying=$deployProgressShown clipboard=${clipboardSuggestion != null} " +
+                "layout=${if (keyboardView?.layout === KeyLayout.numbers) "numbers" else "letters"})",
+        )
+        // 验收要的是读数：每次换槽都打一行，键盘顶边 y 与总高直接可比
+        rootView?.post { logGeometry("slot=${content.name.lowercase()}") }
+    }
+
+    private fun commitToEditor(text: String?) {
+        if (text.isNullOrEmpty()) return
+        val ic = currentInputConnection ?: return
+        // 同理：commitText 直接替换组合区，先 finish 会把拼音留在正文里
+        ic.commitText(text, 1)
+        // 多字词上屏记录一次性退格整词撤回窗口（密码框不记）
+        if (!inputProfile.sensitive) {
+            commitUndoGuard.record(text, SystemClock.uptimeMillis())
+        } else {
+            commitUndoGuard.clear()
+        }
+        // 落点校准：引擎路径的上屏同样算一次「离开退格」的字符
+        val committedPinyin = echoBuffer.toString().ifEmpty { composingText }
+        keyboardView?.onCharCommitted()
+        floatingWindow?.onCharCommitted()
+        composingShown = false
+        composingText = ""
+        echoBuffer.setLength(0)
+        resetSpatialHints()
+        resetT9State()
+        // 上屏后组合区空了：偏置回到全 0，下一个音节从零开始
+        syncTouchBias("")
+        // 密码框 / 应用声明「不要个性化学习」：上屏不计数、不学词对
+        if (inputProfile.stats) localStats.onWordCommitted(text)
+        learnPair(text, committedPinyin)
+        // 上屏之后，引擎那份候选属于**上一个组合**，不能留着（否则会短暂显示过期的词）
+        candidates = emptyList()
+        candidateStreamGeneration++
+        candidateLoadMoreInFlight = false
+        highlighted = 0
+        hasPrevPage = false
+        hasNextPage = false
+        Timber.d(
+            if (inputProfile.logText) "commit: $text prev=" + predictionChain.last else "commit(len=${text.length})",
+        )
+        syncCandidatesToUi()
+    }
+
+    /**
+     * 词对学习：把**这一次上屏**与**上一次上屏**配成一条 `前 → 后`。
+     *
+     * 四条口径：
+     * - 这一次是**中文符号**（[SymbolRules.isSymbol]）：记 `上一词 → 符号`（[LocalBigramStore.recordSymbol]），
+     *   然后把链**清空**——符号是句子收尾，后面不该再推「！」后面的词；
+     * - 这一次是**纯中文词**（[ChineseWord]）：记 `上一词 → 词`，它成为新的 `prev`；
+     * - ASCII / 空格 / 表情 / 其它：**不记**，链清空（不跨句学）；
+     * - 联想开关关着就不记（关 = 不显示也不学，不留暗地里还在记的悬念）。
+     */
+    private fun learnPair(
+        text: String,
+        committedPinyin: String = "",
+    ) {
+        // 密码框 / 应用声明「不要个性化学习」：一个字都不记，链当场断掉（后面也就不推「下一词」）
+        if (!inputProfile.learn) {
+            predictionChain.clear()
+            return
+        }
+        val previous = LearnableWord.normalize(predictionChain.last)
+        // 开关门在这里：关着就不学（previous 仍要算，但只用来判「有链」）
+        val learnable = if (previous != null && predictionOn()) previous else null
+        val symbol = text.trim().takeIf { SymbolRules.isSymbol(it) }
+        if (symbol != null) {
+            if (learnable != null) {
+                localBigram.recordSymbol(learnable, symbol)
+                if (inputProfile.logText) Timber.d("symbol: $learnable -> $symbol")
+            }
+            predictionChain.clear()
+            return
+        }
+        val word = LearnableWord.normalize(text)
+        if (word == null) {
+            predictionChain.clear()
+            return
+        }
+        if (learnable != null) {
+            localBigram.record(learnable, word)
+            // 同时记录三元组（前前词 + 前词 → 当前词），捕捉更具体的连续语境
+            val history = predictionChain.history()
+            if (history.size >= 2) {
+                val prev1 = history[history.size - 2]
+                localBigram.recordTrigram(prev1, learnable, word)
+            }
+            if (inputProfile.logText) Timber.d("bigram: $learnable -> $word")
+        }
+        localBigram.undemote(word)
+        candidateReranker.recordCommitted(word, committedPinyin)
+        predictionChain.push(word)
+    }
+
+    /** 空闲切进非敏感输入框时，读取光标前末尾汉字补种联想上下文（支持点击已有正文直接续写） */
+    private fun seedPredictionFromEditor() {
+        if (!inputProfile.predict || !inputProfile.learn || asciiMode || inputProfile.numeric || inputProfile.sensitive) return
+        if (composingText.isNotEmpty() || !predictionOn()) return
+        val before =
+            runCatching { currentInputConnection?.getTextBeforeCursor(16, 0)?.toString() }.getOrNull()
+        predictionChain.seedFromEditor(before)
+    }
+
+    /** 「联想」总开关：显示与词对学习共用一个（关 = 不显示、也不学习） */
+    private fun predictionOn(): Boolean =
+        runCatching { RimeCompat.isOn(rime, RimeCompat.PREDICTION) }.getOrDefault(false)
+
+    /** 「智能拼写纠错」总开关：关闭时三层纠错（Rime 容错、落点联合纠错、前文感知纠错）统一静默 */
+    private fun correctionOn(): Boolean =
+        runCatching { RimeCompat.isOn(rime, RimeCompat.CORRECTION) }.getOrDefault(true)
+
+    /**
+     * 现在该给哪几条联想：邮箱 / 网址后缀优先（`@`/域名 `.` 上下文），
+     * 否则走中文下一词联想（组合中、开关关、密码框、没有上一个词 → 空）。
+     */
+    private fun currentLocalPredictions(): List<String> {
+        if (englishComposingActive()) {
+            EnglishSuggester.ensureLoaded(applicationContext)
+            return EnglishSuggester.suggest(englishComposing.toString(), 5)
+        }
+        val email = currentEmailPredictions()
+        if (email.isNotEmpty()) {
+            localEmailActions = email.associateBy { it.display }
+            return email.map { it.display }
+        }
+        localEmailActions = emptyMap()
+        if (!inputProfile.predict) return emptyList()
+        if (composingText.isNotEmpty()) return emptyList()
+        if (!predictionOn()) return emptyList()
+        if (asciiMode) {
+            if (inputProfile.sensitive) return emptyList()
+            val before = runCatching { currentInputConnection?.getTextBeforeCursor(32, 0)?.toString() }.getOrNull()
+            val prev = extractTrailingEnglishWordAfterSpace(before) ?: lastEnglishWord?.takeIf { before?.endsWith(" ") == true }
+            return if (prev != null) EnglishSuggester.predictNext(prev, LOCAL_PREDICT_LIMIT) else emptyList()
+        }
+        // 最近 3 个词的最后一个就是 prev；前面两个给未来的三元组 / 云端来源用，
+        // 本地来源目前只读 prev，不会因为多传而改变结果。链空 = 不给候选。
+        val context = predictionChain.context() ?: return emptyList()
+        return predictionEngine.predict(context, LOCAL_PREDICT_LIMIT)
+    }
+
+    /** 从光标前文本提取「英文词 + 空格」里的英文词，用于英文下一词预测 */
+    private fun extractTrailingEnglishWordAfterSpace(before: String?): String? {
+        if (before.isNullOrEmpty() || !before.endsWith(' ')) return null
+        val trimmed = before.dropLast(1)
+        if (trimmed.isEmpty()) return null
+        var i = trimmed.length - 1
+        while (i >= 0 && (trimmed[i].isLetter() || trimmed[i] == '\'')) {
+            i--
+        }
+        val word = trimmed.substring(i + 1)
+        return word.takeIf { it.isNotEmpty() && it.any { ch -> ch.isLetter() } }
+    }
+
+    /** 邮箱 / 网址后缀候选：只看光标前文本与输入框类型，不依赖中文联想开关 */
+    private fun currentEmailPredictions(): List<EmailDomainPredictionSource.Suggestion> {
+        if (inputProfile.sensitive || !inputProfile.predict) return emptyList()
+        if (composingText.isNotEmpty()) return emptyList()
+        val before =
+            runCatching { currentInputConnection?.getTextBeforeCursor(128, 0)?.toString() }
+                .getOrNull()
+                ?: return emptyList()
+        if (before.isEmpty()) return emptyList()
+        return emailDomainSource.suggest(
+            textBeforeCursor = before,
+            limit = LOCAL_PREDICT_LIMIT,
+            urlMode = isUriInput(),
+        )
+    }
+
+    private fun isUriInput(): Boolean {
+        val type = currentInputEditorInfo?.inputType ?: return false
+        return (type and 0xFF0) == InputType.TYPE_TEXT_VARIATION_URI
+    }
+
+    /**
+     * 载入单字后续表（`assets/shared/predict/char-next.tsv`，约 100 KB / 6000 个首字）。
+     *
+     * 读失败只让这一路闭嘴（空表），并留一条 warning——表是生成物，坏了是打包问题，
+     * 不该让输入法起不来。解析在 `CharNextSource.load` 里做，这里只负责打开资产。
+     */
+    private fun loadCharNext(): CharNextSource =
+        runCatching {
+            assets.open(CharNextSource.ASSET_PATH)
+                .bufferedReader(Charsets.UTF_8)
+                .use { CharNextSource.load(it) }
+        }.getOrElse { error ->
+            Timber.w(error, "char-next 表读取失败，单字补全不可用")
+            CharNextSource.empty()
+        }
+
+    /** 单字前缀词表：读失败只让这一路闭嘴，不阻塞输入法启动 */
+    private fun loadWordPrefix(): WordPrefixPredictionSource =
+        runCatching {
+            assets.open(WordPrefixPredictionSource.ASSET_PATH)
+                .bufferedReader(Charsets.UTF_8)
+                .use { WordPrefixPredictionSource.load(it) }
+        }.getOrElse { error ->
+            Timber.w(error, "word-prefix 表读取失败，单字前缀词不可用")
+            WordPrefixPredictionSource.empty()
+        }
+
+    /** 词库搭配表：读失败只让这一路闭嘴 */
+    private fun loadWordBigram(): WordBigramPredictionSource =
+        runCatching {
+            assets.open(WordBigramPredictionSource.ASSET_PATH)
+                .bufferedReader(Charsets.UTF_8)
+                .use { WordBigramPredictionSource.load(it) }
+        }.getOrElse { error ->
+            Timber.w(error, "word-bigram 表读取失败，词库搭配不可用")
+            WordBigramPredictionSource.empty()
+        }
+
+    /** 通用词级联想表：优先读在线更新目录，缺省回退随包资产，缺失时静默降级为空表 */
+    private fun loadWordNext(): BuiltinWordNextSource {
+        val otaFile = File(filesDir, BuiltinWordNextSource.OTA_REL_PATH)
+        if (otaFile.isFile && otaFile.length() > 0L) {
+            val loaded =
+                runCatching {
+                    otaFile.bufferedReader(Charsets.UTF_8).use { BuiltinWordNextSource.load(it) }
+                }.onFailure { error ->
+                    Timber.w(error, "word-next 在线更新表读取失败，回退内置表")
+                }.getOrNull()
+            if (loaded != null && loaded.size > 0) return loaded
+        }
+        return runCatching {
+            assets.open(BuiltinWordNextSource.ASSET_PATH)
+                .bufferedReader(Charsets.UTF_8)
+                .use { BuiltinWordNextSource.load(it) }
+        }.getOrElse { BuiltinWordNextSource.empty() }
+    }
+
+    /** 后台加载或热重载静态联想表（含在线更新后的 word-next.tsv） */
+    private fun reloadStaticPredictionTables() {
+        scope.launch(Dispatchers.IO) {
+            val charNext = loadCharNext()
+            val wordPrefix = loadWordPrefix()
+            val wordBigram = loadWordBigram()
+            val wordNext = loadWordNext()
+            predictionEngine =
+                SmartPredictionEngine(
+                    sources =
+                        listOf(
+                            LearnedSymbolPredictionSource(localBigram),
+                            RuleSymbolPredictionSource(),
+                            LearnedTrigramPredictionSource(localBigram),
+                            LearnedNextPredictionSource(localBigram),
+                            CharNextPredictionSource(charNext),
+                            wordBigram,
+                            wordNext,
+                            wordPrefix,
+                        ),
+                    isSuppressed = localBigram::isDemoted,
+                )
+        }
+    }
+
+    /** 退格把联想链作废之后：候选栏立刻按「没有上一个词」重画（含展开层收起） */
+    private fun clearPredictionsAfterBackspace() {
+        localPredictions = emptyList()
+        Timber.d("predict chain cleared (backspace) ${predictionChain.describe()}")
+        syncCandidatesToUi()
+    }
+
+    /** 引擎没消化的键转给编辑框：回车走动作、其余按物理键、字符直接上屏 */
+    private fun forwardKeyToEditor(data: RimeMessage.KeyMessage.Data) {
+        val value = data.value.value
+        val keyCode = data.value.keyCode
+        when {
+            value == RimeKeyMapping.RimeKey_Return -> sendEnterToEditor()
+
+            keyCode != KeyEvent.KEYCODE_UNKNOWN -> sendDownUpKeyEvents(keyCode)
+
+            value > 0 -> commitText(value.toChar().toString())
+
+            else -> Timber.w("Unhandled key: $value")
+        }
+    }
+
+    private fun sendEnterToEditor() {
+        val info = currentInputEditorInfo
+        val action = info?.imeOptions?.and(EditorInfo.IME_MASK_ACTION) ?: EditorInfo.IME_ACTION_NONE
+        val ic = currentInputConnection
+        if (ic != null && action != EditorInfo.IME_ACTION_NONE && action != EditorInfo.IME_ACTION_UNSPECIFIED) {
+            ic.performEditorAction(action)
+        } else {
+            sendDownUpKeyEvents(KeyEvent.KEYCODE_ENTER)
+        }
+    }
+    // ---- debug 实测桥（仅 debug APK）：真实 KeyboardView 触摸 → 服务按键 → 引擎 → 候选 ----
+
+    private fun registerInputDebugReceiver() {
+        val receiver =
+            object : BroadcastReceiver() {
+                override fun onReceive(
+                    context: Context?,
+                    intent: Intent?,
+                ) {
+                    if (intent?.action != ACTION_DEBUG_INPUT) return
+                    uiHandler.post { runDebugInputCommand(intent) }
+                }
+            }
+        val filter = IntentFilter(ACTION_DEBUG_INPUT)
+        ContextCompat.registerReceiver(
+            this,
+            receiver,
+            filter,
+            WanwenApplication.PERMISSION_TEST_INPUT_METHOD,
+            null,
+            ContextCompat.RECEIVER_EXPORTED,
+        )
+        debugInputReceiver = receiver
+        Timber.d("debug input receiver registered")
+    }
+
+    private fun placedKeysOf(kb: KeyboardView): List<PlacedKey> {
+        val f = KeyboardView::class.java.getDeclaredField("placedKeys")
+        f.isAccessible = true
+        @Suppress("UNCHECKED_CAST")
+        return f.get(kb) as? List<PlacedKey> ?: emptyList()
+    }
+
+    private fun debugTapKey(ch: Char): Boolean {
+        val kb = keyboardView ?: return false
+        val placed = placedKeysOf(kb)
+        val actionMatch: (KeyAction) -> Boolean =
+            when {
+                ch == '\b' -> { a -> a is KeyAction.Backspace }
+                ch == ' ' -> { a -> a == KeyAction.Space }
+                ch == '\n' -> { a -> a == KeyAction.Enter }
+                keyboardView?.layout === KeyLayout.t9 && ch in '2'..'9' -> { a -> (a as? KeyAction.T9Digit)?.digit == ch.digitToInt() }
+                ch == '\'' -> { a -> a == KeyAction.T9Separator }
+                else -> { a -> (a as? KeyAction.ToRime)?.value == ch.code }
+            }
+        val w = placed.firstOrNull { actionMatch(it.key.action) }
+        if (w == null) {
+            Timber.w("debug-input no key for Chars=$ch layout=${kb.layout.id} placed=${placed.size}")
+            return false
+        }
+        val x = w.rect.centerX()
+        val y = w.rect.centerY()
+        val downTime = SystemClock.uptimeMillis()
+        val props = arrayOf(PointerProperties().apply { id = 0; toolType = MotionEvent.TOOL_TYPE_FINGER })
+        val coords = arrayOf(PointerCoords().apply { this.x = x; this.y = y; pressure = 1f; size = 0.05f })
+        val down = MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, 1, props, coords, 0, 0, 1f, 1f, 0, 0, InputDevice.SOURCE_TOUCHSCREEN, 0)
+        val up = MotionEvent.obtain(downTime, downTime + 24L, MotionEvent.ACTION_UP, 1, props, coords, 0, 0, 1f, 1f, 0, 0, InputDevice.SOURCE_TOUCHSCREEN, 0)
+        val downRet = kb.dispatchTouchEvent(down)
+        val upRet = kb.dispatchTouchEvent(up)
+        Timber.d(
+            "debug-input tap ch=%s rect=[%.1f,%.1f,%.1f,%.1f] size=%.3f down=%s up=%s attached=%s",
+            ch, w.rect.left, w.rect.top, w.rect.right, w.rect.bottom, down.getSize(0), downRet, upRet, kb.isAttachedToWindow,
+        )
+        down.recycle()
+        up.recycle()
+        return true
+    }
+
+    private fun debugHoldKey(ch: Char, holdMs: Long): Boolean {
+        val kb = keyboardView ?: return false
+        val placed = placedKeysOf(kb)
+        val target = if (ch == '\b') placed.firstOrNull { it.key.action is KeyAction.Backspace } ?: return false else return false
+        val x = target.rect.centerX()
+        val y = target.rect.centerY()
+        val t = SystemClock.uptimeMillis()
+        val props = arrayOf(PointerProperties().apply { id = 0; toolType = MotionEvent.TOOL_TYPE_FINGER })
+        val coords = arrayOf(PointerCoords().apply { this.x = x; this.y = y; pressure = 1f; size = 0.05f })
+        val down = MotionEvent.obtain(t, t, MotionEvent.ACTION_DOWN, 1, props, coords, 0, 0, 1f, 1f, 0, 0, InputDevice.SOURCE_TOUCHSCREEN, 0)
+        kb.dispatchTouchEvent(down)
+        down.recycle()
+        uiHandler.postDelayed({
+            val tu = SystemClock.uptimeMillis()
+            val up = MotionEvent.obtain(t, tu, MotionEvent.ACTION_UP, 1, props, coords, 0, 0, 1f, 1f, 0, 0, InputDevice.SOURCE_TOUCHSCREEN, 0)
+            kb.dispatchTouchEvent(up)
+            up.recycle()
+        }, holdMs)
+        return true
+    }
+
+    private fun debugDumpReply(tag: String) {
+        val ic = currentInputConnection
+        val editor =
+            ic?.let { c ->
+                runCatching { c.getSurroundingText(0, 160, 0)?.text?.toString() ?: "" }.getOrNull()
+            } ?: ""
+        val top = candidates.take(6).joinToString("|") { it.text }
+        val schema = runCatching { rime.run { statusCached.schemaId } }.getOrDefault("?")
+        val kb = keyboardView
+        val placed = kb?.let { placedKeysOf(it) } ?: emptyList()
+        val first = placed.firstOrNull()?.rect
+        val last = placed.maxByOrNull { it.rect.right }?.rect
+        Timber.i(
+            "debug-input dump tag=%s layout=%s rows=%d placed=%d oneHand=%s numberRow=%s first=[%.1f,%.1f,%.1f,%.1f] lastRight=%.1f schema=%s pending=%d cands=%d top=%s comp=%s echo=%s editor=%s",
+            tag,
+            kb?.layout?.id,
+            kb?.layout?.rowCount ?: -1,
+            placed.size,
+            settings.oneHand.key,
+            settings.numberRow,
+            first?.left ?: -1f,
+            first?.top ?: -1f,
+            first?.right ?: -1f,
+            first?.bottom ?: -1f,
+            last?.right ?: -1f,
+            schema,
+            pendingKeyCount.get(),
+            candidates.size,
+            top,
+            composingText,
+            echoBuffer.toString(),
+            editor,
+        )
+    }
+
+    private fun runDebugInputCommand(intent: Intent) {
+        val tag = intent.getStringExtra("tag") ?: "default"
+        when (intent.getStringExtra("cmd")) {
+            "layout" -> {
+                val layout = if (intent.getStringExtra("value") == "t9") KeyLayout.t9 else lettersLayout()
+                setLayout(layout)
+                Timber.i("debug-input layout set=%s", layout.id)
+                debugDumpReply(tag)
+            }
+
+            "ascii" -> {
+                setAsciiMode(intent.getStringExtra("value") == "1", oneShot = false)
+                Timber.i("debug-input ascii=%s", asciiMode)
+                debugDumpReply(tag)
+            }
+
+            "type" -> {
+                intent.getStringExtra("layout")?.let { value ->
+                    setLayout(if (value == "t9") KeyLayout.t9 else lettersLayout())
+                }
+                val text = intent.getStringExtra("text") ?: ""
+                val interval = intent.getIntExtra("intervalMs", 8).toLong().coerceAtLeast(0L)
+                Timber.i("debug-input type text=%s interval=%d placed=%d", text, interval, keyboardView?.let { placedKeysOf(it).size } ?: -1)
+                if (interval == 0L) {
+                    // 同步扇出：模拟真机「已排队上的整串按键」，验证 P4 批量吃键
+                    for (ch in text) debugTapKey(ch)
+                    uiHandler.postDelayed({ debugDumpReply(tag) }, 900L)
+                    return
+                }
+                var index = 0
+                fun next() {
+                    if (index >= text.length) {
+                        uiHandler.postDelayed({ debugDumpReply(tag) }, 700L)
+                        return
+                    }
+                    debugTapKey(text[index++])
+                    uiHandler.postDelayed({ next() }, interval)
+                }
+                next()
+            }
+
+            "backspace" -> {
+                val count = intent.getIntExtra("count", 1)
+                val interval = intent.getIntExtra("intervalMs", 120).toLong().coerceAtLeast(4L)
+                var index = 0
+                fun next() {
+                    if (index >= count) {
+                        uiHandler.postDelayed({ debugDumpReply(tag) }, 500L)
+                        return
+                    }
+                    debugTapKey('\b')
+                    index++
+                    uiHandler.postDelayed({ next() }, interval)
+                }
+                next()
+            }
+
+            "hold" -> {
+                val holdMs = intent.getIntExtra("holdMs", 800).toLong().coerceAtLeast(100L)
+                debugDumpReply(tag)
+                debugHoldKey('\b', holdMs)
+                uiHandler.postDelayed({ debugDumpReply("$tag-after-hold") }, holdMs + 500L)
+            }
+
+            "onehand" -> {
+                settings.oneHand =
+                    when (intent.getStringExtra("value")) {
+                        "left" -> OneHandSetting.LEFT
+                        "right" -> OneHandSetting.RIGHT
+                        else -> OneHandSetting.OFF
+                    }
+                applyPreferences()
+                Timber.i("debug-input oneHand=%s", settings.oneHand.key)
+                uiHandler.postDelayed({ debugDumpReply(tag) }, 300L)
+            }
+
+            "numberrow" -> {
+                settings.numberRow = intent.getStringExtra("value") == "1"
+                applyPreferences()
+                if (keyboardView?.layout?.id == KeyLayout.letters.id) setLayout(lettersLayout())
+                Timber.i("debug-input numberRow=%s", settings.numberRow)
+                uiHandler.postDelayed({ debugDumpReply(tag) }, 300L)
+            }
+
+            "scheme" -> {
+                val scheme =
+                    when (intent.getStringExtra("value")) {
+                        "xiaohe" -> com.osfans.trime.wanwen.config.PinyinScheme.XIAOHE
+                        "ziranma" -> com.osfans.trime.wanwen.config.PinyinScheme.ZIRANMA
+                        else -> com.osfans.trime.wanwen.config.PinyinScheme.FULL
+                    }
+                ConfigEngine.setPinyinScheme(scheme, this)
+                scope.launch(engineThread) {
+                    rime.runOnReady { deploy() }
+                    Timber.i("debug-input scheme=%s", scheme.id)
+                    uiHandler.postDelayed({ debugDumpReply(tag) }, 1500L)
+                }
+            }
+
+            "panel" -> {
+                when (intent.getStringExtra("value")) {
+                    "emoji" -> openPanel(PanelKind.EMOJI)
+                    "symbol" -> openPanel(PanelKind.SYMBOL)
+                    "clipboard" -> openPanel(PanelKind.CLIPBOARD)
+                    "phrase" -> openPanel(PanelKind.PHRASE)
+                    else -> closePanel()
+                }
+                uiHandler.postDelayed({ debugDumpReply("$tag-panel") }, 400L)
+            }
+
+            "dump" -> debugDumpReply(tag)
+        }
+    }
+
+    companion object {
+        private const val ACTION_DEBUG_INPUT = "io.github.miscbox.wanwen.debug.INPUT"
+
+        @Volatile
+        private var activeBigram: LocalBigramStore? = null
+
+        @Volatile
+        private var activeService: WanwenImeService? = null
+
+        /** 设置页「联想词库」管理共用服务里同一份内存表，避免两个实例互相覆盖 */
+        fun activeBigramStore(): LocalBigramStore? = activeBigram
+
+        /** 在线更新通用联想词库后热重载内存表，无需重启输入法 */
+        fun reloadPredictionTables(context: Context) {
+            activeService?.reloadStaticPredictionTables()
+        }
+    }
+
+}

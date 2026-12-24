@@ -1,0 +1,300 @@
+{"id": "daily_long-001", "category": "daily_long", "input": "wojintianxiangqugongyuansanbu", "expected": "我今天想去公园散步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-002", "category": "daily_long", "input": "wojintiandasuanzaijiakanshu", "expected": "我今天打算在家看书", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-003", "category": "daily_long", "input": "wojintianzhunbeiquchaoshimaicai", "expected": "我今天准备去超市买菜", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-004", "category": "daily_long", "input": "wojintianxiangheyibeirecha", "expected": "我今天想喝一杯热茶", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-005", "category": "daily_long", "input": "wojintianyaoqugongsikaihui", "expected": "我今天要去公司开会", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-006", "category": "daily_long", "input": "wojintianjuedingzaodianshuijue", "expected": "我今天决定早点睡觉", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-007", "category": "daily_long", "input": "wojintianxiangquchihuoguo", "expected": "我今天想去吃火锅", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-008", "category": "daily_long", "input": "wojintianzhunbeidasaofangjian", "expected": "我今天准备打扫房间", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-009", "category": "daily_long", "input": "wojintianxianggeijialidadianhua", "expected": "我今天想给家里打电话", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-010", "category": "daily_long", "input": "wojintiandasuanchumenpaobu", "expected": "我今天打算出门跑步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-011", "category": "daily_long", "input": "nimingtianxiangqugongyuansanbu", "expected": "你明天想去公园散步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-012", "category": "daily_long", "input": "nimingtiandasuanzaijiakanshu", "expected": "你明天打算在家看书", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-013", "category": "daily_long", "input": "nimingtianzhunbeiquchaoshimaicai", "expected": "你明天准备去超市买菜", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-014", "category": "daily_long", "input": "nimingtianxiangheyibeirecha", "expected": "你明天想喝一杯热茶", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-015", "category": "daily_long", "input": "nimingtianyaoqugongsikaihui", "expected": "你明天要去公司开会", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-016", "category": "daily_long", "input": "nimingtianjuedingzaodianshuijue", "expected": "你明天决定早点睡觉", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-017", "category": "daily_long", "input": "nimingtianxiangquchihuoguo", "expected": "你明天想去吃火锅", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-018", "category": "daily_long", "input": "nimingtianzhunbeidasaofangjian", "expected": "你明天准备打扫房间", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-019", "category": "daily_long", "input": "nimingtianxianggeijialidadianhua", "expected": "你明天想给家里打电话", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-020", "category": "daily_long", "input": "nimingtiandasuanchumenpaobu", "expected": "你明天打算出门跑步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-021", "category": "daily_long", "input": "dajiazhoumoxiangqugongyuansanbu", "expected": "大家周末想去公园散步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-022", "category": "daily_long", "input": "dajiazhoumodasuanzaijiakanshu", "expected": "大家周末打算在家看书", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-023", "category": "daily_long", "input": "dajiazhoumozhunbeiquchaoshimaicai", "expected": "大家周末准备去超市买菜", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-024", "category": "daily_long", "input": "dajiazhoumoxiangheyibeirecha", "expected": "大家周末想喝一杯热茶", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-025", "category": "daily_long", "input": "dajiazhoumoyaoqugongsikaihui", "expected": "大家周末要去公司开会", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-026", "category": "daily_long", "input": "dajiazhoumojuedingzaodianshuijue", "expected": "大家周末决定早点睡觉", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-027", "category": "daily_long", "input": "dajiazhoumoxiangquchihuoguo", "expected": "大家周末想去吃火锅", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-028", "category": "daily_long", "input": "dajiazhoumozhunbeidasaofangjian", "expected": "大家周末准备打扫房间", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-029", "category": "daily_long", "input": "dajiazhoumoxianggeijialidadianhua", "expected": "大家周末想给家里打电话", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-030", "category": "daily_long", "input": "dajiazhoumodasuanchumenpaobu", "expected": "大家周末打算出门跑步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-031", "category": "daily_long", "input": "mamawanshangxiangqugongyuansanbu", "expected": "妈妈晚上想去公园散步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-032", "category": "daily_long", "input": "mamawanshangdasuanzaijiakanshu", "expected": "妈妈晚上打算在家看书", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-033", "category": "daily_long", "input": "mamawanshangzhunbeiquchaoshimaicai", "expected": "妈妈晚上准备去超市买菜", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-034", "category": "daily_long", "input": "mamawanshangxiangheyibeirecha", "expected": "妈妈晚上想喝一杯热茶", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-035", "category": "daily_long", "input": "mamawanshangyaoqugongsikaihui", "expected": "妈妈晚上要去公司开会", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-036", "category": "daily_long", "input": "mamawanshangjuedingzaodianshuijue", "expected": "妈妈晚上决定早点睡觉", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-037", "category": "daily_long", "input": "mamawanshangxiangquchihuoguo", "expected": "妈妈晚上想去吃火锅", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-038", "category": "daily_long", "input": "mamawanshangzhunbeidasaofangjian", "expected": "妈妈晚上准备打扫房间", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-039", "category": "daily_long", "input": "mamawanshangxianggeijialidadianhua", "expected": "妈妈晚上想给家里打电话", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-040", "category": "daily_long", "input": "mamawanshangdasuanchumenpaobu", "expected": "妈妈晚上打算出门跑步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-041", "category": "daily_long", "input": "pengyouxiawuxiangqugongyuansanbu", "expected": "朋友下午想去公园散步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-042", "category": "daily_long", "input": "pengyouxiawudasuanzaijiakanshu", "expected": "朋友下午打算在家看书", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-043", "category": "daily_long", "input": "pengyouxiawuzhunbeiquchaoshimaicai", "expected": "朋友下午准备去超市买菜", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-044", "category": "daily_long", "input": "pengyouxiawuxiangheyibeirecha", "expected": "朋友下午想喝一杯热茶", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-045", "category": "daily_long", "input": "pengyouxiawuyaoqugongsikaihui", "expected": "朋友下午要去公司开会", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-046", "category": "daily_long", "input": "pengyouxiawujuedingzaodianshuijue", "expected": "朋友下午决定早点睡觉", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-047", "category": "daily_long", "input": "pengyouxiawuxiangquchihuoguo", "expected": "朋友下午想去吃火锅", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-048", "category": "daily_long", "input": "pengyouxiawuzhunbeidasaofangjian", "expected": "朋友下午准备打扫房间", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-049", "category": "daily_long", "input": "pengyouxiawuxianggeijialidadianhua", "expected": "朋友下午想给家里打电话", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-050", "category": "daily_long", "input": "pengyouxiawudasuanchumenpaobu", "expected": "朋友下午打算出门跑步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-051", "category": "daily_long", "input": "womenzhongwuxiangqugongyuansanbu", "expected": "我们中午想去公园散步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-052", "category": "daily_long", "input": "womenzhongwudasuanzaijiakanshu", "expected": "我们中午打算在家看书", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-053", "category": "daily_long", "input": "womenzhongwuzhunbeiquchaoshimaicai", "expected": "我们中午准备去超市买菜", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-054", "category": "daily_long", "input": "womenzhongwuxiangheyibeirecha", "expected": "我们中午想喝一杯热茶", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-055", "category": "daily_long", "input": "womenzhongwuyaoqugongsikaihui", "expected": "我们中午要去公司开会", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-056", "category": "daily_long", "input": "womenzhongwujuedingzaodianshuijue", "expected": "我们中午决定早点睡觉", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-057", "category": "daily_long", "input": "womenzhongwuxiangquchihuoguo", "expected": "我们中午想去吃火锅", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-058", "category": "daily_long", "input": "womenzhongwuzhunbeidasaofangjian", "expected": "我们中午准备打扫房间", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-059", "category": "daily_long", "input": "womenzhongwuxianggeijialidadianhua", "expected": "我们中午想给家里打电话", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-060", "category": "daily_long", "input": "womenzhongwudasuanchumenpaobu", "expected": "我们中午打算出门跑步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-061", "category": "daily_long", "input": "tazuotianxiangqugongyuansanbu", "expected": "他昨天想去公园散步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-062", "category": "daily_long", "input": "tazuotiandasuanzaijiakanshu", "expected": "他昨天打算在家看书", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-063", "category": "daily_long", "input": "tazuotianzhunbeiquchaoshimaicai", "expected": "他昨天准备去超市买菜", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-064", "category": "daily_long", "input": "tazuotianxiangheyibeirecha", "expected": "他昨天想喝一杯热茶", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-065", "category": "daily_long", "input": "tazuotianyaoqugongsikaihui", "expected": "他昨天要去公司开会", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-066", "category": "daily_long", "input": "tazuotianjuedingzaodianshuijue", "expected": "他昨天决定早点睡觉", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-067", "category": "daily_long", "input": "tazuotianxiangquchihuoguo", "expected": "他昨天想去吃火锅", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-068", "category": "daily_long", "input": "tazuotianzhunbeidasaofangjian", "expected": "他昨天准备打扫房间", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-069", "category": "daily_long", "input": "tazuotianxianggeijialidadianhua", "expected": "他昨天想给家里打电话", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-070", "category": "daily_long", "input": "tazuotiandasuanchumenpaobu", "expected": "他昨天打算出门跑步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-071", "category": "daily_long", "input": "jiejiezaoshangxiangqugongyuansanbu", "expected": "姐姐早上想去公园散步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-072", "category": "daily_long", "input": "jiejiezaoshangdasuanzaijiakanshu", "expected": "姐姐早上打算在家看书", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-073", "category": "daily_long", "input": "jiejiezaoshangzhunbeiquchaoshimaicai", "expected": "姐姐早上准备去超市买菜", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-074", "category": "daily_long", "input": "jiejiezaoshangxiangheyibeirecha", "expected": "姐姐早上想喝一杯热茶", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-075", "category": "daily_long", "input": "jiejiezaoshangyaoqugongsikaihui", "expected": "姐姐早上要去公司开会", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-076", "category": "daily_long", "input": "jiejiezaoshangjuedingzaodianshuijue", "expected": "姐姐早上决定早点睡觉", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-077", "category": "daily_long", "input": "jiejiezaoshangxiangquchihuoguo", "expected": "姐姐早上想去吃火锅", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-078", "category": "daily_long", "input": "jiejiezaoshangzhunbeidasaofangjian", "expected": "姐姐早上准备打扫房间", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-079", "category": "daily_long", "input": "jiejiezaoshangxianggeijialidadianhua", "expected": "姐姐早上想给家里打电话", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-080", "category": "daily_long", "input": "jiejiezaoshangdasuanchumenpaobu", "expected": "姐姐早上打算出门跑步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-081", "category": "daily_long", "input": "tongshijinwanxiangqugongyuansanbu", "expected": "同事今晚想去公园散步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-082", "category": "daily_long", "input": "tongshijinwandasuanzaijiakanshu", "expected": "同事今晚打算在家看书", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-083", "category": "daily_long", "input": "tongshijinwanzhunbeiquchaoshimaicai", "expected": "同事今晚准备去超市买菜", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-084", "category": "daily_long", "input": "tongshijinwanxiangheyibeirecha", "expected": "同事今晚想喝一杯热茶", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-085", "category": "daily_long", "input": "tongshijinwanyaoqugongsikaihui", "expected": "同事今晚要去公司开会", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-086", "category": "daily_long", "input": "tongshijinwanjuedingzaodianshuijue", "expected": "同事今晚决定早点睡觉", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-087", "category": "daily_long", "input": "tongshijinwanxiangquchihuoguo", "expected": "同事今晚想去吃火锅", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-088", "category": "daily_long", "input": "tongshijinwanzhunbeidasaofangjian", "expected": "同事今晚准备打扫房间", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-089", "category": "daily_long", "input": "tongshijinwanxianggeijialidadianhua", "expected": "同事今晚想给家里打电话", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-090", "category": "daily_long", "input": "tongshijinwandasuanchumenpaobu", "expected": "同事今晚打算出门跑步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-091", "category": "daily_long", "input": "haizimenfangxuehouxiangqugongyuansanbu", "expected": "孩子们放学后想去公园散步", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-092", "category": "daily_long", "input": "haizimenfangxuehoudasuanzaijiakanshu", "expected": "孩子们放学后打算在家看书", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-093", "category": "daily_long", "input": "haizimenfangxuehouzhunbeiquchaoshimaicai", "expected": "孩子们放学后准备去超市买菜", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-094", "category": "daily_long", "input": "haizimenfangxuehouxiangheyibeirecha", "expected": "孩子们放学后想喝一杯热茶", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-095", "category": "daily_long", "input": "haizimenfangxuehouyaoqugongsikaihui", "expected": "孩子们放学后要去公司开会", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-096", "category": "daily_long", "input": "haizimenfangxuehoujuedingzaodianshuijue", "expected": "孩子们放学后决定早点睡觉", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-097", "category": "daily_long", "input": "haizimenfangxuehouxiangquchihuoguo", "expected": "孩子们放学后想去吃火锅", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-098", "category": "daily_long", "input": "haizimenfangxuehouzhunbeidasaofangjian", "expected": "孩子们放学后准备打扫房间", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-099", "category": "daily_long", "input": "haizimenfangxuehouxianggeijialidadianhua", "expected": "孩子们放学后想给家里打电话", "context": "日常口语长句 · 全拼"}
+{"id": "daily_long-100", "category": "daily_long", "input": "haizimenfangxuehoudasuanchumenpaobu", "expected": "孩子们放学后打算出门跑步", "context": "日常口语长句 · 全拼"}
+{"id": "typo_correct-101", "category": "typo_correct", "input": "jintiamtianqi", "expected": "今天天气", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-102", "category": "typo_correct", "input": "mingtianjoan", "expected": "明天见", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-103", "category": "typo_correct", "input": "xirxieni", "expected": "谢谢你", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-104", "category": "typo_correct", "input": "buhapyisi", "expected": "不好意思", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-105", "category": "typo_correct", "input": "neiwenti", "expected": "没问题", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-106", "category": "typo_correct", "input": "hengaocingrenshini", "expected": "很高兴认识你", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-107", "category": "typo_correct", "input": "wingwenyixia", "expected": "请问一下", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-108", "category": "typo_correct", "input": "zenmrhuishi", "expected": "怎么回事", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-109", "category": "typo_correct", "input": "shenmedhihou", "expected": "什么时候", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-110", "category": "typo_correct", "input": "zaonali", "expected": "在哪里", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-111", "category": "typo_correct", "input": "weishenne", "expected": "为什么", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-112", "category": "typo_correct", "input": "zenmenan", "expected": "怎么办", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-113", "category": "typo_correct", "input": "keyoma", "expected": "可以吗", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-114", "category": "typo_correct", "input": "hsode", "expected": "好的", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-115", "category": "typo_correct", "input": "zhidaoke", "expected": "知道了", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-116", "category": "typo_correct", "input": "xinkulr", "expected": "辛苦了", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-117", "category": "typo_correct", "input": "meiguanci", "expected": "没关系", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-118", "category": "typo_correct", "input": "nukeqi", "expected": "不客气", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-119", "category": "typo_correct", "input": "huanyingguanglon", "expected": "欢迎光临", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-120", "category": "typo_correct", "input": "qinhshaodeng", "expected": "请稍等", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-121", "category": "typo_correct", "input": "msshangjiuhao", "expected": "马上就好", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-122", "category": "typo_correct", "input": "zhenhzaichuli", "expected": "正在处理", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-123", "category": "typo_correct", "input": "yijongwancheng", "expected": "已经完成", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-124", "category": "typo_correct", "input": "kuaiuidian", "expected": "快一点", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-125", "category": "typo_correct", "input": "manyodian", "expected": "慢一点", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-126", "category": "typo_correct", "input": "xiapxindian", "expected": "小心点", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-127", "category": "typo_correct", "input": "birzheji", "expected": "别着急", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-128", "category": "typo_correct", "input": "kiayou", "expected": "加油", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-129", "category": "typo_correct", "input": "shengrikuailr", "expected": "生日快乐", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-130", "category": "typo_correct", "input": "ximniankuaile", "expected": "新年快乐", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-131", "category": "typo_correct", "input": "shentijiankanh", "expected": "身体健康", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-132", "category": "typo_correct", "input": "gongzuosjunli", "expected": "工作顺利", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-133", "category": "typo_correct", "input": "yolupingan", "expected": "一路平安", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-134", "category": "typo_correct", "input": "zhuyisnquan", "expected": "注意安全", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-135", "category": "typo_correct", "input": "xaodianxiuxi", "expected": "早点休息", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-136", "category": "typo_correct", "input": "haojaochifan", "expected": "好好吃饭", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-137", "category": "typo_correct", "input": "duojereshui", "expected": "多喝热水", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-138", "category": "typo_correct", "input": "tianqinucuo", "expected": "天气不错", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-139", "category": "typo_correct", "input": "eaimianxiayu", "expected": "外面下雨", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-140", "category": "typo_correct", "input": "jifedaisan", "expected": "记得带伞", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-141", "category": "typo_correct", "input": "shoujimeifian", "expected": "手机没电", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-142", "category": "typo_correct", "input": "shapweidengyixia", "expected": "稍微等一下", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-143", "category": "typo_correct", "input": "womashanghuilsi", "expected": "我马上回来", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-144", "category": "typo_correct", "input": "zhegeduosjaoqian", "expected": "这个多少钱", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-145", "category": "typo_correct", "input": "wingwenxishoujianzainali", "expected": "请问洗手间在哪里", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-146", "category": "typo_correct", "input": "woyaoyineikafei", "expected": "我要一杯咖啡", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-147", "category": "typo_correct", "input": "wonenjidianchufa", "expected": "我们几点出发", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-148", "category": "typo_correct", "input": "lushangxoaoxin", "expected": "路上小心", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-149", "category": "typo_correct", "input": "daolegsosuwo", "expected": "到了告诉我", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-150", "category": "typo_correct", "input": "woxaimenkoudengni", "expected": "我在门口等你", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-151", "category": "typo_correct", "input": "diannaoyoudianla", "expected": "电脑有点卡", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-152", "category": "typo_correct", "input": "wenjianyijongfasong", "expected": "文件已经发送", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-153", "category": "typo_correct", "input": "huiyogaidaoxiawu", "expected": "会议改到下午", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-154", "category": "typo_correct", "input": "shoudaowinghuifu", "expected": "收到请回复", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-155", "category": "typo_correct", "input": "nafanbangwokanyixia", "expected": "麻烦帮我看一下", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-156", "category": "typo_correct", "input": "zhegefanganbuvuo", "expected": "这个方案不错", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-157", "category": "typo_correct", "input": "mingtianshsngwukaihui", "expected": "明天上午开会", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-158", "category": "typo_correct", "input": "jineanyiqichifan", "expected": "今晚一起吃饭", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-159", "category": "typo_correct", "input": "wotongyinidelanfa", "expected": "我同意你的看法", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "typo_correct-160", "category": "typo_correct", "input": "qingbaocholianxi", "expected": "请保持联系", "context": "相邻键手滑纠错 · 单键错拼"}
+{"id": "phrase_abbrev-161", "category": "phrase_abbrev", "input": "zgrm", "expected": "中国人民", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-162", "category": "phrase_abbrev", "input": "rgzn", "expected": "人工智能", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-163", "category": "phrase_abbrev", "input": "jqxx", "expected": "机器学习", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-164", "category": "phrase_abbrev", "input": "sdxx", "expected": "深度学习", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-165", "category": "phrase_abbrev", "input": "jsjkx", "expected": "计算机科学", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-166", "category": "phrase_abbrev", "input": "rjgc", "expected": "软件工程", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-167", "category": "phrase_abbrev", "input": "kysq", "expected": "开源社区", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-168", "category": "phrase_abbrev", "input": "hlw", "expected": "互联网", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-169", "category": "phrase_abbrev", "input": "dsj", "expected": "大数据", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-170", "category": "phrase_abbrev", "input": "yjs", "expected": "云计算", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-171", "category": "phrase_abbrev", "input": "ydzf", "expected": "移动支付", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-172", "category": "phrase_abbrev", "input": "dzsw", "expected": "电子商务", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-173", "category": "phrase_abbrev", "input": "zxjy", "expected": "在线教育", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-174", "category": "phrase_abbrev", "input": "ycbg", "expected": "远程办公", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-175", "category": "phrase_abbrev", "input": "sphy", "expected": "视频会议", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-176", "category": "phrase_abbrev", "input": "znjj", "expected": "智能家居", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-177", "category": "phrase_abbrev", "input": "xnyqc", "expected": "新能源汽车", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-178", "category": "phrase_abbrev", "input": "tsg", "expected": "图书馆", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-179", "category": "phrase_abbrev", "input": "bwg", "expected": "博物馆", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-180", "category": "phrase_abbrev", "input": "dyy", "expected": "电影院", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-181", "category": "phrase_abbrev", "input": "gzsl", "expected": "工作顺利", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-182", "category": "phrase_abbrev", "input": "stjk", "expected": "身体健康", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-183", "category": "phrase_abbrev", "input": "wsry", "expected": "万事如意", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-184", "category": "phrase_abbrev", "input": "xxsc", "expected": "心想事成", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-185", "category": "phrase_abbrev", "input": "ylpa", "expected": "一路平安", "context": "高频短语 · 简拼"}
+{"id": "phrase_abbrev-186", "category": "phrase_abbrev", "input": "jintiantianqibucuo", "expected": "今天天气不错", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-187", "category": "phrase_abbrev", "input": "qingwenxishoujianzainali", "expected": "请问洗手间在哪里", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-188", "category": "phrase_abbrev", "input": "xiexienibangmang", "expected": "谢谢你帮忙", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-189", "category": "phrase_abbrev", "input": "womenmingtianjian", "expected": "我们明天见", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-190", "category": "phrase_abbrev", "input": "zhegefanganhenhao", "expected": "这个方案很好", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-191", "category": "phrase_abbrev", "input": "qingshaodengyixia", "expected": "请稍等一下", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-192", "category": "phrase_abbrev", "input": "mashangjiudao", "expected": "马上就到", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-193", "category": "phrase_abbrev", "input": "zuijingongzuohenmang", "expected": "最近工作很忙", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-194", "category": "phrase_abbrev", "input": "zhoumoyiqichifan", "expected": "周末一起吃饭", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-195", "category": "phrase_abbrev", "input": "jidezaodianxiuxi", "expected": "记得早点休息", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-196", "category": "phrase_abbrev", "input": "waimianzhengzaixiayu", "expected": "外面正在下雨", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-197", "category": "phrase_abbrev", "input": "shoujikuaimeidianle", "expected": "手机快没电了", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-198", "category": "phrase_abbrev", "input": "wenjianyijingfageinile", "expected": "文件已经发给你了", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-199", "category": "phrase_abbrev", "input": "huiyimashangkaishi", "expected": "会议马上开始", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-200", "category": "phrase_abbrev", "input": "nichifanlema", "expected": "你吃饭了吗", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-201", "category": "phrase_abbrev", "input": "lushangzhuyianquan", "expected": "路上注意安全", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-202", "category": "phrase_abbrev", "input": "daolegeiwodadianhua", "expected": "到了给我打电话", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-203", "category": "phrase_abbrev", "input": "woyoujianshiqingxiangwenni", "expected": "我有件事情想问你", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-204", "category": "phrase_abbrev", "input": "qingbachuanghuguanyixia", "expected": "请把窗户关一下", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-205", "category": "phrase_abbrev", "input": "zhelidehuanjinghenhao", "expected": "这里的环境很好", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-206", "category": "phrase_abbrev", "input": "woxiangmaiyibeikafei", "expected": "我想买一杯咖啡", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-207", "category": "phrase_abbrev", "input": "jintianxiabanbijiaozao", "expected": "今天下班比较早", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-208", "category": "phrase_abbrev", "input": "zhegewentibunan", "expected": "这个问题不难", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-209", "category": "phrase_abbrev", "input": "dajiayiqijiayou", "expected": "大家一起加油", "context": "高频短语 · 全拼"}
+{"id": "phrase_abbrev-210", "category": "phrase_abbrev", "input": "zhunishengrikuaile", "expected": "祝你生日快乐", "context": "高频短语 · 全拼"}
+{"id": "tech_proper-211", "category": "tech_proper", "input": "rengongzhineng", "expected": "人工智能", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-212", "category": "tech_proper", "input": "jiqixuexi", "expected": "机器学习", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-213", "category": "tech_proper", "input": "shenduxuexi", "expected": "深度学习", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-214", "category": "tech_proper", "input": "shenjingwangluo", "expected": "神经网络", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-215", "category": "tech_proper", "input": "ziranyuyanchuli", "expected": "自然语言处理", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-216", "category": "tech_proper", "input": "jisuanjishijue", "expected": "计算机视觉", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-217", "category": "tech_proper", "input": "caozuoxitong", "expected": "操作系统", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-218", "category": "tech_proper", "input": "shujuku", "expected": "数据库", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-219", "category": "tech_proper", "input": "bianyiqi", "expected": "编译器", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-220", "category": "tech_proper", "input": "fenbushixitong", "expected": "分布式系统", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-221", "category": "tech_proper", "input": "qukuailian", "expected": "区块链", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-222", "category": "tech_proper", "input": "yunjisuan", "expected": "云计算", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-223", "category": "tech_proper", "input": "rongqibianpai", "expected": "容器编排", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-224", "category": "tech_proper", "input": "weifuwujiagou", "expected": "微服务架构", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-225", "category": "tech_proper", "input": "qianduankaifa", "expected": "前端开发", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-226", "category": "tech_proper", "input": "houduankaifa", "expected": "后端开发", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-227", "category": "tech_proper", "input": "anzhuokaifa", "expected": "安卓开发", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-228", "category": "tech_proper", "input": "zhongwenshurufa", "expected": "中文输入法", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-229", "category": "tech_proper", "input": "kaiyuanruanjian", "expected": "开源软件", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-230", "category": "tech_proper", "input": "banbenkongzhi", "expected": "版本控制", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-231", "category": "tech_proper", "input": "daimashencha", "expected": "代码审查", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-232", "category": "tech_proper", "input": "chixujicheng", "expected": "持续集成", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-233", "category": "tech_proper", "input": "zidonghuaceshi", "expected": "自动化测试", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-234", "category": "tech_proper", "input": "wangluoanquan", "expected": "网络安全", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-235", "category": "tech_proper", "input": "yinsibaohu", "expected": "隐私保护", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-236", "category": "tech_proper", "input": "dayuyanmoxing", "expected": "大语言模型", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-237", "category": "tech_proper", "input": "yuyinshibie", "expected": "语音识别", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-238", "category": "tech_proper", "input": "zhishitupu", "expected": "知识图谱", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-239", "category": "tech_proper", "input": "liangzijisuan", "expected": "量子计算", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-240", "category": "tech_proper", "input": "bianyuanjisuan", "expected": "边缘计算", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-241", "category": "tech_proper", "input": "wulianwang", "expected": "物联网", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-242", "category": "tech_proper", "input": "xunixianshi", "expected": "虚拟现实", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-243", "category": "tech_proper", "input": "zengqiangxianshi", "expected": "增强现实", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-244", "category": "tech_proper", "input": "shuziluansheng", "expected": "数字孪生", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-245", "category": "tech_proper", "input": "chengxuyuan", "expected": "程序员", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-246", "category": "tech_proper", "input": "jiagoushi", "expected": "架构师", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-247", "category": "tech_proper", "input": "chanpinjingli", "expected": "产品经理", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-248", "category": "tech_proper", "input": "beijing", "expected": "北京", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-249", "category": "tech_proper", "input": "shanghai", "expected": "上海", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "tech_proper-250", "category": "tech_proper", "input": "shenzhen", "expected": "深圳", "context": "科技 / 互联网 / 专有名词 · 全拼"}
+{"id": "t9_digits-251", "category": "t9_digits", "input": "64426", "expected": "你好", "context": "九键数字串 · 编码 nihao"}
+{"id": "t9_digits-252", "category": "t9_digits", "input": "5468426", "expected": "今天", "context": "九键数字串 · 编码 jintian"}
+{"id": "t9_digits-253", "category": "t9_digits", "input": "64648426", "expected": "明天", "context": "九键数字串 · 编码 mingtian"}
+{"id": "t9_digits-254", "category": "t9_digits", "input": "842674", "expected": "天气", "context": "九键数字串 · 编码 tianqi"}
+{"id": "t9_digits-255", "category": "t9_digits", "input": "936639264", "expected": "怎么样", "context": "九键数字串 · 编码 zenmeyang"}
+{"id": "t9_digits-256", "category": "t9_digits", "input": "244326", "expected": "吃饭", "context": "九键数字串 · 编码 chifan"}
+{"id": "t9_digits-257", "category": "t9_digits", "input": "7484583", "expected": "睡觉", "context": "九键数字串 · 编码 shuijue"}
+{"id": "t9_digits-258", "category": "t9_digits", "input": "4664986", "expected": "工作", "context": "九键数字串 · 编码 gongzuo"}
+{"id": "t9_digits-259", "category": "t9_digits", "input": "98394", "expected": "学习", "context": "九键数字串 · 编码 xuexi"}
+{"id": "t9_digits-260", "category": "t9_digits", "input": "3426626", "expected": "电脑", "context": "九键数字串 · 编码 diannao"}
+{"id": "t9_digits-261", "category": "t9_digits", "input": "746854", "expected": "手机", "context": "九键数字串 · 编码 shouji"}
+{"id": "t9_digits-262", "category": "t9_digits", "input": "7364968", "expected": "朋友", "context": "九键数字串 · 编码 pengyou"}
+{"id": "t9_digits-263", "category": "t9_digits", "input": "54254", "expected": "家里", "context": "九键数字串 · 编码 jiali"}
+{"id": "t9_digits-264", "category": "t9_digits", "input": "466474", "expected": "公司", "context": "九键数字串 · 编码 gongsi"}
+{"id": "t9_digits-265", "category": "t9_digits", "input": "9839426", "expected": "学校", "context": "九键数字串 · 编码 xuexiao"}
+{"id": "t9_digits-266", "category": "t9_digits", "input": "52334", "expected": "咖啡", "context": "九键数字串 · 编码 kafei"}
+{"id": "t9_digits-267", "category": "t9_digits", "input": "9438", "expected": "衣服", "context": "九键数字串 · 编码 yifu"}
+{"id": "t9_digits-268", "category": "t9_digits", "input": "5498", "expected": "礼物", "context": "九键数字串 · 编码 liwu"}
+{"id": "t9_digits-269", "category": "t9_digits", "input": "7445426", "expected": "时间", "context": "九键数字串 · 编码 shijian"}
+{"id": "t9_digits-270", "category": "t9_digits", "input": "333264", "expected": "地方", "context": "九键数字串 · 编码 defang"}
+{"id": "t9_digits-271", "category": "t9_digits", "input": "93684", "expected": "问题", "context": "九键数字串 · 编码 wenti"}
+{"id": "t9_digits-272", "category": "t9_digits", "input": "22632", "expected": "办法", "context": "九键数字串 · 编码 banfa"}
+{"id": "t9_digits-273", "category": "t9_digits", "input": "944826", "expected": "喜欢", "context": "九键数字串 · 编码 xihuan"}
+{"id": "t9_digits-274", "category": "t9_digits", "input": "524946", "expected": "开心", "context": "九键数字串 · 编码 kaixin"}
+{"id": "t9_digits-275", "category": "t9_digits", "input": "742654264", "expected": "漂亮", "context": "九键数字串 · 编码 piaoliang"}
+{"id": "t9_digits-276", "category": "t9_digits", "input": "7426542645453", "expected": "漂亮极了", "context": "九键数字串 · 编码 piaoliangjile"}
+{"id": "t9_digits-277", "category": "t9_digits", "input": "3842874", "expected": "对不起", "context": "九键数字串 · 编码 duibuqi"}
+{"id": "t9_digits-278", "category": "t9_digits", "input": "634482694", "expected": "没关系", "context": "九键数字串 · 编码 meiguanxi"}
+{"id": "t9_digits-279", "category": "t9_digits", "input": "943943", "expected": "谢谢", "context": "九键数字串 · 编码 xiexie"}
+{"id": "t9_digits-280", "category": "t9_digits", "input": "7464936", "expected": "请问", "context": "九键数字串 · 编码 qingwen"}
+{"id": "t9_digits-281", "category": "t9_digits", "input": "944326", "expected": "知道", "context": "九键数字串 · 编码 zhidao"}
+{"id": "t9_digits-282", "category": "t9_digits", "input": "28926", "expected": "不要", "context": "九键数字串 · 编码 buyao"}
+{"id": "t9_digits-283", "category": "t9_digits", "input": "5394", "expected": "可以", "context": "九键数字串 · 编码 keyi"}
+{"id": "t9_digits-284", "category": "t9_digits", "input": "98926", "expected": "需要", "context": "九键数字串 · 编码 xuyao"}
+{"id": "t9_digits-285", "category": "t9_digits", "input": "9486234", "expected": "准备", "context": "九键数字串 · 编码 zhunbei"}
+{"id": "t9_digits-286", "category": "t9_digits", "input": "524744", "expected": "开始", "context": "九键数字串 · 编码 kaishi"}
+{"id": "t9_digits-287", "category": "t9_digits", "input": "543748", "expected": "结束", "context": "九键数字串 · 编码 jieshu"}
+{"id": "t9_digits-288", "category": "t9_digits", "input": "92624364", "expected": "完成", "context": "九键数字串 · 编码 wancheng"}
+{"id": "t9_digits-289", "category": "t9_digits", "input": "24832", "expected": "出发", "context": "九键数字串 · 编码 chufa"}
+{"id": "t9_digits-290", "category": "t9_digits", "input": "484542", "expected": "回家", "context": "九键数字串 · 编码 huijia"}
+{"id": "t9_digits-291", "category": "t9_digits", "input": "9474", "expected": "一起", "context": "九键数字串 · 编码 yiqi"}
+{"id": "t9_digits-292", "category": "t9_digits", "input": "9426924", "expected": "现在", "context": "九键数字串 · 编码 xianzai"}
+{"id": "t9_digits-293", "category": "t9_digits", "input": "6274264", "expected": "马上", "context": "九键数字串 · 编码 mashang"}
+{"id": "t9_digits-294", "category": "t9_digits", "input": "945464", "expected": "已经", "context": "九键数字串 · 编码 yijing"}
+{"id": "t9_digits-295", "category": "t9_digits", "input": "984546", "expected": "最近", "context": "九键数字串 · 编码 zuijin"}
+{"id": "t9_digits-296", "category": "t9_digits", "input": "33424264", "expected": "非常", "context": "九键数字串 · 编码 feichang"}
+{"id": "t9_digits-297", "category": "t9_digits", "input": "58333", "expected": "觉得", "context": "九键数字串 · 编码 juede"}
+{"id": "t9_digits-298", "category": "t9_digits", "input": "426583", "expected": "感觉", "context": "九键数字串 · 编码 ganjue"}
+{"id": "t9_digits-299", "category": "t9_digits", "input": "9464424", "expected": "应该", "context": "九键数字串 · 编码 yinggai"}
+{"id": "t9_digits-300", "category": "t9_digits", "input": "536364", "expected": "可能", "context": "九键数字串 · 编码 keneng"}

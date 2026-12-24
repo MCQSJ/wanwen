@@ -1,0 +1,11 @@
+# Rime dictionary
+# encoding: utf-8
+# 旧版 import_tables 的兼容空词库，不再同步或默认加载。
+# 上游于 2026-10-15 取消独立联想词库并重新整理词条；
+# 基础词由 rime_mint.base 提供，旧 ext 并非全量合并。
+# 上游说明：https://github.com/amzxyz/rime-wanxiang-data/commit/1f413b4bea5196f0b9c59234569d74934a445954
+---
+name: rime_mint.ext
+version: "2026-10-19"
+sort: by_weight
+...
