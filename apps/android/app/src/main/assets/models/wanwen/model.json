@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "id": "wanwen",
+  "name": "万文统计语言模型",
+  "version": "2026.12.30.c6",
+  "language": "wanwen-distill-v81-gold-zh-hans",
+  "source": {
+    "repo": "wanwen/gram-builder",
+    "ref": "V8.1 gold (V8 gold + drop 今天小/各二级 stubs + restore 各二级学院/单位/部门/学科 + max_homophones=10)",
+    "note": "V8.1 黄金词级语法模型（44.94 MiB / 4,262,764 条）：修复 今天小/各二级 截断残片劫持（jintianxqw→今天星期五、jintianxqe→今天星期二、geerji→个耳机），并配合 max_homophones=10 放通 gaosusfz→高速收费站（mix100 92→93、mix500 470→471，BLIND1 411/500、BLIND2 500/600 零回退）"
+  },
+  "files": [
+    {
+      "path": "payload/wanwen-distill-v81-gold-zh-hans.gram",
+      "size": 47118380,
+      "sha256": "c6713d8936195e2f293986203ad37f64d35c242b3b73659e0e36e41b17164a2b"
+    }
+  ],
+  "params": {
+    "grammar/language": "wanwen-distill-v81-gold-zh-hans",
+    "grammar/collocation_max_length": 8,
+    "grammar/collocation_min_length": 2,
+    "grammar/collocation_penalty": -15,
+    "grammar/non_collocation_penalty": -5,
+    "grammar/weak_collocation_penalty": -100,
+    "grammar/rear_penalty": -10,
+    "translator/contextual_suggestions": false,
+    "translator/max_homophones": 10
+  },
+  "paramsSource": [
+    {
+      "key": "grammar/language",
+      "file": "wanwen-eval-v8.1",
+      "note": "万文自研 V8.1 黄金词级模型（44.94 MiB，4,262,764 条目，BLIND1 411/500、BLIND2 500/600、mix100 93/100）"
+    },
+    {
+      "key": "grammar/collocation_max_length",
+      "file": "wanwen-eval-l2",
+      "note": "与 L2 评测冠军配置一致（252/300 Top-1，269/300 Top-3）"
+    },
+    {
+      "key": "grammar/collocation_min_length",
+      "file": "wanwen-eval-l2",
+      "note": "词级 2 字起配"
+    },
+    {
+      "key": "grammar/collocation_penalty",
+      "file": "wanwen-eval-l2",
+      "note": "与 L2 评测冠军配置一致"
+    },
+    {
+      "key": "grammar/non_collocation_penalty",
+      "file": "wanwen-eval-l2",
+      "note": "与 L2 评测冠军配置一致"
+    },
+    {
+      "key": "grammar/weak_collocation_penalty",
+      "file": "wanwen-eval-l2",
+      "note": "与 L2 评测冠军配置一致"
+    },
+    {
+      "key": "grammar/rear_penalty",
+      "file": "wanwen-eval-l2",
+      "note": "与 L2 评测冠军配置一致（配合模型内 REAR_LOG_OFFSET=-2.5）"
+    },
+    {
+      "key": "translator/contextual_suggestions",
+      "file": "wanwen-policy",
+      "note": "关闭 .gram 零阈值跨上屏前文改写（消除神鬼二象性），跨词前文消歧统一交给带置信门槛的 V7.6_40M 神经语义模型（37.63 MiB INT8，实测 16/16 常见简拼均在 Top-18 内）"
+    },
+    {
+      "key": "translator/max_homophones",
+      "file": "wanwen-eval-v8.1",
+      "note": "压测 8/10/12/16/20 后取甜点 10：放通 gaosusfz→高速收费站、mix100 +1，26 键 P95 34.4→36.6ms（+6%）、T9 P95 持平"
+    }
+  ],
+  "minAppVersion": "0.7.0"
+}

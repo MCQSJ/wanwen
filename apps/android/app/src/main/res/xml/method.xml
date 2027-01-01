@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+SPDX-FileCopyrightText: 2015 - 2026 Rime community
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.osfans.trime.wanwen.MainActivity"
+    android:supportsSwitchingToNextInputMethod="true">
+
+    <!-- Add default system subtype so we can properly set the icon and label -->
+    <subtype android:icon="@mipmap/ic_app_icon"
+        android:imeSubtypeExtraValue="AsciiCapable"
+        android:imeSubtypeMode="keyboard"
+        android:label="@string/trime_app_slogan"
+        android:name="@string/trime_app_name" />
+
+</input-method>

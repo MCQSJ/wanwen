@@ -1,0 +1,8 @@
+# Rime dictionary
+# encoding: utf-8
+# 兼容空占位表（已清理历史 Mintimate 示例词；保留文件以兼容既有 import_tables 顺序）
+---
+name: custom_simple
+version: "2026.12.28"
+sort: by_weight
+...

@@ -1,0 +1,734 @@
+# Rime dictionary
+# encoding: utf-8
+# 万文 L1 错音错字容错表（来自 rime-frost corrections，GPL-3.0）
+---
+name: rime_mint.correlation
+version: "2026.12.29"
+sort: by_weight
+use_preset_vocabulary: false
+columns:
+  - text
+  - code
+  - weight
+  - comment
+...
+纨绔子弟	zhi kua zi di	0	纨(wan)绔(ku)子弟
+馄饨	hun dun	0	馄(hun)饨(tun)
+主角	zhu jiao	0	zhǔ jué
+角色	jiao se	0	jué sè
+说服	shui fu	0	shuō fú
+道行	dao hang	0	dào heng
+模样	mo yang	0	mú yàng
+有模有样	you mo you yang	0	yǒu mú yǒu yàng
+一模一样	yi mo yi yang	0	yī mú yī yàng
+装模作样	zhuang mo zuo yang	0	zhuāng mú zuò yàng
+人模狗样	ren mo gou yang	0	rén mú gǒu yàng
+阿弥陀佛	a mi tuo fo	0	ē mí tuó fó
+南无阿弥陀佛	na mo a mi tuo fo	0	nā mó ē mí tuó fó
+南无阿弥陀佛	nan wu a mi tuo fo	0	nā mó ē mí tuó fó
+南无阿弥陀佛	nan wu e mi tuo fo	0	nā mó ē mí tuó fó
+槟榔	bin lang	0	bīng láng
+弄堂	nong tang	0	lòng táng
+心宽体胖	xin kuan ti pang	0	xīn kuān tǐ pán
+埋怨	mai yuan	0	mán yuàn
+虚与委蛇	xu yu wei she	0	xū yǔ wēi yí
+木讷	mu na	0	mù nè
+独乐乐	du le le	0	dú yuè lè
+众乐乐	zhong le le	0	zhòng yuè lè
+荨麻	xun ma	0	qián má
+荨麻疹	qian ma zhen	0	xún má zhěn
+模具	mo ju	0	mú jù
+草薙	cao zhi	0	cǎo tì
+草薙京	cao zhi jing	0	cǎo tì jīng
+草薙剑	cao zhi jian	0	cǎo tì jiàn
+贾平凹	jia ping ao	0	jiǎ píng wā
+雪佛兰	xue fo lan	0	xuě fú lán
+强劲	qiang jin	0	qiáng jìng
+胴体	tong ti	0	dòng tǐ
+力能扛鼎	li neng kang ding	0	lì néng gāng dǐng
+鸭绿江	ya lv jiang	0	yā lù jiāng
+大腹便便	da fu bian bian	0	dà fù pián pián
+卡脖子	ka bo zi	0	qiǎ bó zi
+掺和	chan he	0	chān huo
+掺和	can huo	0	chān huo
+称职	cheng zhi	0	chèn zhí
+太行山	tai xing shan	0	tài háng shān
+歇斯底里	jie si di li	0	xiē sī dǐ lǐ
+发酵	fa xiao	0	fā jiào
+酵母菌	xiao mu jun	0	jiào mǔ jūn
+殷红	yin hong	0	yān hóng
+暖和	nuan he	0	nuǎn huo
+模棱两可	mo ling liang ke	0	mó léng liǎng kě
+鄱阳湖	pan yang hu	0	pó yáng hú
+脖颈	bo jing	0	bó gěng
+脖颈儿	bo jing er	0	bó gěng er
+牛皮癣	niu pi xian	0	niú pí xuǎn
+花斑癣	hua ban xian	0	huā bān xuǎn
+体癣	ti xian	0	tǐ xuǎn
+股癣	gu xian	0	gǔ xuǎn
+脚癣	jiao xian	0	jiǎo xuǎn
+足癣	zu xian	0	zú xuǎn
+结扎	jie zha	0	jié zā
+海参崴	hai shen wei	0	hǎi shēn wǎi
+厚朴	hou pu	0	hòu pò
+大宛马	da wan ma	0	dà yuān mǎ
+龇牙	ci ya	0	zī yá
+龇着牙	ci zhe ya	0	zī zhe yá
+龇牙咧嘴	ci ya lie zui	0	zī yá liě zuǐ
+头皮屑	tou pi xue	0	tóu pí xiè
+偌大	nuo da	0	偌(ruò)大
+饮鸩解渴	yin jiu jie ke	0	饮鸩(zhèn)解渴
+宫商角徵羽	gong shang jiao zhi yu	0	宫商角(jué)徵羽
+氙气灯	shan qi deng	0	氙(xiān)气灯
+氙气大灯	shan qi da deng	0	氙(xiān)气大灯
+氙气手电筒	shan qi shou dian tong	0	氙(xiān)气手电筒
+应该	yin gai	0	应(yīng)该
+粘贴	nian tie	0	粘(zhān)贴
+高句丽	gao ju li	0	高句(gōu)丽
+角斗士	jiao dou shi	0	角(jué)斗士
+缩砂密	suo sha mi	0	缩(sù)砂密
+榅桲	wen bo	0	wēn po
+荸荠	bi ji	0	bí qi
+柔荑	rou yi	0	柔荑(tí)
+柔荑花序	rou yi hua xu	0	柔荑(tí)花序
+手如柔荑	shou ru rou yi	0	手如柔荑(tí)
+温庭筠	wen ting jun	0	温庭筠(yún)
+三昧真火	san wei zhen huo	0	三昧(mèi)真火
+青𬞟之末	qing ping zhi mo	0	青𬞟(pín)之末
+起于青𬞟之末	qi yu qing ping zhi mo	0	起于青𬞟(pín)之末
+风起于青𬞟之末	feng qi yu qing ping zhi mo	0	风起于青𬞟(pín)之末
+优惠券	you hui juan	0	优惠券(quàn)
+拱券	gong quan	0	gǒng xuàn
+哺乳	pu ru	0	bǔ rǔ
+脑卒中	nao zu zhong	0	nǎo cù zhòng
+潟湖	xie hu	0	xì hú
+果脯	guo pu	0	guǒ fǔ
+肉脯	rou pu	0	ròu fǔ
+白𬶨豚	bai qi tun	0	bái jì tún
+罄竹难书	xin zhu nan shu	0	馨(罄qing)竹难书
+不胜感激	bu shen gan ji	0	不甚(胜sheng)感激
+烦不胜烦	fan bu shen fan	0	烦不甚(胜sheng)烦
+防不胜防	fang bu shen fang	0	防不甚(胜sheng)防
+饮鸩止渴	yin jiu zhi ke	0	饮鸠(鸩zhen)止渴
+模板	mo ban	0	模(mu)板
+胡茬	hu zha	0	胡渣(茬cha)
+阈值	fa zhi	0	阀(阈yu)值
+咖喱	ka li	0	咖哩(喱li)
+感慨	gan gai	0	感概(慨kai)
+曾经	ceng jin	0	曾今(经jing)
+掺和	can he	0	掺(chan)和(huo)
+搅和	jiao he	0	搅(jiao)和(huo)
+神祇	shen zhi	0	神祗(祇qi)
+黏腻	zhan ni	0	粘(黏nian)腻
+黏膜	zhan mo	0	粘(黏nian)膜
+黏人	zhan ren	0	粘(黏nian)人
+胃黏膜	wei zhan mo	0	胃粘(黏nian)膜
+鼻黏膜	bi zhan mo	0	鼻粘(黏nian)膜
+烘焙	hong pei	0	烘培(焙bei)
+非常	hui chang	0	灰(非fei)常
+仿佛	pang fo	0	彷(仿fang)佛
+崩溃	ben kui	0	奔(崩beng)溃
+钮祜禄	niu gu lu	0	钮钴(祜hu)禄
+钮祜禄氏	niu gu lu shi	0	钮钴(祜hu)禄氏
+血脉偾张	xue mai ben zhang	0	血脉贲(偾fen)张
+黏合	zhan he	0	粘(黏nian)合
+一刹那	yi sha na	0	一霎(刹cha)那
+乐此不疲	le ci bu bi	0	乐此不彼(疲pi)
+堂吉诃德	tang ji ke de	0	堂吉柯(诃he)德
+叱咤风云	chi cha feng yun	0	叱诧(咤zha)风云
+艾宾浩斯	ai bin hao sen	0	艾宾浩森(斯si)
+胆战心惊	dan chan xin jing	0	胆颤(战zhan)心惊
+自上而下	zhi shang er xia	0	至(自zi)上而下
+黏性流体	zhan xing liu ti	0	粘(黏nian)性流体
+施瓦辛格	si wa xin ge	0	斯(施shi)瓦辛格
+损人利己	sun ren li yi	0	损人利已(己ji)
+源远流长	yuan yuan liu zhang	0	渊(源yuan)远流长
+黏附分子	zhan fu fen zi	0	粘(黏nian)附分子
+迫不得已	po bu de ji	0	迫不得己(已yi)
+黏黏糊糊	zhan zhan hu hu	0	粘(黏nian)粘(黏nian)糊糊
+黏膜免疫	zhan mo mian yi	0	粘(黏nian)膜免疫
+施瓦辛格	shi wa xing ge	0	施瓦星(辛xin)格
+丰臣秀吉	feng cheng xiu ji	0	丰成(臣chen)秀吉
+柯伊伯带	ke yi bai dai	0	柯伊柏(伯bo)带
+伯恩斯坦	bo en shi tan	0	伯恩施(斯si)坦
+亚里士多德	li shi duo de	0	里士多德(亚里士多德 ya li shi duo de)
+玛格丽特	ma jia lei te	0	玛加(格ge)蕾(丽li)特
+亚历山大	a li shan da	0	阿(亚ya)历山大
+布伦塔诺	bu lun tan nuo	0	布伦坦(塔ta)诺
+表观黏度	biao guan zhan du	0	表观粘(黏nian)度
+刹那间	sha na jian	0	霎(刹cha)那间
+奥伯伦	ao bai lun	0	奥柏(伯bo)伦
+黏性力	zhan xing li	0	粘(黏nian)性力
+刹那	sha na	0	霎(刹cha)那
+螺蛳粉	luo shi fen	0	螺狮(蛳si)粉
+黏合力	zhan he li	0	粘(黏nian)合力
+高黏度	gao zhan du	0	高粘(黏nian)度
+两个	lia ge	0	俩(两liang)个
+那个	nei ge	0	内(那na)个
+按捺	an nai	0	按耐(捺nà)
+按捺不住	an nai bu zhu	0	按耐(捺nà)不住
+血脉贲张	xue mai pen zhang	0	血脉喷张 | 血脉贲(bēn)张 | 血脉偾(fèn)张
+血脉偾张	xue mai pen zhang	0	血脉喷张 | 血脉贲(bēn)张 | 血脉偾(fèn)张
+摩羯座	mo xie zuo	0	魔蝎(摩羯jié)座
+㹴犬	geng quan	0	梗犬(㹴犬)
+# 高频日常前后鼻音 / 平翘舌易混读音兜底（低权重，确保精确高频词优先）
+英文	yin wen	100
+因为	ying wei	0
+已经	yi jin	0
+电影	dian yin	0
+声音	sheng ying	0
+欢迎	huan yin	0
+环境	huan jin	0
+肯定	ken din	0
+一定	yi din	0
+决定	jue din	0
+影响	yin xiang	0
+进行	jin xin	0
+经常	jin chang	0
+今天	jing tian	0
+明天	min tian	0
+事情	shi qin	0
+心情	xin qin	0
+情况	qin kuang	0
+清楚	qin chu	0
+安静	an jin	0
+干净	gan jin	0
+朋友	pen you	0
+可能	ke nen	0
+怎么	zeng me	0
+真的	zheng de	0
+正在	zen zai	0
+认真	ren zeng	0
+问题	weng ti	0
+感觉	gang jue	0
+当然	dan ran	0
+反正	fan zen	0
+放心	fang xing	0
+开心	kai xing	0
+担心	dan xing	0
+原因	yuan ying	0
+新闻	xing wen	0
+信息	xing xi	0
+什么	se me	0
+这么	ze me	0
+时候	si hou	0
+时间	si jian	0
+知道	zi dao	0
+但是	dan si	0
+# 高频合法音节前后鼻音 / 平翘舌扩展兜底（严格低权，保护精确首位）
+爱情	ai qin	10
+按照	an zao	0
+按照	ang zhao	0
+版本	ban beng	0
+帮助	ban zhu	100
+报名	bao min	66
+保证	bao zhen	100
+北京	bei jin	100
+背景	bei jin	100
+本人	ben reng	0
+本身	ben sen	0
+本身	ben sheng	100
+本科	beng ke	0
+本来	beng lai	0
+本人	beng ren	0
+本身	beng shen	0
+毕竟	bi jin	100
+变成	bian chen	0
+表明	biao min	0
+表情	biao qin	39
+表现	biao xiang	100
+别人	bie reng	0
+并不	bin bu	0
+病毒	bin du	0
+并非	bin fei	0
+并且	bin qie	0
+病人	bin ren	0
+冰箱	bin xiang	0
+并在	bin zai	0
+部分	bu feng	83
+不仅	bu jing	100
+不能	bu nen	18
+不是	bu si	100
+才能	cai nen	0
+产品	can pin	36
+产生	can sheng	29
+曾经	cen jing	0
+成为	ceng wei	100
+才能	chai neng	0
+场景	chan jing	14
+产品	chan ping	16
+产生	chan seng	10
+产生	chan shen	71
+场景	chang jin	30
+产品	chang pin	0
+产生	chang sheng	100
+成本	chen ben	0
+程度	chen du	74
+成功	chen gong	42
+成绩	chen ji	100
+成了	chen le	91
+城市	chen shi	100
+成为	chen wei	20
+成本	cheng beng	0
+重新	chong xing	66
+出现	chu xiang	0
+创新	chuang xing	0
+存在	chun zai	0
+促进	cu jing	0
+除了	cu le	46
+出现	cu xian	34
+存在	cun zhai	25
+答案	da ang	0
+当年	dan nian	0
+当年	dang niang	0
+当然	dang rang	0
+当时	dang si	0
+导致	dao zi	100
+等等	den deng	0
+等等	deng den	0
+地方	di fan	0
+都能	dou nen	0
+都是	dou si	0
+对方	dui fan	0
+对应	dui yin	21
+而是	er si	100
+而言	er yang	0
+发明	fa min	0
+发生	fa shen	10
+发现	fa xiang	37
+发行	fa xin	48
+发音	fa ying	25
+发展	fa zan	17
+发展	fa zhang	100
+方法	fan fa	100
+方面	fan mian	100
+方式	fan shi	100
+方向	fan xiang	100
+反应	fan yin	100
+反正	fan zhen	100
+方式	fang si	100
+方向	fang xian	100
+非常	fei cang	0
+非常	fei chan	0
+分享	fen xian	26
+风险	fen xian	26
+分钟	fen zong	0
+粉丝	feng si	86
+分析	feng xi	100
+分享	feng xiang	100
+风险	feng xiang	100
+分钟	feng zhong	82
+附近	fu jing	48
+父亲	fu qing	59
+改进	gai jing	0
+概念	gai niang	0
+感情	gan qin	0
+钢琴	gang qing	0
+个人	ge reng	0
+各种	ge zong	0
+根本	gen beng	0
+更多	gen duo	0
+更加	gen jia	10
+更是	gen shi	10
+更新	gen xin	0
+根本	geng ben	0
+根据	geng ju	100
+更新	geng xing	0
+功能	gong nen	0
+工作	gong zhuo	10
+故事	gu si	28
+关注	guan zu	0
+关系	guang xi	100
+关于	guang yu	58
+关注	guang zhu	47
+过程	guo chen	0
+还能	hai nen	0
+还是	hai si	100
+孩子	hai zhi	51
+行业	han ye	100
+好像	hao xian	100
+核心	he xing	17
+很难	hen nang	0
+很多	heng duo	0
+很高	heng gao	0
+很好	heng hao	0
+很难	heng nan	0
+环境	huang jing	49
+黄金	huang jing	49
+回应	hui yin	100
+或者	huo ze	36
+基本	ji beng	0
+疾病	ji bin	0
+基础	ji cu	100
+基金	ji jing	100
+技能	ji nen	0
+技术	ji su	100
+基因	ji ying	10
+简单	jian dang	50
+简单	jiang dan	0
+建议	jiang yi	100
+精彩	jin cai	10
+警察	jin cha	0
+景点	jin dian	100
+经典	jin dian	100
+京东	jin dong	47
+经过	jin guo	100
+经济	jin ji	100
+仅仅	jin jing	100
+经历	jin li	100
+今年	jin niang	0
+精品	jin pin	10
+竟然	jin ran	56
+精神	jin shen	100
+镜头	jin tou	100
+经验	jin yan	100
+经营	jin ying	29
+竞争	jin zheng	15
+精准	jin zhun	0
+进步	jing bu	100
+经常	jing chan	0
+金额	jing e	72
+进而	jing er	0
+进攻	jing gong	100
+尽管	jing guan	100
+仅仅	jing jin	100
+进来	jing lai	0
+进了	jing le	100
+尽量	jing liang	100
+精灵	jing lin	0
+今年	jing nian	77
+近期	jing qi	100
+金融	jing rong	20
+进入	jing ru	10
+金属	jing shu	58
+进行	jing xing	100
+经验	jing yang	100
+紧张	jing zhang	100
+就能	jiu nen	0
+就是	jiu si	100
+就行	jiu xin	100
+剧情	ju qin	0
+开始	kai si	92
+看看	kan kang	0
+看到	kang dao	0
+看看	kang kan	0
+课程	ke chen	29
+可是	ke si	100
+肯定	keng ding	0
+空间	kong jiang	100
+来看	lai kang	0
+来说	lai suo	0
+老板	lao bang	10
+老师	lao si	100
+类型	lei xin	0
+冷静	leng jin	0
+理性	li xin	100
+两个	lian ge	100
+练习	liang xi	36
+联系	liang xi	36
+领导	lin dao	37
+灵魂	lin hun	0
+灵活	lin huo	0
+另外	lin wai	0
+领域	lin yu	100
+流程	liu chen	14
+流行	liu xin	100
+路径	lu jin	0
+论文	lun weng	0
+每年	mei niang	12
+面临	mian ling	0
+明白	min bai	0
+名称	min cheng	0
+命令	min ling	0
+明明	min ming	0
+明确	min que	0
+明显	min xian	0
+明星	min xing	0
+命运	min yun	10
+名字	min zi	0
+命令	ming lin	0
+明明	ming min	0
+明星	ming xin	0
+民族	ming zu	0
+模式	mo si	77
+模型	mo xin	0
+目前	mu qiang	36
+母亲	mu qing	0
+那种	na zong	0
+男性	nan xin	0
+内心	nei xing	56
+能够	nen gou	0
+能力	nen li	0
+你们	ni meng	0
+年龄	nian lin	0
+年轻	nian qin	0
+女性	nv xin	0
+排名	pai min	0
+批评	pi pin	0
+评估	pin gu	0
+苹果	pin guo	22
+平衡	pin heng	0
+评价	pin jia	0
+平均	pin jun	0
+评论	pin lun	10
+屏幕	pin mu	10
+平时	pin shi	0
+平台	pin tai	0
+拼音	pin ying	0
+频率	ping lv	0
+品牌	ping pai	0
+拼音	ping yin	0
+品质	ping zhi	100
+其实	qi si	100
+其中	qi zong	46
+强行	qiang xin	11
+青春	qin chun	0
+情感	qin gan	0
+情怀	qin huai	23
+情节	qin jie	85
+请求	qin qiu	0
+轻松	qin song	0
+清晰	qin xi	100
+情绪	qin xu	0
+情况	qing kuan	10
+亲戚	qing qi	100
+让你	ran ni	0
+让人	ran ren	0
+让我	ran wo	0
+然而	rang er	0
+然后	rang hou	0
+让人	rang reng	0
+热情	re qin	0
+人们	ren meng	0
+仍然	ren ran	10
+人生	ren shen	100
+人的	reng de	85
+任何	reng he	0
+人家	reng jia	0
+人类	reng lei	0
+人们	reng men	0
+人生	reng sheng	0
+认为	reng wei	100
+人物	reng wu	16
+任务	reng wu	16
+认知	reng zhi	0
+日本	ri beng	0
+如今	ru jing	100
+入门	ru meng	46
+软件	ruan jiang	0
+三星	san xin	48
+上的	sang de	24
+上面	sang mian	0
+设计	se ji	0
+什么	sen me	0
+甚至	sen zhi	0
+生活	seng huo	0
+上的	shan de	100
+上面	shan mian	31
+商品	shang ping	0
+摄影	she yin	0
+身份	shen feng	49
+生活	shen huo	38
+申请	shen qin	0
+声音	shen yin	83
+甚至	shen zi	100
+什么	sheng me	0
+生命	sheng min	38
+申请	sheng qing	16
+身上	sheng shang	44
+身体	sheng ti	12
+甚至	sheng zhi	100
+市场	shi cang	0
+市场	shi chan	22
+时间	shi jiang	100
+视频	shi ping	67
+适应	shi yin	100
+首先	shou xiang	100
+属性	shu xin	100
+水平	shui pin	0
+虽然	shui ran	0
+说明	shuo min	0
+所以	shuo yi	0
+所有	shuo you	100
+市场	si chang	79
+是否	si fou	10
+世界	si jie	46
+视频	si pin	10
+事情	si qing	40
+使用	si yong	22
+首先	sou xian	0
+数据	su ju	0
+属于	su yu	100
+水平	sui ping	27
+虽然	sui rang	0
+他们	ta meng	0
+它们	ta meng	0
+特性	te xin	0
+提升	ti shen	100
+提醒	ti xin	10
+题型	ti xin	10
+体验	ti yang	0
+题主	ti zu	0
+同时	tong si	100
+同样	tong yan	16
+投资	tou zhi	100
+途径	tu jin	100
+推荐	tui jiang	0
+完成	wan chen	0
+往往	wan wang	33
+网站	wan zhan	0
+完整	wan zhen	0
+完成	wang cheng	81
+玩家	wang jia	100
+完全	wang quan	100
+往往	wang wan	0
+网站	wang zhang	0
+文明	wen min	0
+文章	wen zang	0
+文章	wen zhan	10
+稳定	weng ding	0
+文化	weng hua	0
+文章	weng zhang	0
+文字	weng zi	0
+我们	wo meng	0
+我是	wo si	100
+物品	wu ping	12
+喜欢	xi huang	0
+希望	xi wan	100
+吸引	xi ying	26
+相对	xian dui	100
+相关	xian guan	30
+项目	xian mu	100
+想要	xian yao	100
+现在	xian zhai	0
+相关	xiang guang	0
+相信	xiang xing	100
+相应	xiang yin	34
+现在	xiang zai	100
+效应	xiao yin	99
+形成	xin cheng	100
+幸福	xin fu	100
+性格	xin ge	100
+性能	xin neng	0
+兴趣	xin qu	100
+形式	xin shi	100
+行为	xin wei	100
+形状	xin zhuang	20
+形成	xing chen	100
+新的	xing de	100
+心理	xing li	100
+心里	xing li	100
+芯片	xing pian	60
+心情	xing qing	100
+信任	xing ren	100
+欣赏	xing shang	15
+新手	xing shou	0
+信仰	xing yang	62
+心中	xing zhong	0
+薪资	xing zi	100
+选择	xuan zhe	35
+学生	xue seng	0
+学生	xue shen	100
+训练	xun liang	10
+研究	yang jiu	100
+邀请	yao qin	10
+也能	ye nen	0
+也是	ye si	27
+一般	yi bang	100
+一次	yi chi	83
+意见	yi jiang	100
+一年	yi niang	54
+以前	yi qiang	100
+疫情	yi qin	0
+以上	yi sang	0
+以上	yi shan	100
+一样	yi yan	100
+一种	yi zong	40
+因此	yin chi	0
+应当	yin dang	24
+应对	yin dui	0
+英国	yin guo	100
+硬件	yin jian	100
+影片	yin pian	0
+英雄	yin xiong	0
+英语	yin yu	250
+因此	ying ci	0
+引导	ying dao	17
+银行	ying hang	14
+饮料	ying liao	0
+引起	ying qi	100
+引入	ying ru	48
+银色	ying se	0
+音色	ying se	0
+因素	ying su	63
+影响	ying xian	57
+音乐	ying yue	14
+有人	you reng	0
+于是	yu si	14
+语言	yu yang	26
+运行	yun xin	0
+运营	yun yin	0
+造成	zao chen	100
+造型	zao xin	100
+这个	ze ge	0
+这里	ze li	0
+这些	ze xie	11
+这样	ze yang	0
+这种	ze zhong	0
+真的	zen de	40
+增加	zen jia	0
+真正	zen zheng	0
+整个	zeng ge	0
+怎样	zeng yang	51
+招聘	zhao ping	62
+这是	zhe si	100
+这样	zhe yan	100
+这种	zhe zong	10
+正常	zhen chang	43
+政府	zhen fu	100
+整个	zhen ge	25
+怎么	zhen me	0
+证明	zhen ming	100
+正在	zhen zai	61
+真正	zhen zeng	0
+真正	zhen zhen	100
+政治	zhen zhi	100
+正常	zheng chan	0
+针对	zheng dui	100
+证明	zheng min	0
+自己	zhi ji	100
+之间	zhi jiang	100
+质量	zhi lian	100
+只能	zhi nen	100
+之前	zhi qiang	93
+至少	zhi sao	0
+只是	zhi si	100
+专门	zhuan meng	0
+状态	zhuan tai	11
+专业	zhuang ye	0
+最后	zhui hou	0
+最终	zhui zhong	0
+作品	zhuo pin	0
+作为	zhuo wei	0
+左右	zhuo you	100
+支持	zi chi	63
+之后	zi hou	10
+知乎	zi hu	0
+之间	zi jian	100
+直接	zi jie	100
+资金	zi jing	29
+只能	zi neng	12
+之前	zi qian	44
+自然	zi rang	0
+至少	zi shao	19
+自身	zi sheng	100
+只要	zi yao	0
+至于	zi yu	100
+中的	zong de	100
+中国	zong guo	0
+主要	zu yao	0
+专业	zuan ye	0
+最近	zui jing	10
+最新	zui xing	100
+最终	zui zong	0
+作品	zuo ping	0

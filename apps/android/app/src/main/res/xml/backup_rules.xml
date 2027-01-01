@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="wanwen_account.xml" />
+    <exclude domain="sharedpref" path="wanwen_ai.xml" />
+    <exclude domain="sharedpref" path="wanwen_stats.xml" />
+    <exclude domain="sharedpref" path="wanwen_settings.xml" />
+    <exclude domain="file" path="wanwen_userdict.json" />
+    <exclude domain="file" path="wanwen_bigram.json" />
+</full-backup-content>

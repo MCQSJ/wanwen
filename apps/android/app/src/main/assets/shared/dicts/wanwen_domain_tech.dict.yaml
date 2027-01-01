@@ -1,0 +1,372 @@
+# Rime dictionary
+# encoding: utf-8
+# 万文 L2 科技与数码专题（大众数码/办公专名，硬核 AI/开发术语已拆至 L3 dev_ai 市场包，权重封顶 220，GPL-3.0）
+---
+name: wanwen_domain_tech
+version: "2026.12.29.7"
+sort: by_weight
+use_preset_vocabulary: false
+...
+阿里通义	a li tong yi	200
+阿里云百炼	a li yun bai lian	200
+矮轴	ai zhou	160
+矮轴键盘	ai zhou jian pan	165
+百瓦快充	bai wa kuai chong	165
+百小应	bai xiao ying	200
+版本历史	ban ben li shi	170
+半画幅	ban hua fu	180
+北斗卫星消息	bei dou wei xing xiao xi	170
+必剪	bi jian	150
+边缘计算	bian yuan ji suan	200
+标准变焦	biao zhun bian jiao	160
+冰川电池	bing chuan dian chi	155
+测试覆盖率	ce shi fu gai lv	200
+测试线	ce shi xian	92
+插混车	cha hun che	180
+查找设备	cha zhao she bei	170
+产品原型	chan pin yuan xing	180
+超瓷晶面板	chao ci jing mian ban	160
+超级小爱	chao ji xiao ai	165
+超频	chao ping	200
+超声波指纹	chao sheng bo zhi wen	175
+超声指纹	chao sheng zhi wen	165
+车载无线充	che zai wu xian chong	165
+车载支架	che zai zhi jia	175
+城市领航	cheng shi ling hang	175
+纯电车	chun dian che	190
+纯视觉方案	chun shi jue fang an	160
+磁吸充电宝	ci xi chong dian bao	180
+磁吸卡包	ci xi ka bao	160
+磁吸快充	ci xi kuai chong	175
+磁吸支架	ci xi zhi jia	170
+磁轴键盘	ci zhou jian pan	175
+大底主摄	da di zhu she	165
+大折叠	da zhe die	170
+带鱼屏	dai yu ping	170
+氮化镓	dan hua jia	195
+氮化镓充电头	dan hua jia chong dian tou	170
+刀片电池	dao pian dian chi	195
+等深四曲屏	deng shen si qu ping	160
+低代码开发	di dai ma kai fa	200
+电池柜	dian chi gui	90
+电力猫	dian li mao	165
+电容麦	dian rong mai	165
+电子书阅读器	dian zi shu yue du qi	160
+电子外后视镜	dian zi wai hou shi jing	160
+钉钉文档	ding ding wen dang	170
+定焦镜头	ding jiao jing tou	180
+动圈麦	dong quan mai	160
+动态照片	dong tai zhao pian	175
+豆包爱学	dou bao ai xue	200
+豆包电脑版	dou bao dian nao ban	200
+豆包输入法	dou bao shu ru fa	200
+端侧模型	duan ce mo xing	200
+端到端智驾	duan dao duan zhi jia	165
+短焦指纹	duan jiao zhi wen	150
+对齐需求	dui qi xu qiu	180
+多口充电器	duo kou chong dian qi	170
+多屏协同	duo ping xie tong	175
+多人编辑	duo ren bian ji	175
+二合一平板	er he yi ping ban	165
+耳夹式耳机	er jia shi er ji	170
+番茄小说	fan qie xiao shuo	180
+方案评审	fang an ping shen	180
+防丢器	fang diu qi	170
+防抖云台	fang dou yun tai	165
+防腐胶带	fang fu jiao dai	90
+芳纶纤维	fang lun xian wei	160
+防水防尘	fang shui fang chen	195
+方向盘套	fang xiang pan tao	170
+飞书多维表格	fei shu duo wei biao ge	165
+飞书会议	fei shu hui yi	170
+飞书妙记	fei shu miao ji	200
+飞书文档	fei shu wen dang	190
+飞书知识库	fei shu zhi shi ku	200
+分屏多任务	fen ping duo ren wu	165
+分体键盘	fen ti jian pan	165
+风冷散热	feng leng san re	175
+副驾娱乐屏	fu jia yu le ping	160
+傅利叶	fu li ye	200
+复盘报告	fu pan bao gao	175
+服务网格	fu wu wang ge	200
+告警通知	gao jing tong zhi	200
+高频调光	gao pin tiao guang	165
+高速领航	gao su ling hang	175
+隔空手势	ge kong shou shi	165
+更新日志	geng xin ri zhi	185
+工作流编排	gong zuo liu bian pai	200
+光学防抖	guang xue fang dou	200
+硅碳电池	gui tan dian chi	160
+硅碳负极	gui tan fu ji	150
+滚动截图	gun dong jie tu	175
+国产芯片	guo chan xin pian	200
+哈苏影像	ha su ying xiang	160
+海康威视	hai kang wei shi	190
+毫米波雷达	hao mi bo lei da	175
+红枫原色	hong feng yuan se	150
+鸿蒙生态	hong meng sheng tai	175
+后轮转向	hou lun zhuan xiang	175
+后排吸顶屏	hou pai xi ding ping	160
+户外电源	hu wai dian yuan	175
+护眼屏	hu yan ping	180
+华为云盘古	hua wei yun pan gu	200
+缓存穿透	huan cun chuan tou	200
+缓存雪崩	huan cun xue beng	200
+黄油相机	huang you xiang ji	165
+灰度环境	hui du huan jing	200
+混动车	hun dong che	195
+极空间	ji kong jian	165
+即梦	ji meng	145
+记忆泊车	ji yi bo che	170
+家充桩	jia chong zhuang	175
+家庭存储	jia ting cun chu	165
+监听音箱	jian ting yin xiang	165
+剪映专业版	jian ying zhuan ye ban	200
+交互稿	jiao hu gao	165
+接口幂等	jie kou mi deng	200
+接口限流	jie kou xian liu	200
+截图工具	jie tu gong ju	175
+筋膜枪	jin mo qiang	180
+金沙江电池	jin sha jiang dian chi	150
+金山文档	jin shan wen dang	200
+晶盾玻璃	jing dun bo li	150
+镜头膜	jing tou mo	165
+镜像投屏	jing xiang tou ping	170
+精英手柄	jing ying shou bing	165
+橘子系统	ju zi xi tong	165
+凯夫拉	kai fu la	160
+可变光圈	ke bian guang quan	170
+科大讯飞	ke da xun fei	195
+可观测性	ke guan ce xing	200
+可灵	ke ling	145
+客制化键盘	ke zhi hua jian pan	170
+空间音频	kong jian yin pin	175
+空气悬架	kong qi xuan jia	190
+口袋云台	kou dai yun tai	170
+酷睿处理器	ku rui chu li qi	170
+夸克浏览器	kua ke liu lan qi	175
+夸克搜索	kua ke sou suo	200
+夸克网盘	kua ke wang pan	195
+跨屏互联	kua ping hu lian	175
+快充桩	kuai chong zhuang	175
+昆仑玻璃	kun lun bo li	170
+阔折叠	kuo zhe die	155
+拉通对齐	la tong dui qi	160
+徕卡影像	lai ka ying xiang	160
+蓝海电池	lan hai dian chi	155
+蓝牙手柄	lan ya shou bing	170
+蓝牙音箱	lan ya yin xiang	190
+离车泊入	li che bo ru	165
+立体声双扬	li ti sheng shuang yang	160
+离线定位	li xian ding wei	165
+离线计算	li xian ji suan	200
+联邦学习	lian bang xue xi	200
+量化推理	liang hua tui li	200
+零代码开发	ling dai ma kai fa	200
+领航辅助	ling hang fu zhu	175
+零重力座椅	ling zhong li zuo yi	170
+流媒体后视镜	liu mei ti hou shi jing	165
+龙晶玻璃	long jing bo li	160
+龙门刨床	long men bao chuang	90
+录屏工具	lu ping gong ju	175
+露营模式	lu ying mo shi	170
+逻辑回归	luo ji hui gui	220
+绿联云	lv lian yun	160
+慢充桩	man chong zhuang	170
+美图设计室	mei tu she ji shi	200
+幂等设计	mi deng she ji	200
+米家生态	mi jia sheng tai	170
+迷你电脑	mi ni dian nao	170
+迷你主机	mi ni zhu ji	175
+秘塔搜索	mi ta sou suo	170
+秘塔写作	mi ta xie zuo	200
+模块解耦	mo kuai jie ou	200
+墨水屏	mo shui ping	180
+墨水屏平板	mo shui ping ping ban	165
+魔毯悬架	mo tan xuan jia	160
+模型微调	mo xing wei tiao	200
+纳米搜索	na mi sou suo	200
+女王副驾	nv wang fu jia	165
+刨片机	pao pian ji	90
+澎湃系统	peng pai xi tong	175
+苹果生态	ping guo sheng tai	175
+苹果芯片	ping guo xin pian	165
+屏幕挂灯	ping mu gua deng	175
+屏下指纹	ping xia zhi wen	190
+气传导耳机	qi chuan dao er ji	160
+起点读书	qi dian du shu	175
+麒麟电池	qi lin dian chi	180
+汽水音乐	qi shui yin yue	175
+千寻智能	qian xun zhi neng	200
+千兆路由	qian zhao lu you	175
+轻薄本	qing bao ben	215
+轻量化鼠标	qing liang hua shu biao	165
+曲霉毒素	qu mei du su	148
+曲面屏	qu mian ping	195
+全功能接口	quan gong neng jie kou	160
+全景天幕	quan jing tian mu	175
+全景相机	quan jing xiang ji	175
+全局剪贴板	quan ju jian tie ban	165
+全能本	quan neng ben	180
+人脸识别锁	ren lian shi bie suo	165
+人体工学椅	ren ti gong xue yi	180
+容器编排	rong qi bian pai	200
+容器化	rong qi hua	200
+荣耀手机	rong yao shou ji	200
+三模键盘	san mo jian pan	165
+三模鼠标	san mo shu biao	165
+散热背夹	san re bei jia	165
+商汤日日新	shang tang ri ri xin	200
+生成式模型	sheng cheng shi mo xing	200
+石墨文档	shi mo wen dang	180
+手机云台	shou ji yun tai	170
+数据湖	shu ju hu	200
+数据看板	shu ju kan ban	200
+数据快照	shu ju kuai zhao	200
+数据透视表	shu ju tou shi biao	190
+数据脱敏	shu ju tuo min	200
+数据血缘	shu ju xie yuan	200
+数据治理	shu ju zhi li	200
+数显充电线	shu xian chong dian xian	160
+数字人直播	shu zi ren zhi bo	200
+双活机房	shuang huo ji fang	200
+双击亮屏	shuang ji liang ping	165
+双屏显示器	shuang ping xian shi qi	165
+双腔空悬	shuang qiang kong xuan	165
+双通道内存	shuang tong dao nei cun	165
+水冷散热	shui leng san re	175
+素皮	su pi	175
+素皮机身	su pi ji shen	160
+算力中心	suan li zhong xin	200
+算力租赁	suan li zu lin	200
+钛合金中框	tai he jin zhong kuang	165
+钛金属	tai jin shu	180
+抬腕亮屏	tai wan liang ping	165
+胎压监测	tai ya jian ce	190
+碳弧气刨	tan hu qi pao	90
+腾讯翻译君	teng xun fan yi jun	160
+腾讯会议	teng xun hui yi	215
+腾讯混元	teng xun hun yuan	200
+腾讯文档	teng xun wen dang	200
+腾讯云智能	teng xun yun zhi neng	200
+腾讯智影	teng xun zhi ying	200
+提示词工程	ti shi ci gong cheng	200
+天玑	tian ji	215
+天猫精灵	tian mao jing ling	175
+天翼云盘	tian yi yun pan	170
+统一认证	tong yi ren zheng	200
+图灵芯片	tu ling xin pian	160
+图片生成	tu pian sheng cheng	200
+图生图	tu sheng tu	175
+推理加速	tui li jia su	200
+拓展屏	tuo zhan ping	170
+万文输入法	wan wen shu ru fa	180
+微单相机	wei dan xiang ji	195
+威联通	wei lian tong	165
+微曲屏	wei qu ping	170
+卫星短信	wei xing duan xin	165
+卫星通话	wei xing tong hua	175
+微型投影	wei xing tou ying	170
+卫星消息	wei xing xiao xi	175
+为知笔记	wei zhi bi ji	165
+文生视频	wen sheng shi pin	180
+文生图	wen sheng tu	190
+无感解锁	wu gan jie suo	170
+无框车门	wu kuang che men	180
+无他相机	wu ta xiang ji	165
+无图智驾	wu tu zhi jia	170
+无线反充	wu xian fan chong	165
+无线领夹麦	wu xian ling jia mai	165
+无线投屏	wu xian tou ping	185
+息屏显示	xi ping xian shi	175
+系统重构	xi tong chong gou	200
+线控底盘	xian kong di pan	165
+限流熔断	xian liu rong duan	200
+显示器支架	xian shi qi zhi jia	170
+向量数据库	xiang liang shu ju ku	200
+项目排期	xiang mu pai qi	180
+小爱同学	xiao ai tong xue	190
+小布助手	xiao bu zhu shou	165
+小憩模式	xiao qi mo shi	165
+消息重试	xiao xi chong shi	200
+小折叠	xiao zhe die	170
+新风机	xin feng ji	180
+信息包	xin xi bao	220
+信息室	xin xi shi	220
+星动纪元	xing dong ji yuan	200
+醒图	xing tu	190
+需求评审	xu qiu ping shen	190
+讯飞听见	xun fei ting jian	200
+讯飞写作	xun fei xie zuo	200
+讯飞智文	xun fei zhi wen	200
+训练集	xun lian ji	220
+央视频	yang shi pin	175
+液金散热	ye jin san re	160
+液冷超充	ye leng chao chong	170
+液冷服务器	ye leng fu wu qi	200
+液态硅胶	ye tai gui jiao	170
+移动固态	yi dong gu tai	165
+移动云盘	yi dong yun pan	165
+一加手机	yi jia shou ji	195
+一键换机	yi jian huan ji	175
+一体机电脑	yi ti ji dian nao	170
+银河通用	yin he tong yong	200
+应用分身	ying yong fen shen	175
+应用锁	ying yong suo	175
+优必选	you bi xuan	200
+有道云笔记	you dao yun bi ji	175
+游戏本	you xi ben	215
+余额宝	yu e bao	210
+预发环境	yu fa huan jing	200
+宇树科技	yu shu ke ji	175
+语音助手	yu yin zhu shou	200
+原力灵机	yuan li ling ji	200
+原生鸿蒙	yuan sheng hong meng	190
+运动手表	yun dong shou biao	190
+运动手环	yun dong shou huan	180
+运动相机	yun dong xiang ji	190
+云端部署	yun duan bu shu	200
+云端同步	yun duan tong bu	175
+云端相册	yun duan xiang ce	170
+云辇	yun nian	150
+云深处	yun shen chu	200
+云视听	yun shi ting	165
+云原生	yun yuan sheng	200
+在线协作	zai xian xie zuo	180
+增程式	zeng cheng shi	195
+掌静脉锁	zhang jing mai suo	165
+遮阳帘	zhe yang lian	185
+真无线耳机	zhen wu xian er ji	180
+指标监控	zhi biao jian kong	200
+指标口径	zhi biao kou jing	200
+直角中框	zhi jiao zhong kuang	160
+智能窗帘	zhi neng chuang lian	180
+智能灯泡	zhi neng deng pao	175
+智能开关	zhi neng kai guan	180
+智能客服	zhi neng ke fu	200
+智能猫眼	zhi neng mao yan	175
+智能手环	zhi neng shou huan	200
+智能体工作流	zhi neng ti gong zuo liu	200
+智能体平台	zhi neng ti ping tai	200
+智能问答	zhi neng wen da	200
+智能写作	zhi neng xie zuo	200
+智能眼镜	zhi neng yan jing	175
+智能音箱	zhi neng yin xiang	190
+智能指环	zhi neng zhi huan	160
+智能座舱	zhi neng zuo cang	190
+智平方	zhi ping fang	200
+直屏手机	zhi ping shou ji	160
+智谱清言	zhi pu qing yan	175
+知识库问答	zhi shi ku wen da	200
+知识树	zhi shi shu	110
+智算中心	zhi suan zhong xin	200
+指纹解锁	zhi wen jie suo	195
+智元机器人	zhi yuan ji qi ren	200
+中画幅	zhong hua fu	170
+逐际动力	zhu ji dong li	200
+桌面充电站	zhuo mian chong dian zhan	165
+桌面音箱	zhuo mian yin xiang	170
+自带线充电宝	zi dai xian chong dian bao	170
+自动摘要	zi dong zhai yao	200
+字节豆包	zi jie dou bao	200
+子元素	zi yuan su	132

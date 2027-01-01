@@ -1,0 +1,4031 @@
+# Rime dictionary
+# encoding: utf-8
+# 万文 L1 现代高频新词（前置热更层，含万象 CC BY 4.0 / rime-ice GPL-3.0 精筛补缺，GPL-3.0）
+---
+name: wanwen_modern_zh
+version: "2026.12.29.7"
+sort: by_weight
+use_preset_vocabulary: false
+...
+阿贝贝	a bei bei	17
+阿其那	a qi na	3
+阿散	a san	1
+阿维塔	a wei ta	4500
+埃安	ai an	29
+艾糍粑	ai ci ba	25
+艾莲	ai lian	8
+艾叶粑粑	ai ye ba ba	90
+爱与幸福	ai yu xing fu	35
+安抚	an fu	4000
+暗河传	an he chuan	1
+安检	an jian	10500
+安康吉祥	an kang ji xiang	35
+安利	an li	5000
+暗区突围	an qu tu wei	1
+安三胖	an san pang	1
+暗哑	an ya	400
+安装包	an zhuang bao	6500
+奥飞娱乐	ao fei yu le	319
+奥司他韦	ao si ta wei	130
+熬夜党	ao ye dang	200	modern_2026:生活口语热词
+八宝辣酱	ba bao la jiang	35
+拔草	ba cao	4000
+八方来财	ba fang lai cai	3
+吧唧托	ba ji tuo	1
+八升九	ba sheng jiu	3
+拔丝蛋糕	ba si dan gao	35
+拔丝红薯	ba si hong shu	35
+拔丝芋头	ba si yu tou	35
+巴太	ba tai	1
+霸王茶姬	ba wang cha ji	5500
+鲅鱼饺子	ba yu jiao zi	35
+鲅鱼水饺	ba yu shui jiao	35
+鲅鱼丸子	ba yu wan zi	35
+把子肉	ba zi rou	25
+白菜豆腐	bai cai dou fu	35
+白菜饺子	bai cai jiao zi	35
+白菜肉	bai cai rou	25
+白菜猪肉	bai cai zhu rou	35
+百草味	bai cao wei	210	modern_2026:餐饮消费品牌
+白鲳鱼	bai chang yu	25
+百川智能	bai chuan zhi neng	76
+百合莲子	bai he lian zi	35
+百合粥	bai he zhou	25
+摆烂	bai lan	5000
+白切肉	bai qie rou	25
+白森	bai sen	1
+百事大吉	bai shi da ji	53
+百事如意	bai shi ru yi	73
+百香果茶	bai xiang guo cha	35
+白汁意面	bai zhi yi mian	35
+白灼菜心	bai zhuo cai xin	35
+白灼芥兰	bai zhuo jie lan	35
+白灼芥蓝	bai zhuo jie lan	35
+白灼芦笋	bai zhuo lu sun	35
+白灼秋葵	bai zhuo qiu kui	35
+白灼生菜	bai zhuo sheng cai	35
+版本发布	ban ben fa bu	220	modern_2026:职场办公词
+版本号	ban ben hao	6000
+拌菠菜	ban bo cai	25
+拌菜	ban cai	180
+拌豆腐	ban dou fu	41
+拌豆芽	ban dou ya	25
+拌粉	ban fen	63
+拌粉丝	ban fen si	25
+拌腐竹	ban fu zhu	25
+拌海带	ban hai dai	25
+拌金针菇	ban jin zhen gu	35
+拌苦瓜	ban ku gua	25
+拌苦菊	ban ku ju	25
+拌冷面	ban leng mian	25
+板栗饼	ban li bing	25
+板栗鸡	ban li ji	25
+板栗鸡汤	ban li ji tang	35
+板栗南瓜	ban li nan gua	35
+板栗烧鸡	ban li shao ji	35
+拌凉粉	ban liang fen	25
+拌凉面	ban liang mian	25
+拌萝卜丝	ban luo bu si	35
+拌米粉	ban mi fen	25
+拌面条	ban mian tiao	25
+拌木耳	ban mu er	55
+拌牛肉	ban niu rou	25
+拌藕片	ban ou pian	25
+拌皮蛋	ban pi dan	25
+拌茄子	ban qie zi	25
+拌芹菜	ban qin cai	25
+拌秋葵	ban qiu kui	25
+拌三丝	ban san si	25
+半生雪	ban sheng xue	1
+半贴	ban tie	5
+班味	ban wei	5000
+班味很重	ban wei hen zhong	3000
+半扎	ban zha	2
+棒打鲜橙	bang da xian cheng	2
+帮开	bang kai	6
+绑一下	bang yi xia	2
+报白	bao bai	19
+包包子	bao bao zi	179
+包菜粉丝	bao cai fen si	35
+包菜丝	bao cai si	25
+爆炒花甲	bao chao hua jia	98
+爆炒牛肉	bao chao niu rou	35
+爆炒猪肝	bao chao zhu gan	35
+薄脆饼	bao cui bing	25
+薄脆饼干	bao cui bing gan	35
+报错	bao cuo	7000
+包单	bao dan	1
+爆肚面	bao du mian	1
+饱腹感	bao fu gan	220
+抱盒	bao he	4
+煲鸡汤	bao ji tang	25
+爆浆蛋糕	bao jiang dan gao	35
+爆浆鸡排	bao jiang ji pai	35
+包口	bao kou	4
+宝了个贝	bao le ge bei	80
+报名了	bao ming le	355
+保姆级	bao mu ji	363
+煲排骨	bao pai gu	25
+爆条	bao tiao	1
+抱一丝	bao yi si	4
+爆鱼	bao yu	36
+鲍鱼干	bao yu gan	25
+鲍鱼红烧	bao yu hong shao	35
+鲍鱼鸡	bao yu ji	25
+鲍鱼捞饭	bao yu lao fan	35
+鲍鱼汤	bao yu tang	25
+鲍鱼粥	bao yu zhou	25
+宝藏	bao zang	5500
+宝子们	bao zi men	292
+包子皮	bao zi pi	90
+杯蛋糕	bei dan gao	63
+贝德美	bei de mei	80
+北队	bei dui	1
+北方华创	bei fang hua chuang	191
+被诟病	bei gou bing	180	qwen_coherence(wx=873)
+背锅	bei guo	4500
+贝果面包	bei guo mian bao	35
+被录取了	bei lu qu le	180	qwen_coherence(wx=752)
+北汽集团	bei qi ji tuan	423
+备赛	bei sai	151
+被退学	bei tui xue	180	qwen_coherence(wx=765)
+贝易	bei yi	1
+备战席	bei zhan xi	1
+本地部署	ben di bu shu	5000
+本姑娘	ben gu niang	180	qwen_coherence(wx=958)
+本甲	ben jia	2
+笨萝卜	ben luo bo	1
+奔向幸福	ben xiang xing fu	35
+绷不住	beng bu zhu	5000
+蚌埠住	beng bu zhu	10
+蚌埠住了	beng bu zhu le	82
+崩溃	beng kui	7000
+崩铁	beng tie	9
+毕津浩	bi jin hao	1
+避雷	bi lei	5500
+哔哩哔哩	bi li bi li	6000
+笔面	bi mian	32
+比亚迪	bi ya di	7500
+编程课	bian cheng ke	180
+编程猫	bian cheng mao	200	modern_2026:教育学习
+扁豆焖面	bian dou men mian	35
+编辑功能	bian ji gong neng	180	qwen_coherence(wx=842)
+边界感	bian jie gan	4000
+编译	bian yi	7000
+变造	bian zao	200
+表情包	biao qing bao	5000
+表现不俗	biao xian bu su	143
+标注	biao zhu	6000
+别尬黑	bie ga hei	18
+别太离谱	bie tai li pu	18
+冰川网络	bing chuan wang luo	50
+冰萃	bing cui	11
+冰豆花	bing dou hua	3
+饼干棒	bing gan bang	25
+冰花煎饺	bing hua jian jiao	35
+冰美式	bing mei shi	5000
+冰糖炖梨	bing tang dun li	35
+冰糖雪梨	bing tang xue li	35
+菠菜饼	bo cai bing	25
+菠菜豆腐	bo cai dou fu	35
+菠菜卷	bo cai juan	25
+菠菜面	bo cai mian	34
+菠菜泥	bo cai ni	25
+菠菜沙拉	bo cai sha la	35
+菠菜汤	bo cai tang	25
+菠菜汁	bo cai zhi	105
+菠菜粥	bo cai zhou	25
+波刚	bo gang	6
+渤海银行	bo hai yin hang	387
+薄荷茶	bo he cha	25
+薄荷曼波	bo he man bo	800
+薄荷奶绿	bo he nai lv	1
+勃肯鞋	bo ken xie	1
+菠萝炒饭	bo luo chao fan	35
+菠萝饭	bo luo fan	108
+菠萝果酱	bo luo guo jiang	35
+菠萝鸡	bo luo ji	25
+菠萝酱	bo luo jiang	25
+菠萝蜜	bo luo mi	62
+剥皮鱼	bo pi yu	25
+薄情寡义	bo qing gua yi	35
+剥石榴	bo shi liu	25
+伯远	bo yuan	58
+不暧昧	bu ai mei	6
+步步生花	bu bu sheng hua	53
+不踩坑	bu cai keng	106
+不吃谷	bu chi gu	1
+补充一下	bu chong yi xia	494
+不错哈	bu cuo ha	380
+不错啦	bu cuo la	457
+不丢人	bu diu ren	180	qwen_coherence(wx=986)
+部队锅	bu dui guo	25
+部队火锅	bu dui huo guo	35
+不多说了	bu duo shuo le	444
+不够啊	bu gou a	317
+不够了	bu gou le	378
+不好说了	bu hao shuo le	320
+不合规	bu he gui	220	qwen_coherence(wx=999)
+不矫情	bu jiao qing	180	qwen_coherence(wx=904)
+不交社保	bu jiao she bao	71
+不具体	bu ju ti	180	qwen_coherence(wx=878)
+布朗尼	bu lang ni	107
+不矛盾	bu mao dun	180	qwen_coherence(wx=1035)
+不内耗	bu nei hao	10
+不能吧	bu neng ba	473
+不抛弃	bu pao qi	180	qwen_coherence(wx=864)
+不如短痛	bu ru duan tong	1
+不少见	bu shao jian	180	qwen_coherence(wx=1112)
+不社恐	bu she kong	20
+不是老弟	bu shi lao di	80
+不熟练	bu shu lian	220	qwen_coherence(wx=1017)
+不想了	bu xiang le	305
+补血汤	bu xie tang	25
+不要内耗	bu yao nei hao	7
+不知道了	bu zhi dao le	419
+不赘述	bu zhui shu	220	qwen_coherence(wx=1062)
+菜拌面	cai ban mian	25
+菜包饭	cai bao fan	147
+菜饼	cai bing	180
+菜脯蛋	cai fu dan	25
+财富管理	cai fu guan li	180
+采购流程	cai gou liu cheng	220	modern_2026:职场办公词
+菜盒子	cai he zi	91
+菜饺	cai jiao	70
+财经杂志	cai jing za zhi	391
+菜就多练	cai jiu duo lian	10
+踩坑	cai keng	5000
+踩雷	cai lei	4500
+菜馍	cai mo	25
+裁判报告	cai pan bao gao	24
+菜肉包	cai rou bao	25
+菜肉馄饨	cai rou hun tun	35
+菜山药	cai shan yao	25
+菜汤面	cai tang mian	25
+菜丸子	cai wan zi	28
+财务造假	cai wu zao jia	200
+菜鱼	cai yu	3
+财源不断	cai yuan bu duan	119
+财源旺盛	cai yuan wang sheng	83
+菜粥	cai zhou	49
+餐蛋面	can dan mian	25
+蚕豆瓣	can dou ban	25
+餐盒费	can he fei	260
+参考一下	can kao yi xia	398
+藏海	cang hai	11
+苍角	cang jiao	4
+仓库	cang ku	7500
+曹髦	cao mao	188
+草帽饼	cao mao bing	25
+草莓冰	cao mei bing	25
+草莓布丁	cao mei bu ding	35
+草莓大福	cao mei da fu	35
+草莓蛋糕	cao mei dan gao	35
+草莓果冻	cao mei guo dong	35
+草莓酒	cao mei jiu	25
+草莓奶	cao mei nai	32
+草莓奶昔	cao mei nai xi	35
+草莓千层	cao mei qian ceng	35
+草莓酸奶	cao mei suan nai	35
+草莓塔	cao mei ta	25
+草莓香蕉	cao mei xiang jiao	35
+草莓汁	cao mei zhi	25
+草神	cao shen	39
+草率	cao shuai	4500
+测试集	ce shi ji	220
+茶杯狐	cha bei hu	2
+查的严	cha de yan	44
+茶话弄	cha hua nong	80
+插混	cha hun	5000
+插件	cha jian	7000
+茶理宜世	cha li yi shi	1
+查缺补漏	cha que bu lou	267
+叉烧排骨	cha shao pai gu	35
+叉烧肉	cha shao rou	73
+茶颜悦色	cha yan yue se	5500
+拆袋	chai dai	13
+拆卡	chai ka	5
+差旅申请	chai lv shen qing	220	modern_2026:职场办公词
+铲不铲	chan bu chan	1
+缠斗	chan dou	450
+产品特性	chan pin te xing	180	qwen_coherence(wx=918)
+馋嘴牛蛙	chan zui niu wa	42
+畅吃	chang chi	19
+场观	chang guan	13
+长离	chang li	4
+畅跑	chang pao	25
+长寿长乐	chang shou chang le	73
+肠仔包	chang zai bao	25
+炒白萝卜	chao bai luo bu	35
+炒包菜	chao bao cai	25
+炒扁豆	chao bian dou	25
+炒饼丝	chao bing si	25
+炒菜花	chao cai hua	25
+炒菜心	chao cai xin	27
+超参	chao can	300
+炒蚕豆	chao can dou	25
+炒蛏	chao cheng	25
+超充站	chao chong zhan	5000
+炒大蒜	chao da suan	25
+炒大头菜	chao da tou cai	35
+炒大虾	chao da xia	25
+炒刀削面	chao dao xiao mian	35
+炒豆腐干	chao dou fu gan	35
+炒豆角	chao dou jiao	25
+炒豆皮	chao dou pi	25
+炒豆芽	chao dou ya	25
+炒番薯叶	chao fan shu ye	35
+炒肥肠	chao fei chang	25
+炒肥牛	chao fei niu	25
+炒粉干	chao fen gan	25
+炒粉条	chao fen tiao	25
+炒粿条	chao guo tiao	25
+炒蛤蜊	chao ha li	25
+炒海瓜子	chao hai gua zi	35
+炒海鲜	chao hai xian	25
+炒荷兰豆	chao he lan dou	35
+炒河虾	chao he xia	28
+炒红薯	chao hong shu	25
+炒红薯粉	chao hong shu fen	35
+炒红苋菜	chao hong xian cai	35
+炒花菜	chao hua cai	25
+炒花甲	chao hua jia	25
+炒花生米	chao hua sheng mi	35
+炒花蟹	chao hua xie	25
+炒黄瓜	chao huang gua	25
+炒火腿	chao huo tui	25
+炒火腿肠	chao huo tui chang	35
+炒鸡块	chao ji kuai	25
+炒鸡肉	chao ji rou	25
+炒鸡腿	chao ji tui	25
+超级喜欢	chao ji xi huan	150
+炒鸡胸肉	chao ji xiong rou	35
+炒鸡杂	chao ji za	25
+炒茭白	chao jiao bai	25
+炒芥菜	chao jie cai	25
+炒芥兰	chao jie lan	25
+炒金针菇	chao jin zhen gu	35
+炒韭菜	chao jiu cai	25
+炒卷心菜	chao juan xin cai	35
+炒空心菜	chao kong xin cai	35
+炒口蘑	chao kou mo	25
+炒苦瓜	chao ku gua	25
+炒辣椒	chao la jiao	35
+炒腊肉	chao la rou	28
+炒莲藕	chao lian ou	25
+炒芦笋	chao lu sun	25
+炒萝卜丝	chao luo bu si	35
+炒螺蛳	chao luo si	25
+炒馒头	chao man tou	25
+炒毛豆	chao mao dou	25
+炒猫耳朵	chao mao er duo	35
+炒蘑菇	chao mo gu	25
+炒木耳	chao mu er	25
+炒牛肚	chao niu du	25
+炒牛柳	chao niu liu	25
+炒牛肉	chao niu rou	111
+炒牛肉丝	chao niu rou si	35
+炒牛蛙	chao niu wa	25
+炒糯米饭	chao nuo mi fan	35
+炒藕片	chao ou pian	25
+炒排骨	chao pai gu	25
+炒螃蟹	chao pang xie	25
+炒青豆	chao qing dou	25
+炒青椒	chao qing jiao	25
+超然楼	chao ran lou	1
+炒肉末	chao rou mo	36
+潮汕菜	chao shan cai	25
+炒鳝糊	chao shan hu	86
+炒鳝丝	chao shan si	25
+炒山药	chao shan yao	25
+炒上海青	chao shang hai qing	35
+炒生菜	chao sheng cai	25
+超声炮	chao sheng pao	103
+炒四季豆	chao si ji dou	35
+炒酸菜	chao suan cai	25
+炒蒜苗	chao suan miao	25
+炒酸奶	chao suan nai	31
+超天酱	chao tian jiang	17
+炒田螺	chao tian luo	25
+炒茼蒿	chao tong hao	25
+炒土豆	chao tu dou	59
+炒土豆粉	chao tu dou fen	35
+炒土豆片	chao tu dou pian	35
+炒土鸡	chao tu ji	25
+炒娃娃菜	chao wa wa cai	35
+炒莴笋	chao wo sun	25
+炒乌冬面	chao wu dong mian	35
+炒西红柿	chao xi hong shi	35
+炒西葫芦	chao xi hu lu	35
+炒西芹	chao xi qin	25
+炒虾	chao xia	119
+炒虾皮	chao xia pi	25
+炒虾仁	chao xia ren	87
+炒虾尾	chao xia wei	25
+炒咸菜	chao xian cai	25
+炒蚬子	chao xian zi	25
+炒香肠	chao xiang chang	25
+炒香干	chao xiang gan	25
+炒香菇	chao xiang gu	25
+炒蟹	chao xie	46
+炒杏鲍菇	chao xing bao gu	35
+炒鸭胗	chao ya zhen	25
+炒羊肉	chao yang rou	25
+炒腰果	chao yao guo	25
+炒意粉	chao yi fen	25
+炒意面	chao yi mian	25
+炒油菜	chao you cai	25
+炒油麦菜	chao you mai cai	35
+炒鱼	chao yu	25
+炒玉米粒	chao yu mi li	35
+炒圆白菜	chao yuan bai cai	35
+炒杂菜	chao za cai	25
+炒榨菜	chao zha cai	25
+超值了	chao zhi le	317
+炒猪肚	chao zhu du	25
+炒猪肝	chao zhu gan	25
+炒猪肉	chao zhu rou	25
+彻底疯狂	che di feng kuang	44
+车路协同	che lu xie tong	220	modern_2026:新能源车与智驾
+车钥匙	che yao shi	136
+车载导航	che zai dao hang	220	modern_2026:新能源车与智驾
+车载香氛	che zai xiang fen	220	modern_2026:新能源车与智驾
+车载语音	che zai yu yin	220	modern_2026:新能源车与智驾
+尘歌壶	chen ge hu	13
+沉浸式	chen jin shi	5000
+成分复杂	cheng fen fu za	213
+橙戒	cheng jie	6
+成精了	cheng jing le	180	qwen_coherence(wx=796)
+乘区	cheng qu	1
+城区智驾	cheng qu zhi jia	3500
+澄闪	cheng shan	5
+诚实一口	cheng shi yi kou	80
+程霜	cheng shuang	1
+吃谷	chi gu	5
+吃瓜	chi gua	5000
+吃瓜群众	chi gua qun zhong	4000
+吃哪家	chi na jia	11
+豉油鸡	chi you ji	38
+豉汁排骨	chi zhi pai gu	35
+冲冲冲	chong chong chong	3500
+充电地图	chong dian di tu	220	modern_2026:新能源车与智驾
+充电枪	chong dian qiang	220	modern_2026:新能源车与智驾
+充电网络	chong dian wang luo	160
+充能	chong neng	3500
+冲突	chong tu	7500
+抽象	chou xiang	5000
+楚阿梅尼	chu a mei ni	13
+出成绩啦	chu cheng ji la	9
+出发吧	chu fa ba	310
+出金了	chu jin le	5
+厨力	chu li	83
+出片	chu pian	4500
+出去旅游	chu qu lv you	150
+出完分	chu wan fen	4
+除夕团圆	chu xi tuan yuan	73
+川麻	chuan ma	12
+锤子科技	chui zi ke ji	450
+纯电	chun dian	6000
+春节团圆	chun jie tuan yuan	80
+春考	chun kao	300
+唇泥	chun ni	80
+纯血鸿蒙	chun xue hong meng	4000
+春招	chun zhao	4500
+糍粑鱼	ci ba yu	25
+词表	ci biao	5000
+词典笔	ci dian bi	432
+糍饭糕	ci fan gao	25
+糍饭团	ci fan tuan	25
+词库	ci ku	7000
+次抛	ci pao	10
+次日达	ci ri da	220	modern_2026:社区/内容/电商新词
+磁吸	ci xi	5500
+磁吸手机壳	ci xi shou ji ke	220	modern_2026:数码家居
+雌小鬼	ci xiao gui	1
+葱爆牛肉	cong bao niu rou	35
+葱花鸡蛋	cong hua ji dan	35
+葱花卷	cong hua juan	25
+葱姜炒蟹	cong jiang chao xie	35
+葱卷	cong juan	25
+葱烤鲫鱼	cong kao ji yu	35
+葱烧豆腐	cong shao dou fu	35
+葱香花卷	cong xiang hua juan	35
+葱油拌面	cong you ban mian	87
+葱油花蛤	cong you hua ha	35
+葱油鱼	cong you yu	25
+葱油芋艿	cong you yu nai	35
+凑合用	cou he yong	180	qwen_coherence(wx=927)
+凑套	cou tao	3
+粗粮饼干	cu liang bing gan	35
+粗粮馒头	cu liang man tou	35
+醋熘白菜	cu liu bai cai	35
+醋溜木须	cu liu mu xu	35
+醋泡姜	cu pao jiang	25
+醋猪脚	cu zhu jiao	25
+汆丸子	cuan wan zi	25
+脆皮	cui pi	4500
+脆皮大学生	cui pi da xue sheng	800
+脆皮豆腐	cui pi dou fu	35
+脆皮烤鸡	cui pi kao ji	35
+脆皮青年	cui pi qing nian	200	modern_2026:生活口语热词
+脆皮乳鸽	cui pi ru ge	35
+脆皮烧肉	cui pi shao rou	35
+脆升升	cui sheng sheng	2
+存不住钱	cun bu zhu qian	25
+村超	cun chao	168
+村晚	cun wan	200	modern_2026:生活口语热词
+错题本	cuo ti ben	200	modern_2026:教育学习
+大拌菜	da ban cai	77
+大阪烧	da ban shao	25
+打包	da bao	7500
+打包了	da bao le	398
+大宝箱	da bao xiang	4
+大差不大	da cha bu da	5
+大馋丫头	da chan ya tou	80
+大单元	da dan yuan	80
+大冬天	da dong tian	150
+打断施法	da duan shi fa	14
+打工人日常	da gong ren ri chang	200	modern_2026:生活口语热词
+大骨架	da gu jia	26
+大黄米	da huang mi	32
+大烩菜	da hui cai	25
+大馄饨	da hun tun	60
+大鸡腿	da ji tui	66
+大酱汤	da jiang tang	149
+打卡	da ka	8000
+打卡地	da ka di	4000
+大拉皮	da la pi	49
+大量减少	da liang jian shao	180	qwen_coherence(wx=796)
+大列巴	da lie ba	25
+打螺丝	da luo si	111
+大马丁	da ma ding	25
+大馒头	da man tou	43
+大米饼	da mi bing	25
+大米发糕	da mi fa gao	35
+大米糕	da mi gao	25
+达咩	da mie	45
+哒咩	da mie	12
+大模型	da mo xing	8000
+大肉包	da rou bao	25
+大肉包子	da rou bao zi	35
+大肉粽	da rou zong	25
+大傻春	da sha chun	25
+打瓦	da wa	2
+达线	da xian	36
+打压式	da ya shi	8
+打油茶	da you cha	117
+大语言模型	da yu yan mo xing	5500
+打直球	da zhi qiu	15
+搭子	da zi	1200
+搭子社交	da zi she jiao	200	modern_2026:生活口语热词
+搭子文化	da zi wen hua	200	modern_2026:生活口语热词
+带编	dai bian	27
+代播	dai bo	4
+代代平安	dai dai ping an	35
+代号鸢	dai hao yuan	80
+代喝	dai he	18
+贷款申请	dai kuan shen qing	180	qwen_coherence(wx=1044)
+蛋炒面	dan chao mian	25
+单词记忆	dan ci ji yi	160
+单词卡	dan ci ka	200	modern_2026:教育学习
+单丛	dan cong	450
+单枞	dan cong	350
+弹反	dan fan	174
+丹夫	dan fu	5
+蛋糕杯	dan gao bei	25
+蛋糕裱花	dan gao biao hua	35
+蛋糕胚	dan gao pei	180
+蛋糕造型	dan gao zao xing	35
+蛋糕装饰	dan gao zhuang shi	35
+单挂	dan gua	28
+氮化镓充电器	dan hua jia chong dian qi	220	modern_2026:数码家居
+蛋花粥	dan hua zhou	25
+蛋黄饼	dan huang bing	25
+蛋黄豆腐	dan huang dou fu	35
+蛋黄鸡翅	dan huang ji chi	35
+蛋黄莲蓉	dan huang lian rong	35
+蛋黄南瓜	dan huang nan gua	35
+蛋黄溶豆	dan huang rong dou	35
+蛋黄肉粽	dan huang rou zong	35
+蛋黄油	dan huang you	25
+蛋黄月饼	dan huang yue bing	35
+单领	dan ling	3
+弹幕	dan mu	5000
+淡人	dan ren	5
+单依纯	dan yi chun	45
+蛋仔派对	dan zai pai dui	4500
+单珠	dan zhu	1
+挡风被	dang feng bei	4
+档数	dang shu	200
+当做	dang zuo	300
+刀刀烈火	dao dao lie huo	14
+到店自提	dao dian zi ti	210	modern_2026:餐饮消费品牌
+到发线	dao fa xian	180	qwen_coherence(wx=868)
+到货了	dao huo le	383
+稻妻	dao qi	177
+道心破碎	dao xin po sui	2
+倒余额	dao yu e	6
+刀宗	dao zong	6
+德赛西威	de sai xi wei	189
+得闲谨制	de xian jin zhi	80
+德训鞋	de xun xie	48
+得意洋洋	de yi yang yang	48
+德佑	de you	12
+登机口	deng ji kou	5500
+登录保护	deng lu bao hu	150
+登陆计划	deng lu ji hua	2
+登陆日	deng lu ri	229
+第二份半价	di er fen ban jia	240
+地瓜丸	di gua wan	25
+低空经济	di kong jing ji	1500
+地铁站	di tie zhan	8000
+低消	di xiao	31
+地栽	di zai	84
+电池安全	dian chi an quan	220	modern_2026:新能源车与智驾
+电池回收	dian chi hui shou	220	modern_2026:新能源车与智驾
+电动幕布	dian dong mu bu	220	modern_2026:数码家居
+点读笔	dian du bi	200	modern_2026:教育学习
+点多了	dian duo le	439
+电饭煲鸡	dian fan bao ji	35
+淀粉肠	dian fen chang	7
+癫公	dian gong	80
+颠锅	dian guo	105
+点过了	dian guo le	334
+点好了	dian hao le	317
+电幻	dian huan	1
+电魂网络	dian hun wang luo	333
+癫火	dian huo	75
+点进去看	dian jin qu kan	180	qwen_coherence(wx=904)
+点开了	dian kai le	350
+店铺运营	dian pu yun ying	160
+电商运营	dian shang yun ying	170
+点淘	dian tao	23
+点赞	dian zan	5000
+电助力	dian zhu li	13
+电自	dian zi	9
+电子处方	dian zi chu fang	180
+电子木鱼	dian zi mu yu	200	modern_2026:生活口语热词
+电子屏幕	dian zi ping mu	180	qwen_coherence(wx=824)
+电子医保	dian zi yi bao	1
+电子榨菜	dian zi zha cai	4000
+电子纸	dian zi zhi	220	modern_2026:数码家居
+电子专	dian zi zhuan	2
+吊图	diao tu	6
+钓鱼佬	diao yu lao	51
+鲷鱼烧	diao yu shao	25
+叠戴	die dai	15
+迭代计划	die dai ji hua	220	modern_2026:职场办公词
+叠满了	die man le	33
+叠瓦效应	die wa xiao ying	200
+喋血复仇	die xue fu chou	16
+叠纸网络	die zhi wang luo	50
+叠纸游戏	die zhi you xi	50
+订错了	ding cuo le	220
+订单履约	ding dan lv yue	220	modern_2026:社区/内容/电商新词
+叮咚买菜	ding dong mai cai	220	modern_2026:社区/内容/电商新词
+顶呱刮	ding gu gua	136
+定轨	ding gui	21
+顶级理解	ding ji li jie	80
+定缺	ding que	80
+定向士官	ding xiang shi guan	80
+东安湖	dong an hu	14
+东北名菜	dong bei ming cai	35
+东更道	dong geng dao	2
+冬瓜海带	dong gua hai dai	35
+冬瓜排骨	dong gua pai gu	35
+冬瓜虾仁	dong gua xia ren	35
+冬瓜盅	dong gua zhong	25
+栋梁之才	dong liang zhi cai	35
+冻柠茶	dong ning cha	25
+动物奶	dong wu nai	13
+冬阴功汤	dong yin gong tang	71
+冻芝士	dong zhi shi	25
+动作电影	dong zuo dian ying	180	qwen_coherence(wx=1066)
+豆瓣小组	dou ban xiao zu	220	modern_2026:社区/内容/电商新词
+抖币	dou bi	15
+豆豉鲮鱼	dou chi ling yu	134
+豆豉排骨	dou chi pai gu	35
+都吃完了	dou chi wan le	355
+抖店	dou dian	81
+豆腐煲	dou fu bao	56
+豆腐饼	dou fu bing	25
+豆腐鸡蛋	dou fu ji dan	35
+豆腐卷	dou fu juan	35
+豆腐酿	dou fu niang	25
+豆腐肉丸	dou fu rou wan	35
+豆腐沙拉	dou fu sha la	35
+豆腐丸	dou fu wan	27
+豆腐鱼	dou fu yu	32
+豆腐蒸蛋	dou fu zheng dan	35
+豆角炒肉	dou jiao chao rou	35
+豆角炖肉	dou jiao dun rou	35
+豆角饭	dou jiao fan	25
+豆角焖面	dou jiao men mian	35
+豆角茄子	dou jiao qie zi	35
+豆角肉末	dou jiao rou mo	35
+豆角土豆	dou jiao tu dou	35
+豆橛子	dou jue zi	80
+豆乳布丁	dou ru bu ding	35
+豆乳盒子	dou ru he zi	35
+豆沙裱花	dou sha biao hua	35
+豆沙面包	dou sha mian bao	35
+豆沙酥	dou sha su	25
+豆沙汤圆	dou sha tang yuan	35
+豆沙吐司	dou sha tu si	35
+豆沙粽	dou sha zong	25
+豆丝	dou si	180
+豆芽炒肉	dou ya chao rou	35
+肚包肉	du bao rou	2
+独户	du hu	10
+毒驾	du jia	200
+杜门不出	du men bu chu	35
+杜预	du yu	173
+渡月	du yue	2
+独珍	du zhen	3
+断卡	duan ka	5
+断舍离	duan she li	4000
+短视频	duan shi pin	8000
+短视频带货	duan shi pin dai huo	220	modern_2026:社区/内容/电商新词
+短筒靴	duan tong xue	90
+端午快乐	duan wu kuai le	35
+锻造石	duan zao shi	38
+对的	dui de	5000
+对伐	dui fa	31
+炖白萝卜	dun bai luo bu	35
+炖菜	dun cai	206
+盾戳	dun chuo	2
+炖蛋	dun dan	92
+炖吊子	dun diao zi	25
+炖冻豆腐	dun dong dou fu	35
+炖冬瓜	dun dong gua	25
+炖豆腐	dun dou fu	32
+炖豆角	dun dou jiao	25
+吨吨桶	dun dun tong	9
+钝感	dun gan	81
+钝感力	dun gan li	3500
+炖鸽子	dun ge zi	25
+炖花胶	dun hua jiao	25
+炖鸡块	dun ji kuai	25
+炖鸡肉	dun ji rou	25
+炖鸡腿	dun ji tui	25
+炖蘑菇	dun mo gu	70
+炖奶	dun nai	25
+炖牛腩	dun niu nan	49
+炖茄子	dun qie zi	25
+炖瘦肉	dun shou rou	25
+炖瘦肉汤	dun shou rou tang	35
+炖酸菜	dun suan cai	25
+炖土豆	dun tu dou	27
+炖土鸡	dun tu ji	25
+炖燕窝	dun yan wo	60
+蹲一个	dun yi ge	4000
+炖鱼头	dun yu tou	25
+炖猪蹄	dun zhu ti	25
+多巴胺	duo ba an	4500
+多巴胺穿搭	duo ba an chuan da	200	modern_2026:生活口语热词
+多栋	duo dong	19
+多多买菜	duo duo mai cai	98
+剁椒鱼	duo jiao yu	180
+剁椒芋头	duo jiao yu tou	35
+多模态	duo mo tai	5000
+多益	duo yi	137
+尔滨	er bin	7
+二搭	er da	10
+二金	er jin	46
+二命	er ming	13
+二趟	er tang	3
+二维码	er wei ma	8000
+二箱	er xiang	12
+二游	er you	85
+发布窗口	fa bu chuang kou	220	modern_2026:职场办公词
+发发	fa fa	431
+发缝	fa feng	28
+珐露珊	fa lu shan	2
+发绿豆芽	fa lv dou ya	35
+发卖	fa mai	47
+发面馒头	fa mian man tou	35
+发票抬头	fa piao tai tou	220	modern_2026:职场办公词
+法式甜品	fa shi tian pin	35
+法式吐司	fa shi tu si	35
+法式羊排	fa shi yang pai	35
+发小红书	fa xiao hong shu	11
+翻车	fan che	5000
+饭搭子	fan da zi	4000
+饭点了	fan dian le	333
+范琦	fan qi	1
+番茄饭	fan qie fan	25
+番茄肥牛	fan qie fei niu	35
+番茄鸡	fan qie ji	53
+番茄面	fan qie mian	25
+番茄浓汤	fan qie nong tang	35
+番茄排骨	fan qie pai gu	35
+番茄肉酱	fan qie rou jiang	35
+番茄沙拉	fan qie sha la	35
+番茄虾	fan qie xia	25
+番茄虾仁	fan qie xia ren	35
+翻糖蛋糕	fan tang dan gao	35
+饭团子	fan tuan zi	25
+反向充电	fan xiang chong dian	220	modern_2026:数码家居
+翻译工具	fan yi gong ju	180
+泛用	fan yong	150
+烦炸	fan zha	1
+放冰箱	fang bing xiang	150
+放菜鸟	fang cai niao	1
+方程豹	fang cheng bao	4000
+仿赛	fang sai	42
+防晒霜	fang shai shuang	5500
+放心借	fang xin jie	1
+方圆脸	fang yuan lian	4
+放在这里	fang zai zhe li	180	qwen_coherence(wx=1080)
+放纵餐	fang zong can	5
+放纵日	fang zong ri	10
+非常完美	fei chang wan mei	108
+翡翠白菜	fei cui bai cai	35
+翡翠白玉	fei cui bai yu	35
+翡翠虾仁	fei cui xia ren	35
+肥鹅	fei e	10
+飞凡	fei fan	220	modern_2026:新能源车与智驾
+非凡大师	fei fan da shi	80
+非柜面	fei gui mian	41
+飞拉达	fei la da	8
+菲伦	fei lun	6
+费南雪	fei nan xue	25
+肥牛饭	fei niu fan	29
+肥牛卷	fei niu juan	85
+肥牛面	fei niu mian	25
+肥牛汤	fei niu tang	25
+飞盘	fei pan	5000
+飞腾信息	fei teng xin xi	50
+废土风	fei tu feng	13
+分辨率	fen bian lv	6500
+忿忿不平	fen fen bu ping	35
+粉荔枝	fen li zhi	1
+粉丝灯牌	fen si deng pai	2
+纷玩岛	fen wan dao	80
+氛围灯	fen wei deng	220	modern_2026:数码家居
+氛围感	fen wei gan	5000
+分析软件	fen xi ruan jian	170
+分享经济	fen xiang jing ji	160
+分支	fen zhi	7000
+蜂巢能源	feng chao neng yuan	173
+风吹半夏	feng chui ban xia	26
+凤凰蛋	feng huang dan	13
+凤凰视频	feng huang shi pin	355
+蜂蜜蛋糕	feng mi dan gao	35
+蜂蜜鸡翅	feng mi ji chi	35
+蜂蜜柠檬	feng mi ning meng	39
+蜂蜜柚子	feng mi you zi	38
+凤尾虾	feng wei xia	32
+风系	feng xi	37
+风险项	feng xian xiang	220	modern_2026:职场办公词
+封训	feng xun	1
+福登	fu deng	76
+负负	fu fu	10
+副攻	fu gong	150
+伏黑	fu hei	6
+付款码	fu kuan ma	6500
+芙莉莲	fu li lian	49
+辅瞄	fu miao	1
+孚能科技	fu neng ke ji	101
+复盘会	fu pan hui	220	modern_2026:职场办公词
+腐皮卷	fu pi juan	25
+福气安康	fu qi an kang	58
+福瑞控	fu rui kong	2
+辐射板	fu she ban	2
+福寿齐天	fu shou qi tian	35
+福寿延年	fu shou yan nian	66
+福寿圆满	fu shou yuan man	104
+付尾款	fu wei kuan	260
+富裕幸福	fu yu xing fu	35
+嘎嘎好吃	ga ga hao chi	3
+嘎嘎好看	ga ga hao kan	1
+嘎嘎帅	ga ga shuai	1
+咖喱鸡丁	ga li ji ding	35
+咖喱鸡块	ga li ji kuai	35
+盖浇面	gai jiao mian	25
+干拌面	gan ban mian	32
+干贝粥	gan bei zhou	25
+干煸鸡	gan bian ji	25
+干豆腐卷	gan dou fu juan	35
+干豆角	gan dou jiao	32
+干饭啦	gan fan la	2
+干饭去	gan fan qu	1
+干锅包菜	gan guo bao cai	35
+干锅菜花	gan guo cai hua	35
+干锅花菜	gan guo hua cai	38
+干锅鸡杂	gan guo ji za	35
+干锅排骨	gan guo pai gu	35
+干锅田鸡	gan guo tian ji	35
+干锅土豆	gan guo tu dou	35
+干锅虾	gan guo xia	25
+干锅鸭头	gan guo ya tou	136
+肝活	gan huo	2
+感冒药	gan mao yao	5500
+干炸带鱼	gan zha dai yu	35
+港式奶茶	gang shi nai cha	36
+刚需	gang xu	5000
+港中深	gang zhong shen	200
+告别诗	gao bie shi	2
+高定	gao ding	700
+高端购物	gao duan gou wu	1
+高合汽车	gao he qi che	142
+高级感	gao ji gan	5000
+高考生	gao kao sheng	180	qwen_coherence(wx=1017)
+郜林	gao lin	150
+高颅顶	gao lu ding	18
+高刷	gao shua	5000
+高铁站	gao tie zhan	7500
+高消	gao xiao	7
+疙瘩面	ge da mian	25
+格拉默	ge la mo	15
+歌手直播	ge shou zhi bo	5
+隔水炖	ge shui dun	83
+戈娅	ge ya	5
+鸽子汤	ge zi tang	25
+给个皮肤	gei ge pi fu	1
+跟播	gen bo	3
+跟练	gen lian	226
+梗图	geng tu	50
+梗指南	geng zhi nan	1
+工程问题	gong cheng wen ti	180	qwen_coherence(wx=765)
+拱出去	gong chu qu	7
+公共地图	gong gong di tu	4
+公开发售	gong kai fa shou	150
+公募基金	gong mu ji jin	150
+共情	gong qing	5000
+恭喜二位	gong xi er wei	35
+恭喜各位	gong xi ge wei	35
+共享单车	gong xiang dan che	6000
+共享日历	gong xiang ri li	220	modern_2026:职场办公词
+工业油	gong ye you	2
+公域流量	gong yu liu liang	220	modern_2026:社区/内容/电商新词
+公钟	gong zhong	4
+工作表现	gong zuo biao xian	180	qwen_coherence(wx=1107)
+工作流	gong zuo liu	6000
+狗狗祟祟	gou gou sui sui	5
+勾号	gou hao	300
+狗卷	gou juan	2
+狗卡	gou ka	102
+狗年吉祥	gou nian ji xiang	35
+钩索	gou suo	23
+沟通一下	gou tong yi xia	282
+勾心斗角	gou xin dou jiao	87
+够用了	gou yong le	430
+孤雏	gu chu	17
+谷店	gu dian	80
+孤独摇滚	gu du yao gun	97
+谷歌公司	gu ge gong si	450
+固卡	gu ka	1
+咕咾肉	gu lao rou	25
+古茗	gu ming	360	modern_2026:餐饮消费品牌
+故障复盘	gu zhang fu pan	220	modern_2026:职场办公词
+孤爪研磨	gu zhao yan mo	3
+挂号	gua hao	7500
+挂链接	gua lian jie	31
+拐求	guai qiu	1
+掼蛋	guan dan	11
+官谷	guan gu	4
+莞莞类卿	guan guan lei qing	13
+关关难过关关过	guan guan nan guo guan guan guo	100
+关键结果	guan jian jie guo	220	modern_2026:职场办公词
+关键指标	guan jian zhi biao	190
+观影团	guan ying tuan	22
+广东肠粉	guang dong chang fen	35
+光伏发电	guang fu fa dian	190
+光刻机	guang ke ji	5500
+逛累了	guang lei le	408
+广汽集团	guang qi ji tuan	385
+广式肠粉	guang shi chang fen	35
+光夜	guang ye	8
+光宇游戏	guang yu you xi	450
+广子	guang zi	15
+桂花茶	gui hua cha	25
+桂花酒酿	gui hua jiu niang	35
+桂花年糕	gui hua nian gao	35
+硅基	gui ji	110
+桂瑞	gui rui	1
+滚滚财源	gun gun cai yuan	35
+锅巴土豆	guo ba tu dou	35
+过保了	guo bao le	33
+国谷	guo gu	3
+国国	guo guo	10
+国美在线	guo mei zai xian	220	modern_2026:社区/内容/电商新词
+国企招聘	guo qi zhao pin	160
+锅贴饺子	guo tie jiao zi	35
+果型	guo xing	20
+国轩高科	guo xuan gao ke	349
+国乙	guo yi	22
+郭跃	guo yue	150
+果真吗	guo zhen ma	1
+果子熟了	guo zi shu le	4
+哈基米	ha ji mi	800
+哈圈	ha quan	4
+海参汤	hai can tang	25
+海参粥	hai can zhou	25
+海蛏	hai cheng	25
+海带豆腐	hai dai dou fu	35
+海胆炒饭	hai dan chao fan	35
+海胆蒸蛋	hai dan zheng dan	35
+海尔智家	hai er zhi jia	198
+海竿	hai gan	300
+还可以了	hai ke yi le	354
+海来阿木	hai lai a mu	2
+海鲈鱼	hai lu yu	25
+海螺面	hai luo mian	25
+海参泡发	hai shen pao fa	35
+海嗣	hai si	5
+海苔饭团	hai tai fan tuan	35
+海棠角	hai tang jiao	3
+海鲜煲	hai xian bao	25
+海鲜饼	hai xian bing	70
+海鲜炒面	hai xian chao mian	35
+海鲜大咖	hai xian da ka	35
+海鲜豆腐	hai xian dou fu	35
+海鲜饭	hai xian fan	101
+海鲜锅	hai xian guo	25
+海鲜火锅	hai xian huo guo	36
+海鲜焗饭	hai xian ju fan	35
+海鲜泡饭	hai xian pao fan	35
+海鲜披萨	hai xian pi sa	35
+海鲜沙拉	hai xian sha la	35
+海鲜意面	hai xian yi mian	35
+海鲜粥	hai xian zhou	60
+海信视像	hai xin shi xiang	50
+海鸭蛋	hai ya dan	25
+汉堡排	han bao pai	25
+汉堡坯	han bao pi	25
+汉堡肉	han bao rou	25
+汉堡肉饼	han bao rou bing	35
+含金量	han jin liang	4500
+韩式拌饭	han shi ban fan	35
+韩式烤肉	han shi kao rou	35
+韩式冷面	han shi leng mian	35
+韩式年糕	han shi nian gao	35
+韩式泡菜	han shi pao cai	45
+韩式炸鸡	han shi zha ji	35
+旱死了	han si le	5
+韩廷	han ting	24
+杭椒牛柳	hang jiao niu liu	35
+昊铂	hao bo	220	modern_2026:新能源车与智驾
+好吃吧	hao chi ba	308
+好吃了	hao chi le	527
+好吃呢	hao chi ne	404
+好吃哦	hao chi o	408
+好吃呀	hao chi ya	357
+好多年了	hao duo nian le	362
+好贵啊	hao gui a	315
+好喝了	hao he le	308
+好很多了	hao hen duo le	312
+好几年了	hao ji nian le	380
+好家伙	hao jia huo	5000
+好看爱看	hao kan ai kan	80
+好看多了	hao kan duo le	301
+蚝烙	hao lao	25
+好逆天	hao ni tian	80
+好评吧	hao ping ba	334
+薅起来	hao qi lai	23
+好社死	hao she si	1
+好素	hao su	1
+好太多了	hao tai duo le	344
+嚎啕大哭	hao tao da ku	63
+好特卖	hao te mai	19
+好下头	hao xia tou	1
+好想来	hao xiang lai	280
+好腥	hao xing	1
+耗油生菜	hao you sheng cai	35
+好孕	hao yun	300
+好运不断	hao yun bu duan	35
+好运加身	hao yun jia shen	50
+好运将至	hao yun jiang zhi	72
+好运一生	hao yun yi sheng	125
+好抓马	hao zhua ma	1
+蒿子粑粑	hao zi ba ba	90
+河北彩花	he bei cai hua	1
+合并	he bing	7500
+合家欢聚	he jia huan ju	35
+合家平安	he jia ping an	107
+合家团聚	he jia tuan ju	35
+阖家团聚	he jia tuan ju	35
+荷兰松饼	he lan song bing	35
+盒马鲜生	he ma xian sheng	50
+禾念	he nian	47
+和平精英	he ping jing ying	5000
+核酸	he suan	5000
+荷塘小炒	he tang xiao chao	35
+核桃包	he tao bao	25
+核桃编程	he tao bian cheng	200	modern_2026:教育学习
+核桃饼	he tao bing	25
+核桃蛋糕	he tao dan gao	35
+核桃面包	he tao mian bao	35
+核桃粘	he tao zhan	25
+合同审批	he tong shen pi	220	modern_2026:职场办公词
+合养	he yang	2
+河野华	he ye hua	1
+蚵仔面线	he zai mian xian	35
+黑豆豆浆	hei dou dou jiang	35
+黑椒鸡扒	hei jiao ji ba	35
+黑椒鸡腿	hei jiao ji tui	35
+黑椒牛排	hei jiao niu pai	35
+黑椒牛肉	hei jiao niu rou	43
+黑椒意面	hei jiao yi mian	35
+黑麦馒头	hei mai man tou	35
+黑麦面包	hei mai mian bao	35
+黑麦吐司	hei mai tu si	35
+黑米糕	hei mi gao	36
+黑神话	hei shen hua	5000
+黑尾	hei wei	28
+黑乌龙	hei wu long	2
+黑鱼汤	hei yu tang	25
+黑芝麻糖	hei zhi ma tang	35
+很饱了	hen bao le	347
+很不错啊	hen bu cuo a	376
+很不错哦	hen bu cuo o	416
+很出片	hen chu pian	7
+很多年了	hen duo nian le	391
+很好吃啊	hen hao chi a	368
+很好吃哦	hen hao chi o	345
+很卷	hen juan	147
+很难评	hen nan ping	2
+很炸裂	hen zha lie	14
+红包	hong bao	12000
+红茶冻	hong cha dong	25
+红茶奶酥	hong cha nai su	35
+红底照	hong di zhao	80
+红豆包	hong dou bao	25
+红豆饭	hong dou fan	25
+红豆糕	hong dou gao	32
+红豆年糕	hong dou nian gao	35
+红豆沙馅	hong dou sha xian	35
+红豆酥饼	hong dou su bing	35
+红豆吐司	hong dou tu si	35
+红豆馅	hong dou xian	73
+鸿福	hong fu	13
+红烩牛肉	hong hui niu rou	35
+红酒牛排	hong jiu niu pai	35
+红鸾吉星	hong luan ji xing	84
+鸿蒙	hong meng	7500
+红烧鲍鱼	hong shao bao yu	35
+红烧鳊鱼	hong shao bian yu	35
+红烧鲳鱼	hong shao chang yu	35
+红烧翅根	hong shao chi gen	35
+红烧大排	hong shao da pai	35
+红烧带鱼	hong shao dai yu	35
+红烧豆腐	hong shao dou fu	35
+红烧肥肠	hong shao fei chang	35
+红烧鸡翅	hong shao ji chi	35
+红烧鸡块	hong shao ji kuai	35
+红烧鸡腿	hong shao ji tui	35
+红烧鲫鱼	hong shao ji yu	35
+红烧鸡爪	hong shao ji zhua	35
+红烧萝卜	hong shao luo bu	35
+红烧乳鸽	hong shao ru ge	35
+红烧土豆	hong shao tu dou	35
+红烧小排	hong shao xiao pai	35
+红烧鸭	hong shao ya	25
+红烧鸭子	hong shao ya zi	35
+红烧羊肉	hong shao yang rou	39
+红烧肘子	hong shao zhou zi	35
+红烧猪脚	hong shao zhu jiao	35
+弘石	hong shi	1
+红薯饼	hong shu bing	25
+红薯片	hong shu pian	25
+红薯糖水	hong shu tang shui	35
+红薯条	hong shu tiao	25
+红薯丸子	hong shu wan zi	35
+红薯馅	hong shu xian	25
+红薯叶	hong shu ye	25
+红糖饼	hong tang bing	25
+红糖冰粉	hong tang bing fen	35
+红糖糍粑	hong tang ci ba	35
+红糖发糕	hong tang fa gao	35
+红糖鸡蛋	hong tang ji dan	35
+红糖姜茶	hong tang jiang cha	35
+红糖馒头	hong tang man tou	35
+红温	hong wen	2
+红温了	hong wen le	1
+红夜	hong ye	3
+鸿运高照	hong yun gao zhao	35
+红枣茶	hong zao cha	25
+红枣蛋糕	hong zao dan gao	35
+红枣发糕	hong zao fa gao	35
+红枣糕	hong zao gao	25
+红枣姜茶	hong zao jiang cha	35
+红枣馒头	hong zao man tou	35
+红枣牛奶	hong zao niu nai	35
+红枣银耳	hong zao yin er	35
+红枣粥	hong zao zhou	25
+厚蛋烧	hou dan shao	52
+后悔啊	hou hui a	308
+候机	hou ji	5500
+厚礼蟹	hou li xie	3
+厚米	hou mi	5
+厚乳	hou ru	30
+厚乳拿铁	hou ru na tie	4000
+候选词	hou xuan ci	6000
+烀饼	hu bing	25
+互联网嘴替	hu lian wang zui ti	200	modern_2026:生活口语热词
+胡萝卜粥	hu luo bo zhou	96
+胡萝卜干	hu luo bu gan	35
+胡萝卜鸡	hu luo bu ji	35
+胡萝卜面	hu luo bu mian	35
+胡萝卜糖	hu luo bu tang	35
+虎皮椒	hu pi jiao	25
+虎皮青椒	hu pi qing jiao	35
+琥珀核桃	hu po he tao	35
+虎扑论坛	hu pu lun tan	220	modern_2026:社区/内容/电商新词
+虎扑体育	hu pu ti yu	301
+胡塞	hu sai	16
+互赏	hu shang	1
+沪上阿姨	hu shang a yi	10
+户外经济	hu wai jing ji	210	modern_2026:餐饮消费品牌
+画饼	hua bing	4000
+花菜炒肉	hua cai chao rou	35
+滑蛋	hua dan	91
+滑蛋饭	hua dan fan	3
+华帝股份	hua di gu fen	277
+花甲粉	hua jia fen	25
+花椒鸡	hua jiao ji	25
+花胶汤	hua jiao tang	25
+花馒头	hua man tou	25
+化气	hua qi	28
+花生豆浆	hua sheng dou jiang	35
+花生奶	hua sheng nai	25
+花生酥饼	hua sheng su bing	35
+花生酥糖	hua sheng su tang	35
+花生汤圆	hua sheng tang yuan	35
+划算啊	hua suan a	307
+划算了	hua suan le	362
+华为荣耀	hua wei rong yao	450
+华为商城	hua wei shang cheng	315
+华夏基金	hua xia ji jin	150
+华域汽车	hua yu qi che	290
+换电服务	huan dian fu wu	160
+换电站	huan dian zhan	5000
+幻觉	huan jue	5000
+欢乐吉祥	huan le ji xiang	71
+换帅	huan shuai	223
+幻塔	huan ta	146
+幻星	huan xing	3
+环氧彩砂	huan yang cai sha	6
+缓一天	huan yi tian	3
+黄版	huang ban	28
+黄豆浆	huang dou jiang	25
+黄豆猪蹄	huang dou zhu ti	35
+黄瓜炒蛋	huang gua chao dan	35
+黄瓜花	huang gua hua	25
+黄瓜火腿	huang gua huo tui	35
+黄瓜木耳	huang gua mu er	35
+黄金糕	huang jin gao	25
+黄金微针	huang jin wei zhen	5
+黄宣	huang xuan	12
+黄油蛋糕	huang you dan gao	35
+黄鱼面	huang yu mian	31
+回春如意	hui chun ru yi	50
+烩豆腐	hui dou fu	25
+灰度	hui du	5000
+灰度验证	hui du yan zheng	220	modern_2026:职场办公词
+回购	hui gou	5000
+回滚	hui gun	5000
+回滚预案	hui gun yu an	220	modern_2026:职场办公词
+回家团圆	hui jia tuan yuan	35
+回流票	hui liu piao	2
+烩麻食	hui ma shi	25
+会谢	hui xie	1
+会有人问	hui you ren wen	180	qwen_coherence(wx=801)
+会员日	hui yuan ri	170
+会员制超市	hui yuan zhi chao shi	220	modern_2026:社区/内容/电商新词
+灰枣	hui zao	250
+回诊	hui zhen	13
+混池	hun chi	2
+混合办公	hun he ban gong	220	modern_2026:职场办公词
+魂类	hun lei	31
+魂三	hun san	47
+婚丧喜庆	hun sang xi qing	35
+馄饨馅	hun tun xian	25
+婚姻美满	hun yin mei man	35
+婚姻问题	hun yin wen ti	180	qwen_coherence(wx=878)
+婚姻幸福	hun yin xing fu	35
+活爹	huo die	1
+活动运营	huo dong yun ying	170
+火锅汤底	huo guo tang di	35
+火锅丸子	huo guo wan zi	35
+火锅鱼	huo guo yu	25
+火花思维	huo hua si wei	200	modern_2026:教育学习
+祸津神	huo jin shen	9
+火山引擎	huo shan yin qing	50
+火腿炒面	huo tui chao mian	35
+火腿焖饭	huo tui men fan	35
+火腿沙拉	huo tui sha la	35
+火腿汤	huo tui tang	25
+火腿粥	huo tui zhou	25
+霍希	huo xi	3
+击败对手	ji bai dui shou	150
+机场	ji chang	15000
+鸡翅鸡腿	ji chi ji tui	35
+鸡脆骨	ji cui gu	91
+鸡蛋饼干	ji dan bing gan	35
+鸡蛋布丁	ji dan bu ding	35
+鸡蛋肠	ji dan chang	25
+鸡蛋炒面	ji dan chao mian	35
+鸡蛋豆腐	ji dan dou fu	35
+鸡蛋汉堡	ji dan han bao	35
+鸡蛋酱	ji dan jiang	29
+鸡蛋饺子	ji dan jiao zi	35
+鸡蛋韭菜	ji dan jiu cai	35
+鸡蛋卷	ji dan juan	57
+鸡蛋卷饼	ji dan juan bing	35
+鸡蛋面包	ji dan mian bao	35
+鸡蛋汤	ji dan tang	62
+鸡蛋汤面	ji dan tang mian	35
+鸡蛋玉米	ji dan yu mi	35
+鸡蛋粥	ji dan zhou	25
+嫉恶如仇	ji e ru chou	35
+积分商城	ji fen shang cheng	170
+机锋论坛	ji feng lun tan	175
+脊骨汤	ji gu tang	25
+极核	ji he	12
+极狐	ji hu	41
+几加几	ji jia ji	3
+鸡脚汤	ji jiao tang	25
+极氪	ji ke	5500
+极氪汽车	ji ke qi che	50
+寄了	ji le	900
+几命	ji ming	1
+鸡年大吉	ji nian da ji	35
+鸡排饭	ji pai fan	36
+鸡肉炒饭	ji rou chao fan	35
+鸡肉焗饭	ji rou ju fan	35
+鸡肉披萨	ji rou pi sa	35
+鸡肉沙拉	ji rou sha la	35
+鸡肉汤	ji rou tang	25
+鸡肉土豆	ji rou tu dou	35
+鸡肉丸子	ji rou wan zi	35
+鸡肉粥	ji rou zhou	25
+积食了	ji shi le	2
+即时零售	ji shi ling shou	220	modern_2026:社区/内容/电商新词
+即时配送	ji shi pei song	220	modern_2026:社区/内容/电商新词
+技术层面	ji shu ceng mian	150
+极速退款	ji su tui kuan	220	modern_2026:社区/内容/电商新词
+鸡汤面	ji tang mian	25
+急推	ji tui	3
+极限闪避	ji xian shan bi	5
+吉祥安康	ji xiang an kang	35
+吉祥好运	ji xiang hao yun	84
+吉祥美好	ji xiang mei hao	35
+吉祥平安	ji xiang ping an	35
+吉祥喜庆	ji xiang xi qing	35
+吉祥幸福	ji xiang xing fu	35
+吉祥圆满	ji xiang yuan man	35
+吉祥之意	ji xiang zhi yi	120
+吉祥之兆	ji xiang zhi zhao	90
+吉祥祝福	ji xiang zhu fu	35
+机械动力	ji xie dong li	15
+机械键盘	ji xie jian pan	6500
+纪星	ji xing	1
+吉星报喜	ji xing bao xi	53
+吉星庇佑	ji xing bi you	72
+吉星拱照	ji xing gong zhao	117
+吉星护佑	ji xing hu you	71
+吉星入命	ji xing ru ming	96
+吉星相助	ji xing xiang zhu	73
+吉星照耀	ji xing zhao yao	97
+继续加油	ji xu jia you	150
+继续坚持	ji xu jian chi	150
+继续支持	ji xu zhi chi	150
+吉伊	ji yi	1
+季莹莹	ji ying ying	1
+极禹	ji yu	23
+鸡爪煲	ji zhua bao	25
+鸡爪汤	ji zhua tang	25
+鸡枞	ji zong	34
+加班申请	jia ban shen qing	220	modern_2026:职场办公词
+家常烙饼	jia chang lao bing	35
+家常小菜	jia chang xiao cai	35
+家常小炒	jia chang xiao chao	35
+加急发货	jia ji fa huo	240
+家家团圆	jia jia tuan yuan	35
+佳节快乐	jia jie kuai le	35
+加金币	jia jin bi	9
+甲卷	jia juan	25
+加拉赫	jia la he	127
+假努力	jia nu li	360
+假千金	jia qian jin	12
+嘉然	jia ran	181
+家人团圆	jia ren tuan yuan	35
+家庭团圆	jia ting tuan yuan	35
+煎包	jian bao	180
+煎饼果子	jian bing guo zi	200
+煎带鱼	jian dai yu	25
+简单粗暴	jian dan cu bao	150
+煎蛋面	jian dan mian	25
+煎豆腐	jian dou fu	73
+煎馄饨	jian hun tun	25
+煎鸡翅	jian ji chi	25
+煎鸡排	jian ji pai	25
+煎鸡肉	jian ji rou	25
+煎鸡腿	jian ji tui	25
+煎鸡胸肉	jian ji xiong rou	35
+尖椒牛柳	jian jiao niu liu	35
+煎饺子	jian jiao zi	25
+捡金币	jian jin bi	4
+健康安宁	jian kang an ning	76
+健康餐	jian kang can	210	modern_2026:餐饮消费品牌
+健康管理	jian kang guan li	200
+健康是福	jian kang shi fu	35
+健康向上	jian kang xiang shang	35
+健康茁壮	jian kang zhuo zhuang	35
+健康咨询	jian kang zi xun	160
+煎馒头片	jian man tou pian	35
+煎米饼	jian mi bing	25
+煎酿豆腐	jian niang dou fu	35
+煎牛排	jian niu pai	56
+煎牛肉	jian niu rou	25
+键盘布局	jian pan bu ju	5000
+煎茄子	jian qie zi	25
+剪秋	jian qiu	46
+坚韧不拔	jian ren bu ba	35
+煎三文鱼	jian san wen yu	35
+健身餐	jian shen can	42
+健身搭子	jian shen da zi	200	modern_2026:生活口语热词
+碱水面	jian shui mian	25
+碱水面包	jian shui mian bao	20
+碱水粽	jian shui zong	25
+剪贴板	jian tie ban	7500
+煎土豆饼	jian tu dou bing	35
+煎吐司	jian tu si	25
+煎虾饼	jian xia bing	25
+鉴心	jian xin	1
+煎杏鲍菇	jian xing bao gu	35
+煎鳕鱼	jian xue yu	25
+煎羊排	jian yang pai	25
+煎鱼块	jian yu kuai	25
+菅原	jian yuan	24
+菅原孝支	jian yuan xiao zhi	9
+建盏	jian zhan	400
+减脂餐	jian zhi can	5000
+煎猪排	jian zhu pai	25
+腱子肉	jian zi rou	50
+酱爆茄子	jiang bao qie zi	35
+酱爆猪肝	jiang bao zhu gan	35
+姜饼屋	jiang bing wu	25
+酱炒鸡蛋	jiang chao ji dan	35
+酱醋茶	jiang cu cha	11
+讲道理	jiang dao li	4500
+酱骨架	jiang gu jia	25
+江淮汽车	jiang huai qi che	450
+酱黄豆	jiang huang dou	25
+酱椒鱼头	jiang jiao yu tou	35
+姜梨	jiang li	1
+江南韵	jiang nan yun	1
+酱排骨	jiang pai gu	27
+酱茄子	jiang qie zi	25
+酱肉包子	jiang rou bao zi	35
+姜糖膏	jiang tang gao	25
+酱香饼	jiang xiang bing	25
+酱香鸡	jiang xiang ji	25
+酱香鸡爪	jiang xiang ji zhua	35
+酱香牛肉	jiang xiang niu rou	35
+酱香排骨	jiang xiang pai gu	35
+酱香茄子	jiang xiang qie zi	35
+酱鸭舌	jiang ya she	25
+姜爷爷	jiang ye ye	8
+酱油炒饭	jiang you chao fan	48
+酱油肉	jiang you rou	25
+姜枣茶	jiang zao cha	25
+降噪耳机	jiang zao er ji	5500
+姜汁撞奶	jiang zhi zhuang nai	35
+酱肘子	jiang zhou zi	25
+酱猪蹄	jiang zhu ti	25
+交付物	jiao fu wu	220	modern_2026:职场办公词
+交付中心	jiao fu zhong xin	12
+浇给	jiao gei	1
+叫号	jiao hao	1200
+嚼嚼嚼	jiao jiao jiao	7
+交接文档	jiao jie wen dang	220	modern_2026:职场办公词
+蕉绿	jiao lv	4
+椒丘	jiao qiu	2
+酵色	jiao se	80
+交上好运	jiao shang hao yun	35
+焦糖苹果	jiao tang ping guo	35
+焦香	jiao xiang	334
+教学环境	jiao xue huan jing	180	qwen_coherence(wx=891)
+椒盐鸡	jiao yan ji	25
+椒盐烧饼	jiao yan shao bing	35
+椒盐土豆	jiao yan tu dou	35
+交易保护	jiao yi bao hu	130
+交易策略	jiao yi ce lve	180
+芥菜丝	jie cai si	25
+结婚吗	jie hun ma	307
+桀桀桀	jie jie jie	25
+接接接	jie jie jie	1
+芥末鸭掌	jie mo ya zhang	146
+捷尼赛思	jie ni sai si	6
+杰青	jie qing	200
+截图	jie tu	8000
+捷途	jie tu	220	modern_2026:新能源车与智驾
+解压	jie ya	5000
+阶跃星辰	jie yue xing chen	55
+金华酥饼	jin hua su bing	125
+金桔酱	jin jie jiang	25
+筋膜刀	jin mo dao	13
+金融科技	jin rong ke ji	200
+金汤肥牛	jin tang fei niu	35
+今天凌晨	jin tian ling chen	133
+今天中午	jin tian zhong wu	180	qwen_coherence(wx=1390)
+仅退款	jin tui kuan	220	modern_2026:社区/内容/电商新词
+尽享美味	jin xiang mei wei	6
+禁娱	jin yu	3
+精板	jing ban	18
+景点	jing dian	8000
+经典川菜	jing dian chuan cai	35
+京东自营	jing dong zi ying	220	modern_2026:社区/内容/电商新词
+镜流	jing liu	2
+净流出	jing liu chu	150
+精酿啤酒	jing niang pi jiu	210	modern_2026:餐饮消费品牌
+精品超市	jing pin chao shi	160
+静奢风	jing she feng	200	modern_2026:生活口语热词
+精神内耗	jing shen nei hao	4500
+精神状态	jing shen zhuang tai	4500
+精心打造	jing xin da zao	105
+竞业协议	jing ye xie yi	180
+精易论坛	jing yi lun tan	50
+静音鼠标	jing yin shu biao	220	modern_2026:数码家居
+经营业务	jing ying ye wu	180	qwen_coherence(wx=950)
+精粤	jing yue	2
+囧囧囧	jiong jiong jiong	5
+就不说了	jiu bu shuo le	489
+韭菜饼	jiu cai bing	25
+韭菜炒蛋	jiu cai chao dan	35
+韭菜馅	jiu cai xian	43
+酒搭子	jiu da zi	80
+九点了	jiu dian le	482
+就放假啦	jiu fang jia la	1
+就放心了	jiu fang xin le	360
+九宫格	jiu gong ge	6500
+就坏了	jiu huai le	398
+九黎城	jiu li cheng	1
+就凉快了	jiu liang kuai le	7
+揪面片	jiu mian pian	25
+救命	jiu ming	5000
+酒酿蛋	jiu niang dan	25
+酒酿馒头	jiu niang man tou	35
+旧态复萌	jiu tai fu meng	35
+酒香草头	jiu xiang cao tou	35
+酒糟鱼	jiu zao yu	25
+旧珍宝	jiu zhen bao	1
+桔饼	ju bing	25
+焗大虾	ju da xia	25
+桔钓沙	ju diao sha	1
+焗红薯	ju hong shu	25
+菊花鱼	ju hua yu	25
+焗鸡	ju ji	119
+举家团圆	ju jia tuan yuan	35
+焗南瓜	ju nan gua	28
+巨人网络	ju ren wang luo	403
+具身智能	ju shen zhi neng	4500
+巨省电	ju sheng dian	5
+焗土豆泥	ju tu dou ni	35
+巨香	ju xiang	21
+橘子罐头	ju zi guan tou	35
+卷不动	juan bu dong	49
+卷死	juan si	237
+卷王	juan wang	4500
+绝绝子	jue jue zi	800
+绝了	jue le	5500
+绝区零	jue qu ling	4500
+绝味鸭脖	jue wei ya bo	369
+军八	jun ba	180
+菌菇鸡汤	jun gu ji tang	35
+菌菇汤	jun gu tang	46
+均胜电子	jun sheng dian zi	317
+卡点到	ka dian dao	3
+卡顿	ka dun	6500
+咖啡搭子	ka fei da zi	200	modern_2026:生活口语热词
+咖啡经济	ka fei jing ji	210	modern_2026:餐饮消费品牌
+咖啡牛奶	ka fei niu nai	35
+咖啡液	ka fei ye	448
+卡卡罗	ka ka luo	1
+咖喱炒饭	ka li chao fan	35
+咖喱肥牛	ka li fei niu	35
+咖喱海鲜	ka li hai xian	35
+咖喱鸡饭	ka li ji fan	35
+咖喱焗饭	ka li ju fan	35
+咖喱乌冬	ka li wu dong	35
+咖喱羊肉	ka li yang rou	35
+咖喱鱼丸	ka li yu wan	35
+卡码	ka ma	5
+卡膜	ka mo	1
+卡皮巴拉	ka pi ba la	80
+卡维	ka wei	10
+卡砖	ka zhuan	1
+开抽	kai chou	1
+开放式耳机	kai fang shi er ji	4000
+开货车	kai huo che	51
+开机大吉	kai ji da ji	107
+开看	kai kan	4
+开市大吉	kai shi da ji	35
+开睡	kai shui	1
+开胃汤	kai wei tang	25
+开胃小菜	kai wei xiao cai	35
+开心幸福	kai xin xing fu	35
+开源模型	kai yuan mo xing	4500
+看名字	kan ming zi	180	qwen_coherence(wx=1044)
+坎特洛特	kan te luo te	3
+看心情	kan xin qing	180	qwen_coherence(wx=963)
+抗糖	kang tang	4000
+抗遗忘	kang yi wang	33
+烤蛋糕	kao dan gao	34
+烤豆皮	kao dou pi	25
+考公	kao gong	6000
+烤海鲜	kao hai xian	25
+烤红薯片	kao hong shu pian	35
+烤花生米	kao hua sheng mi	35
+烤鸡胸肉	kao ji xiong rou	35
+烤鸡爪	kao ji zhua	25
+烤韭菜	kao jiu cai	25
+烤肋排	kao lei pai	25
+烤馒头	kao man tou	88
+烤馒头片	kao man tou pian	43
+烤面筋	kao mian jin	31
+烤蘑菇	kao mo gu	25
+烤南瓜	kao nan gua	25
+烤脑花	kao nao hua	25
+烤排骨	kao pai gu	39
+烤盘饭	kao pan fan	5
+烤培根	kao pei gen	25
+烤披萨	kao pi sa	25
+靠谱	kao pu	8500
+考勤打卡	kao qin da ka	220	modern_2026:职场办公词
+烤全鸡	kao quan ji	25
+烤乳鸽	kao ru ge	25
+烤三文鱼	kao san wen yu	41
+烤扇贝	kao shan bei	25
+烤苕皮	kao shao pi	80
+烤生蚝	kao sheng hao	63
+考试题库	kao shi ti ku	170
+烤蔬菜	kao shu cai	36
+烤薯角	kao shu jiao	25
+烤薯条	kao shu tiao	25
+烤土豆	kao tu dou	83
+烤土豆泥	kao tu dou ni	35
+烤土豆片	kao tu dou pian	35
+烤五花肉	kao wu hua rou	85
+烤香肠	kao xiang chang	25
+烤香菇	kao xiang gu	28
+烤鳕鱼	kao xue yu	25
+考研	kao yan	8500
+烤猪排	kao zhu pai	25
+烤猪肉	kao zhu rou	25
+烤猪蹄	kao zhu ti	27
+烤紫菜	kao zi cai	25
+客单价	ke dan jia	220	modern_2026:社区/内容/电商新词
+客服代表	ke fu dai biao	180	qwen_coherence(wx=819)
+可画	ke hua	114
+科技金融	ke ji jin rong	160
+柯莱	ke lai	19
+可琳	ke lin	1
+科目二	ke mu er	188
+科目一	ke mu yi	177
+可能吧	ke neng ba	394
+客厅影院	ke ting ying yuan	220	modern_2026:数码家居
+科学有效	ke xue you xiao	180	qwen_coherence(wx=1044)
+可以吧	ke yi ba	602
+可以的	ke yi de	7000
+磕一个	ke yi ge	182
+可以啦	ke yi la	421
+可以了	ke yi le	671
+可以生吃	ke yi sheng chi	180	qwen_coherence(wx=783)
+可以想见	ke yi xiang jian	180	qwen_coherence(wx=932)
+蚵仔煎	ke zai jian	36
+客制化	ke zhi hua	4500
+肯悦咖啡	ken yue ka fei	210	modern_2026:餐饮消费品牌
+孔凤春	kong feng chun	80
+空腹有氧	kong fu you yang	18
+空气炸锅	kong qi zha guo	6000
+空悬	kong xuan	192
+口袋相机	kou dai xiang ji	220	modern_2026:数码家居
+扣地	kou di	15
+口语练习	kou yu lian xi	200	modern_2026:教育学习
+酷安社区	ku an she qu	220	modern_2026:社区/内容/电商新词
+苦茶子	ku cha zi	11
+裤带面	ku dai mian	25
+库迪	ku di	4500
+库蒂	ku di	2
+库迪咖啡	ku di ka fei	80
+苦瓜煲	ku gua bao	25
+苦瓜炒蛋	ku gua chao dan	35
+苦瓜炒肉	ku gua chao rou	35
+苦瓜酿	ku gua niang	25
+苦瓜汤	ku gua tang	25
+苦瓜汁	ku gua zhi	25
+库洛游戏	ku luo you xi	50
+快充	kuai chong	7000
+快充头	kuai chong tou	220	modern_2026:数码家居
+快递柜	kuai di gui	6000
+快速定位	kuai su ding wei	180	qwen_coherence(wx=904)
+快团团	kuai tuan tuan	37
+快销	kuai xiao	300
+狂欢之椅	kuang huan zhi yi	12
+狂炫	kuang xuan	8
+奎八	kui ba	1
+亏贼	kui zei	1
+困飞了	kun fei le	1
+昆仑万维	kun lun wan wei	364
+扩图	kuo tu	5
+扩展阅读	kuo zhan yue du	180
+腊八快乐	la ba kuai le	35
+腊八蒜	la ba suan	25
+辣白菜汤	la bai cai tang	35
+拉爆了	la bao le	15
+辣菜	la cai	64
+腊肠炒饭	la chang chao fan	35
+腊肠饭	la chang fan	25
+腊肠焖饭	la chang men fan	35
+辣炒蛏子	la chao cheng zi	35
+辣炒蛤蜊	la chao ge li	35
+辣炒花甲	la chao hua jia	35
+辣炒年糕	la chao nian gao	36
+辣炒牛肉	la chao niu rou	35
+辣炒蚬子	la chao xian zi	35
+腊鸡腿	la ji tui	25
+辣椒炒蛋	la jiao chao dan	35
+辣椒炒肉	la jiao chao rou	35
+拉拉队员	la la dui yuan	14
+拉流	la liu	3
+拉满	la man	5000
+菈妮	la ni	136
+辣年糕	la nian gao	25
+辣牛肉	la niu rou	150
+腊牛肉	la niu rou	25
+腊排骨	la pai gu	48
+辣评	la ping	10
+腊肉饭	la rou fan	25
+腊味饭	la wei fan	25
+拉乌	la wu	13
+辣鸭脖	la ya bo	25
+腊鸭腿	la ya tui	25
+辣子鸡块	la zi ji kuai	35
+濑粉	lai fen	250
+徕芬	lai fen	1
+莱西奥	lai xi ao	8
+莱伊	lai yi	9
+懒得喷	lan de pen	11
+蓝莓果	lan mei guo	29
+蓝莓酱	lan mei jiang	108
+蓝莓山药	lan mei shan yao	60
+蓝莓酸奶	lan mei suan nai	35
+懒人面	lan ren mian	25
+烂熟于心	lan shu yu xin	35
+岚图	lan tu	52
+岚图汽车	lan tu qi che	97
+兰湘子	lan xiang zi	1
+浪潮信息	lang chao xin xi	346
+郎平	lang ping	150
+狼牙土豆	lang ya tu dou	35
+老板电器	lao ban dian qi	364
+老醋花生	lao cu hua sheng	35
+老股	lao gu	86
+老鲤	lao li	3
+老面馒头	lao mian man tou	35
+烙馍	lao mo	25
+老破小	lao po xiao	363
+老钱风	lao qian feng	200	modern_2026:生活口语热词
+老深渊	lao shen yuan	1
+醪糟汤圆	lao zao tang yuan	35
+乐子人	le zi ren	3500
+擂饭	lei fan	1
+累麻了	lei ma le	1
+镭射票	lei she piao	1
+雷兹	lei zi	68
+冷颤	leng chan	400
+冷吃牛肉	leng chi niu rou	35
+冷锅串串	leng guo chuan chuan	35
+冷链物流	leng lian wu liu	190
+冷泡茶	leng pao cha	25
+里程焦虑	li cheng jiao lv	220	modern_2026:新能源车与智驾
+立春快乐	li chun kuai le	35
+立冬快乐	li dong kuai le	35
+立减金	li jian jin	15
+立库	li ku	1
+李莲花	li lian hua	2
+藜麦沙拉	li mai sha la	35
+离谱	li pu	5000
+荔浦芋头	li pu yu tou	35
+梨汤	li tang	29
+理想汽车	li xiang qi che	5000
+离职交接	li zhi jiao jie	220	modern_2026:职场办公词
+荔枝酒	li zhi jiu	25
+栗子焖鸡	li zi men ji	35
+联动套餐	lian dong tao can	2
+练肩	lian jian	110
+连麻	lian ma	1
+莲藕猪肉	lian ou zhu rou	35
+链在一起	lian zai yi qi	6
+连赞	lian zan	9
+恋综	lian zong	13
+两癌	liang ai	3
+凉拌白菜	liang ban bai cai	35
+凉拌菠菜	liang ban bo cai	35
+凉拌豆芽	liang ban dou ya	35
+凉拌粉	liang ban fen	25
+凉拌腐竹	liang ban fu zhu	35
+凉拌海蜇	liang ban hai zhe	35
+凉拌黄瓜	liang ban huang gua	35
+凉拌鸡	liang ban ji	25
+凉拌鸡胸	liang ban ji xiong	35
+凉拌鸡爪	liang ban ji zhua	35
+凉拌苦菊	liang ban ku ju	35
+凉拌萝卜	liang ban luo bu	35
+凉拌木耳	liang ban mu er	36
+凉拌牛肉	liang ban niu rou	35
+凉拌藕片	liang ban ou pian	35
+凉拌青瓜	liang ban qing gua	35
+凉拌秋葵	liang ban qiu kui	35
+凉拌三丝	liang ban san si	35
+凉拌茼蒿	liang ban tong hao	35
+凉拌莴笋	liang ban wo sun	35
+凉拌香菜	liang ban xiang cai	35
+量大管饱	liang da guan bao	61
+凉瓜牛肉	liang gua niu rou	35
+量化	liang hua	6000
+两荤一素	liang hun yi su	26
+两命	liang ming	23
+良品铺子	liang pin pu zi	405
+量身打造	liang shen da zao	109
+晾完了	liang wan le	1
+两晚上	liang wan shang	23
+聊天搭子	liao tian da zi	3000
+淋面蛋糕	lin mian dan gao	35
+林尼	lin ni	4
+磷酸铁锂	lin suan tie li	220	modern_2026:新能源车与智驾
+林致	lin zhi	3
+绫华	ling hua	24
+灵活用工	ling huo yong gong	220	modern_2026:职场办公词
+铃兰花	ling lan hua	9
+灵鹿	ling lu	3
+零命	ling ming	33
+零跑	ling pao	4500
+绫人	ling ren	19
+令人感叹	ling ren gan tan	74
+令使	ling shi	6
+零食很忙	ling shi hen mang	210	modern_2026:餐饮消费品牌
+零食有鸣	ling shi you ming	80
+零糖	ling tang	21
+玲王	ling wang	3
+零一万物	ling yi wan wu	50
+领展	ling zhan	17
+六格	liu ge	29
+刘回	liu hui	4
+榴莲班戟	liu lian ban ji	35
+榴莲蛋挞	liu lian dan ta	35
+榴莲披萨	liu lian pi sa	35
+榴莲千层	liu lian qian ceng	35
+榴莲芝士	liu lian zhi shi	35
+六命	liu ming	24
+溜肉段	liu rou duan	25
+流沙包	liu sha bao	57
+六时吉祥	liu shi ji xiang	89
+柳条人	liu tiao ren	2
+流言飞语	liu yan fei yu	35
+六一快乐	liu yi kuai le	35
+留子	liu zi	17
+龙凤吉祥	long feng ji xiang	52
+龙年快乐	long nian kuai le	35
+龙虾尾	long xia wei	28
+龙虾意面	long xia yi mian	35
+龙芯中科	long xin zhong ke	236
+漏音	lou yin	60
+录播课	lu bo ke	200	modern_2026:教育学习
+卤大肠	lu da chang	25
+卤豆干	lu dou gan	25
+陆放	lu fang	6
+卤肥肠	lu fei chang	25
+卤货	lu huo	11
+卤鸡翅	lu ji chi	25
+卤鸡爪	lu ji zhao	25
+陆景和	lu jing he	3
+卤牛腱	lu niu jian	25
+卤牛腱子	lu niu jian zi	35
+录屏	lu ping	6000
+鹿茸菇	lu rong gu	4
+卤肉面	lu rou mian	25
+芦笋浓汤	lu sun nong tang	35
+卤味拼盘	lu wei pin pan	35
+路亚	lu ya	200	modern_2026:生活口语热词
+卤鸭脖	lu ya bo	25
+卤鸭头	lu ya tou	25
+露营	lu ying	6500
+露营经济	lu ying jing ji	210	modern_2026:餐饮消费品牌
+卤猪脚	lu zhu jiao	25
+卤猪蹄	lu zhu ti	25
+乱回	luan hui	2
+萝卜菜	luo bo cai	25
+萝卜快跑	luo bo kuai pao	14
+萝卜豆腐	luo bu dou fu	35
+萝卜饭	luo bu fan	25
+萝卜牛肉	luo bu niu rou	35
+萝卜丝汤	luo bu si tang	35
+落地醒	luo di xing	4
+罗汉斋	luo han zhai	25
+罗勒酱	luo le jiang	25
+罗勒青酱	luo le qing jiang	35
+洛琪希	luo qi xi	1
+绿豆冰糕	lv dou bing gao	35
+绿豆粉皮	lv dou fen pi	35
+绿豆沙馅	lv dou sha xian	35
+绿豆酥	lv dou su	25
+绿豆酥饼	lv dou su bing	35
+绿豆馅	lv dou xian	34
+绿豆薏米	lv dou yi mi	35
+绿色金融	lv se jin rong	170
+旅游搭子	lv you da zi	3500
+马记永	ma ji yong	1
+麻酱拌面	ma jiang ban mian	35
+麻酱烧饼	ma jiang shao bing	35
+马鲛	ma jiao	38
+麻椒鸡	ma jiao ji	25
+麻辣拌	ma la ban	49
+麻辣花生	ma la hua sheng	35
+麻辣鸡翅	ma la ji chi	35
+麻辣鸡丝	ma la ji si	35
+麻辣烤鱼	ma la kao yu	35
+麻辣米线	ma la mi xian	35
+麻辣面	ma la mian	25
+马拉松	ma la song	6000
+麻辣土豆	ma la tu dou	35
+麻辣虾	ma la xia	25
+麻辣鲜香	ma la xian xiang	42
+麻辣香肠	ma la xiang chang	35
+麻辣小面	ma la xiao mian	35
+麻辣鸭	ma la ya	25
+麻辣鸭脖	ma la ya bo	35
+麻辣鸭头	ma la ya tou	35
+麻辣猪蹄	ma la zhu ti	35
+麻辣子鸡	ma la zi ji	87
+麻了	ma le	4500
+妈沫	ma mo	2
+马年大吉	ma nian da ji	125
+麻薯面包	ma shu mian bao	35
+麻薯球	ma shu qiu	25
+卖西瓜	mai xi gua	41
+麦虾	mai xia	25
+曼波	man bo	10
+漫播	man bo	6
+漫长的季节	man chang de ji jie	100
+慢炖锅	man dun guo	25
+满阶	man jie	6
+满满幸福	man man xing fu	35
+曼塔	man ta	5
+馒头花卷	man tou hua juan	35
+馒头片	man tou pian	136
+满小饱	man xiao bao	80
+满油	man you	35
+满油满电	man you man dian	5
+鳗鱼饭	man yu fan	126
+满赠	man zeng	220
+盲抽	mang chou	6
+芒果慕斯	mang guo mu si	35
+芒果千层	mang guo qian ceng	35
+猫雷	mao lei	2
+猫猫虫	mao mao chong	4
+茅子	mao zi	6
+妹宝	mei bao	6
+梅菜干	mei cai gan	25
+梅菜肉饼	mei cai rou bing	35
+没超时	mei chao shi	6
+美的集团	mei de ji tuan	450
+梅冻	mei dong	2
+霉豆腐	mei dou fu	25
+梅干菜饼	mei gan cai bing	35
+玫瑰茶	mei gui cha	25
+玫瑰花酱	mei gui hua jiang	35
+玫瑰花卷	mei gui hua juan	35
+玫瑰酱	mei gui jiang	28
+玫瑰酒	mei gui jiu	25
+玫瑰馒头	mei gui man tou	35
+美好前途	mei hao qian tu	35
+魅惑菇	mei huo gu	25
+美极虾	mei ji xia	25
+没苦硬吃	mei ku ying chi	80
+美拉德	mei la de	800
+美拉德穿搭	mei la de chuan da	200	modern_2026:生活口语热词
+美龄粥	mei ling zhou	25
+美满良缘	mei man liang yuan	71
+美满一生	mei man yi sheng	35
+美满姻缘	mei man yin yuan	35
+没毛病	mei mao bing	5500
+没捏	mei nie	1
+梅努	mei nu	16
+没啥车	mei sha che	6
+没审	mei shen	9
+没逝	mei shi	1
+美式炒蛋	mei shi chao dan	35
+美式咖啡	mei shi ka fei	5000
+每天一次	mei tian yi ci	180	qwen_coherence(wx=860)
+美团优选	mei tuan you xuan	122
+美团月付	mei tuan yue fu	2
+没问题了	mei wen ti le	337
+美元指数	mei yuan zhi shu	150
+梅子酒	mei zi jiu	46
+焖豆腐	men dou fu	25
+焖鸡	men ji	137
+焖牛腩	men niu nan	25
+焖土豆	men tu dou	25
+焖羊肉	men yang rou	25
+焖鱼	men yu	25
+焖猪脚	men zhu jiao	25
+焖猪手	men zhu shou	25
+蒙格	meng ge	38
+萌兰	meng lan	2
+萌探	meng tan	4
+梦中情车	meng zhong qing che	3
+米肠	mi chang	39
+觅长生	mi chang sheng	3
+米池	mi chi	1
+米村拌饭	mi cun ban fan	80
+米饭饼	mi fan bing	25
+迷宫饭	mi gong fan	13
+蜜红豆	mi hong dou	76
+猕猴桃汁	mi hou tao zhi	35
+米家游戏	mi jia you xi	7
+眯觉	mi jue	1
+米桑	mi sang	2
+秘塔	mi ta	14
+蜜雪冰城	mi xue bing cheng	6000
+米学长	mi xue zhang	2
+米游	mi you	2
+蜜枣粽	mi zao zong	25
+迷之操作	mi zhi cao zuo	44
+蜜汁鸡	mi zhi ji	28
+秘制鸡翅	mi zhi ji chi	35
+蜜汁鸡翅	mi zhi ji chi	35
+蜜汁烤翅	mi zhi kao chi	35
+面包蟹	mian bao xie	25
+面刀	mian dao	3
+面疙瘩汤	mian ge da tang	35
+免胶	mian jiao	8
+面筋塞肉	mian jin sai rou	35
+面试技巧	mian shi ji qiao	170
+免五	mian wu	36
+沔阳三蒸	mian yang san zheng	35
+喵斯	miao si	6
+乜嘢	mie ye	7
+鸣草	ming cao	8
+鸣潮	ming chao	4500
+鸣鸣很忙	ming ming hen mang	210	modern_2026:餐饮消费品牌
+鸣女	ming nv	2
+鸣式	ming shi	5
+明天中午	ming tian zhong wu	150
+命座	ming zuo	62
+抹茶布丁	mo cha bu ding	35
+抹茶卷	mo cha juan	25
+抹茶麻薯	mo cha ma shu	35
+抹茶奶油	mo cha nai you	35
+抹茶牛奶	mo cha niu nai	35
+抹茶戚风	mo cha qi feng	35
+摩尔线程	mo er xian cheng	79
+蘑菇豆腐	mo gu dou fu	35
+蘑菇鸡	mo gu ji	25
+摸会鱼	mo hui yu	18
+抹角	mo jiao	5
+茉莉白	mo li bai	1
+茉莉奶白	mo li nai bai	80
+茉莉奶绿	mo li nai lv	9
+磨练	mo lian	150
+莫米松	mo mi song	2
+默杀	mo sha	3
+茉酸奶	mo suan nai	80
+模玩熊	mo wan xiong	2
+墨西哥卷	mo xi ge juan	35
+磨牙饼干	mo ya bing gan	35
+摸鱼	mo yu	5000
+魔芋豆腐	mo yu dou fu	35
+魔芋粉丝	mo yu fen si	35
+墨鱼干	mo yu gan	25
+魔芋丝	mo yu si	66
+目标对齐	mu biao dui qi	220	modern_2026:职场办公词
+木耳豆腐	mu er dou fu	35
+木瓜沙拉	mu gua sha la	35
+母鸡汤	mu ji tang	25
+木糠蛋糕	mu kang dan gao	35
+母女平安	mu nv ping an	35
+木偶师	mu ou shi	6
+目移	mu yi	1
+姆总	mu zong	85
+哪几款	na ji kuan	32
+拿捏	na nie	5500
+纳西妲	na xi da	21
+拿一趟	na yi tang	1
+奶黄月饼	nai huang yue bing	35
+奶酪布丁	nai lao bu ding	35
+奶酪酱	nai lao jiang	25
+奶酥馅	nai su xian	25
+奶香馒头	nai xiang man tou	35
+奶香曲奇	nai xiang qu qi	35
+奶香吐司	nai xiang tu si	35
+奈雪	nai xue	5000
+奈雪的茶	nai xue de cha	210	modern_2026:餐饮消费品牌
+奶油杯	nai you bei	1
+奶油裱花	nai you biao hua	35
+奶油菠菜	nai you bo cai	35
+奶油布丁	nai you bu ding	35
+奶油炖菜	nai you dun cai	35
+奶油焦糖	nai you jiao tang	35
+奶油面包	nai you mian bao	35
+奶油浓汤	nai you nong tang	35
+奶油曲奇	nai you qu qi	35
+奶油意面	nai you yi mian	35
+耐造	nai zao	142
+难蚌	nan bang	10
+南蚌	nan bang	1
+难绷	nan beng	4500
+难崩	nan beng	5
+难吃啊	nan chi a	315
+难吃了	nan chi le	383
+南次卧	nan ci wo	2
+男德	nan de	67
+南瓜布丁	nan gua bu ding	35
+南瓜蛋糕	nan gua dan gao	35
+南瓜发糕	nan gua fa gao	35
+南瓜糕	nan gua gao	25
+南瓜羹	nan gua geng	39
+南瓜糊	nan gua hu	31
+南瓜花卷	nan gua hua juan	35
+南瓜馒头	nan gua man tou	35
+南瓜米糊	nan gua mi hu	35
+南瓜面	nan gua mian	57
+南瓜浓汤	nan gua nong tang	35
+南瓜派	nan gua pai	25
+南瓜汤圆	nan gua tang yuan	35
+南瓜藤	nan gua teng	25
+南瓜土豆	nan gua tu dou	35
+南瓜银耳	nan gua yin er	35
+南瓜汁	nan gua zhi	28
+南瓜盅	nan gua zhong	29
+楠火锅	nan huo guo	80
+难评	nan ping	3
+腩肉	nan rou	41
+男摄	nan she	11
+难受了	nan shou le	370
+内耗	nei hao	5000
+内卷	nei juan	5000
+内容创作	nei rong chuang zuo	180
+内容电商	nei rong dian shang	170
+内容运营	nei rong yun ying	180
+内容种草	nei rong zhong cao	220	modern_2026:社区/内容/电商新词
+嫩豆腐汤	nen dou fu tang	35
+嫩南瓜	nen nan gua	25
+能接受吗	neng jie shou ma	180	qwen_coherence(wx=774)
+能写出来	neng xie chu lai	180	qwen_coherence(wx=801)
+你不好	ni bu hao	180	qwen_coherence(wx=1058)
+你懂我	ni dong wo	180	qwen_coherence(wx=796)
+妮芙	ni fu	5
+你好香	ni hao xiang	2
+你活该	ni huo gai	180	qwen_coherence(wx=738)
+妮姬	ni ji	5
+尼科	ni ke	66
+你人还怪好嘞	ni ren hai guai hao lei	200	modern_2026:生活口语热词
+逆天	ni tian	4500
+你无敌了	ni wu di le	1
+你想想看	ni xiang xiang kan	180	qwen_coherence(wx=765)
+逆行人生	ni xing ren sheng	5
+年番	nian fan	3
+年年高升	nian nian gao sheng	35
+酿苦瓜	niang ku gua	25
+酿茄子	niang qie zi	25
+酿香菇	niang xiang gu	25
+宁波银行	ning bo yin hang	50
+宁芙	ning fu	20
+柠季	ning ji	1
+宁静快乐	ning jing kuai le	68
+柠檬蜂蜜	ning meng feng mi	35
+柠檬鸭	ning meng ya	25
+牛逼	niu bi	5000
+牛骨汤	niu gu tang	25
+牛筋丸	niu jin wan	28
+牛奶布丁	niu nai bu ding	35
+牛奶冻	niu nai dong	25
+牛奶炖蛋	niu nai dun dan	35
+牛奶鸡蛋	niu nai ji dan	35
+牛奶馒头	niu nai man tou	35
+牛奶雪糕	niu nai xue gao	35
+牛奶燕麦	niu nai yan mai	35
+牛奶粥	niu nai zhou	25
+牛腩煲	niu nan bao	46
+牛腩面	niu nan mian	49
+纽强	niu qiang	1
+牛肉板面	niu rou ban mian	35
+牛肉煲	niu rou bao	25
+牛肉炒饭	niu rou chao fan	35
+牛肉豆腐	niu rou dou fu	35
+牛肉粉丝	niu rou fen si	56
+牛肉锅	niu rou guo	39
+牛肉粿条	niu rou guo tiao	35
+牛肉汉堡	niu rou han bao	35
+牛肉火锅	niu rou huo guo	59
+牛肉酱	niu rou jiang	98
+牛肉饺子	niu rou jiao zi	35
+牛肉粒	niu rou li	172
+牛肉萝卜	niu rou luo bu	35
+牛肉米粉	niu rou mi fen	35
+牛肉芹菜	niu rou qin cai	35
+牛肉沙拉	niu rou sha la	35
+牛肉土豆	niu rou tu dou	35
+牛哇	niu wa	17
+牛油面	niu you mian	25
+农村电商	nong cun dian shang	160
+糯米包	nuo mi bao	25
+糯米饼	nuo mi bing	25
+糯米肠	nuo mi chang	25
+糯米糍粑	nuo mi ci ba	35
+糯米饭团	nuo mi fan tuan	35
+糯米红枣	nuo mi hong zao	35
+糯米卷	nuo mi juan	25
+糯米藕	nuo mi ou	45
+糯米排骨	nuo mi pai gu	35
+糯米烧卖	nuo mi shao mai	35
+糯米烧麦	nuo mi shao mai	35
+糯米团子	nuo mi tuan zi	35
+挪瓦咖啡	nuo wa ka fei	210	modern_2026:餐饮消费品牌
+糯香	nuo xiang	35
+女仆长	nv pu chang	15
+女骑	nv qi	1
+女性健康	nv xing jian kang	170
+哦莫哦莫	o mo o mo	1
+欧尔班	ou er ban	3
+欧狗	ou gou	1
+藕夹	ou jia	25
+藕丸子	ou wan zi	25
+帕美	pa mei	28
+趴睡	pa shui	13
+排队了	pai dui le	354
+排骨煲	pai gu bao	25
+排骨豆角	pai gu dou jiao	35
+排骨焖饭	pai gu men fan	35
+排骨藕汤	pai gu ou tang	35
+排骨土豆	pai gu tu dou	35
+排骨玉米	pai gu yu mi	35
+排骨粥	pai gu zhou	25
+排号	pai hao	4500
+盘前	pan qian	178
+滂臭	pang chou	2
+胖东来	pang dong lai	220	modern_2026:社区/内容/电商新词
+胖哥俩	pang ge lia	5
+庞庞	pang pang	5
+螃蟹粥	pang xie zhou	25
+泡菜饼	pao cai bing	95
+泡菜肥牛	pao cai fei niu	35
+泡菜锅	pao cai guo	36
+泡菜汤	pao cai tang	78
+泡发海参	pao fa hai can	35
+泡鸡爪	pao ji zhua	25
+泡椒凤爪	pao jiao feng zhua	43
+泡椒鸡	pao jiao ji	25
+泡椒鸡杂	pao jiao ji za	35
+泡椒鸡爪	pao jiao ji zhua	35
+泡椒萝卜	pao jiao luo bu	35
+泡椒鱼	pao jiao yu	25
+抛瓦	pao wa	15
+培根炒饭	pei gen chao fan	35
+培根焗饭	pei gen ju fan	35
+培根披萨	pei gen pi sa	35
+佩拉	pei la	67
+胚膜	pei mo	2
+配享太庙	pei xiang tai miao	15
+喷色	pen se	1
+澎湃	peng pai	6500
+朋友圈	peng you quan	12000
+皮蛋豆腐	pi dan dou fu	41
+皮蛋汤	pi dan tang	25
+皮肤主题	pi fu zhu ti	4000
+披哥	pi ge	19
+啤酒鸡	pi jiu ji	25
+啤酒鸡翅	pi jiu ji chi	35
+琵琶腿	pi pa tui	36
+披萨饼	pi sa bing	52
+披萨酱	pi sa jiang	107
+披萨皮	pi sa pi	25
+偏贵了	pian gui le	304
+片姐	pian jie	1
+偏甜了	pian tian le	299
+偏咸了	pian xian le	304
+拼多多百亿补贴	pin duo duo bai yi bu tie	220	modern_2026:社区/内容/电商新词
+拼好饭	pin hao fan	4500
+品牌日	pin pai ri	160
+拼手气	pin shou qi	300
+平安抵达	ping an di da	35
+平安吉祥	ping an ji xiang	35
+平安建设	ping an jian she	35
+平安顺利	ping an shun li	35
+平安顺意	ping an shun yi	52
+平安无恙	ping an wu yang	125
+平仓线	ping cang xian	58
+平打	ping da	5
+苹果泥	ping guo ni	25
+苹果香	ping guo xiang	16
+评论区	ping lun qu	5000
+平替	ping ti	5000
+破防	po fang	5000
+破防流	po fang liu	1
+破价	po jia	211
+破韧	po ren	80
+普安特	pu an te	39
+普惠金融	pu hui jin rong	180
+朴朴超市	pu pu chao shi	220	modern_2026:社区/内容/电商新词
+蒲烧鳗鱼	pu shao man yu	35
+起床气	qi chuang qi	200	modern_2026:生活口语热词
+期待住了	qi dai zhu le	2
+起发	qi fa	1
+祈福平安	qi fu ping an	35
+旗舰新品	qi jian xin pin	5
+奇拉比	qi la bi	113
+奇兰	qi lan	7
+齐刘海	qi liu hai	150
+奇萌	qi meng	1
+祈求好运	qi qiu hao yun	35
+祈求吉祥	qi qiu ji xiang	35
+祈求健康	qi qiu jian kang	125
+祈求幸福	qi qiu xing fu	124
+奇瑞汽车	qi rui qi che	445
+弃赛	qi sai	43
+漆扇	qi shan	108
+岐山臊子	qi shan sao zi	35
+七圣召唤	qi sheng zhao huan	8
+起送价	qi song jia	260
+七天无理由	qi tian wu li you	220	modern_2026:社区/内容/电商新词
+祁厅长	qi ting zhang	20
+奇物	qi wu	34
+骑行	qi xing	7000
+器宇轩昂	qi yu xuan ang	35
+恰巴塔	qia ba ta	1
+千层蛋糕	qian ceng dan gao	41
+前刺	qian ci	13
+前导线	qian dao xian	6
+千粉	qian fen	31
+千泷	qian long	18
+签名	qian ming	7500
+千切	qian qie	3
+钱塘区	qian tang qu	5
+前途大好	qian tu da hao	35
+前途光明	qian tu guang ming	35
+前途可期	qian tu ke qi	76
+前途无限	qian tu wu xian	35
+千叶豆腐	qian ye dou fu	35
+前值	qian zhi	200
+炝锅面	qiang guo mian	25
+强实名	qiang shi ming	80
+强爽	qiang shuang	3
+谯国夫人	qiao guo fu ren	1
+巧克力球	qiao ke li qiu	35
+巧克力塔	qiao ke li ta	35
+荞麦冷面	qiao mai leng mian	35
+茄饼	qie bing	25
+且初	qie chu	5
+茄丁面	qie ding mian	25
+切段	qie duan	300
+茄皇	qie huang	5
+茄科	qie ke	200
+茄汁豆腐	qie zhi dou fu	35
+茄汁黄豆	qie zhi huang dou	35
+茄汁面	qie zhi mian	25
+茄汁意面	qie zhi yi mian	35
+茄子饼	qie zi bing	25
+茄子面	qie zi mian	25
+茄子土豆	qie zi tu dou	35
+芹菜木耳	qin cai mu er	35
+芹菜牛肉	qin cai niu rou	35
+芹菜肉丝	qin cai rou si	35
+芹菜香干	qin cai xiang gan	35
+芹菜香菇	qin cai xiang gu	35
+芹菜汁	qin cai zhi	25
+芹菜猪肉	qin cai zhu rou	35
+亲人团圆	qin ren tuan yuan	35
+青菜豆腐	qing cai dou fu	35
+青菜香菇	qing cai xiang gu	35
+青菜粥	qing cai zhou	25
+清炒菠菜	qing chao bo cai	35
+清炒菜心	qing chao cai xin	35
+清炒苦瓜	qing chao ku gua	35
+清炒时蔬	qing chao shi shu	35
+清炒丝瓜	qing chao si gua	35
+清炒豌豆	qing chao wan dou	35
+清炒莴笋	qing chao wo sun	35
+清出去	qing chu qu	18
+青瓷游戏	qing ci you xi	50
+轻抖	qing dou	5
+清炖牛腩	qing dun niu nan	35
+清炖牛肉	qing dun niu rou	35
+清炖羊肉	qing dun yang rou	35
+青甘	qing gan	13
+青柑普洱	qing gan pu er	12
+青花椒	qing hua jiao	132
+请假申请	qing jia shen qing	220	modern_2026:职场办公词
+青酱意面	qing jiang yi mian	35
+青椒炒鸡	qing jiao chao ji	35
+青椒炒肉	qing jiao chao rou	35
+青椒鸡	qing jiao ji	25
+青椒鸡蛋	qing jiao ji dan	35
+青椒酱	qing jiao jiang	25
+青椒木耳	qing jiao mu er	35
+青椒酿肉	qing jiao niang rou	35
+青椒牛肉	qing jiao niu rou	35
+青椒茄子	qing jiao qie zi	35
+青椒洋葱	qing jiao yang cong	35
+青梅酒	qing mei jiu	42
+清明果	qing ming guo	25
+清明粿	qing ming guo	25
+情热	qing re	34
+轻乳茶	qing ru cha	1
+轻乳酪	qing ru lao	25
+轻食	qing shi	800
+轻食沙拉	qing shi sha la	210	modern_2026:餐饮消费品牌
+清汤面	qing tang mian	25
+清瘟	qing wen	95
+情绪管理	qing xu guan li	180	qwen_coherence(wx=1030)
+情绪价值	qing xu jia zhi	5000
+情绪上头	qing xu shang tou	38
+鲭鱼	qing yu	25
+清蒸白鱼	qing zheng bai yu	35
+清蒸带鱼	qing zheng dai yu	35
+清蒸桂鱼	qing zheng gui yu	35
+清蒸黄鱼	qing zheng huang yu	35
+清蒸鲫鱼	qing zheng ji yu	35
+清蒸排骨	qing zheng pai gu	35
+清蒸鳕鱼	qing zheng xue yu	35
+球洞	qiu dong	300
+求推荐	qiu tui jian	5000
+秋招	qiu zhao	5000
+去班味	qu ban wei	800
+佢哋	qu di	2
+取号	qu hao	6500
+取件码	qu jian ma	7000
+去接你	qu jie ni	180	qwen_coherence(wx=940)
+祛魅	qu mei	122
+去上班了	qu shang ban le	301
+去休息吧	qu xiu xi ba	301
+全家吉祥	quan jia ji xiang	53
+全家团圆	quan jia tuan yuan	35
+全款拿下	quan kuan na xia	6
+全量发布	quan liang fa bu	220	modern_2026:职场办公词
+全麦饼干	quan mai bing gan	35
+全麦馒头	quan mai man tou	35
+全麦面	quan mai mian	180
+全麦土司	quan mai tu si	35
+全拼	quan pin	6000
+拳刃	quan ren	9
+圈刹	quan sha	1
+全随机	quan sui ji	9
+全歪	quan wai	1
+全屋智能	quan wu zhi neng	220	modern_2026:数码家居
+确认一下	que ren yi xia	318
+确实	que shi	25000
+雀食	que shi	16
+燃热	ran re	14
+饶子	rao zi	1
+热更新	re geng xin	4500
+热狗肠	re gou chang	25
+热狗面包	re gou mian bao	35
+人教人	ren jiao ren	8
+人生幸福	ren sheng xing fu	35
+任务清单	ren wu qing dan	180
+人形机器人	ren xing ji qi ren	4500
+任志达	ren zhi da	1
+日谷	ri gu	2
+日奈	ri nai	6
+日式拉面	ri shi la mian	35
+日式炸鸡	ri shi zha ji	35
+容貌焦虑	rong mao jiao lv	63
+熔岩蛋糕	rong yan dan gao	35
+容易记住	rong yi ji zhu	180	qwen_coherence(wx=914)
+肉饼汤	rou bing tang	25
+肉蛋卷	rou dan juan	25
+肉炖土豆	rou dun tu dou	35
+柔光板	rou guang ban	17
+肉桂卷	rou gui juan	25
+肉酱意面	rou jiang yi mian	35
+肉粒	rou li	180
+肉焖饭	rou men fan	25
+肉末豆腐	rou mo dou fu	35
+肉末豆角	rou mo dou jiao	35
+肉末粉丝	rou mo fen si	35
+肉末酱	rou mo jiang	25
+肉末面	rou mo mian	25
+肉末蒸蛋	rou mo zheng dan	35
+肉皮冻	rou pi dong	28
+肉臊子	rou sao zi	25
+肉烧饼	rou shao bing	25
+肉丝炒面	rou si chao mian	35
+肉松饼	rou song bing	25
+肉松蛋糕	rou song dan gao	35
+肉松吐司	rou song tu si	35
+肉松小贝	rou song xiao bei	35
+肉丸汤	rou wan tang	31
+肉丸子汤	rou wan zi tang	35
+肉蟹煲	rou xie bao	25
+肉燥饭	rou zao fan	25
+肉粽子	rou zong zi	27
+如此快乐	ru ci kuai le	35
+如此幸福	ru ci xing fu	35
+乳鸽汤	ru ge tang	25
+如何翻译	ru he fan yi	180	qwen_coherence(wx=860)
+乳酪布丁	ru lao bu ding	35
+如是心	ru shi xin	1
+如意安康	ru yi an kang	63
+如意宝珠	ru yi bao zhu	35
+入职培训	ru zhi pei xun	220	modern_2026:职场办公词
+阮梅	ruan mei	103
+软炸虾仁	ruan zha xia ren	35
+锐评	rui ping	74
+瑞幸	rui xing	6500
+瑞幸咖啡	rui xing ka fei	405
+润了	run le	3500
+弱网	ruo wang	48
+萨勒芬妮	sa le fen ni	2
+赛年	sai nian	385
+三角饭团	san jiao fan tuan	35
+三块冰	san kuai bing	4
+三命	san ming	28
+三谋	san mou	1
+三七互娱	san qi hu yu	50
+三文鱼卷	san wen yu juan	35
+三文鱼排	san wen yu pai	35
+三文鱼松	san wen yu song	35
+三鲜包子	san xian bao zi	35
+三鲜饺子	san xian jiao zi	35
+三鲜馅	san xian xian	25
+三元锂	san yuan li	220	modern_2026:新能源车与智驾
+三折叠	san zhe die	4500
+三汁焖锅	san zhi men guo	35
+桑启	sang qi	2
+桑葚果酱	sang shen guo jiang	35
+桑葚酱	sang shen jiang	25
+桑葚酒	sang shen jiu	25
+桑文	sang wen	8
+扫地机器人	sao di ji qi ren	5500
+扫这个码	sao zhe ge ma	4
+砂锅煲	sha guo bao	25
+砂锅鸡	sha guo ji	25
+砂锅米线	sha guo mi xian	35
+砂锅排骨	sha guo pai gu	35
+沙姜鸡	sha jiang ji	28
+沙拉汁	sha la zhi	34
+莎弥拉	sha mi la	1
+沙男	sha nan	1
+杀青大吉	sha qing da ji	35
+杀球	sha qiu	300
+刹停	sha ting	129
+莎头	sha tou	80
+傻眼了	sha yan le	371
+鲨鱼妹	sha yu mei	1
+杀猪粉	sha zhu fen	3
+闪充	shan chong	6000
+山椒凤爪	shan jiao feng zhua	35
+闪退	shan tui	6500
+陕西凉皮	shan xi liang pi	35
+山药饼	shan yao bing	25
+山药糕	shan yao gao	25
+山药红枣	shan yao hong zao	35
+山药卷	shan yao juan	25
+山药泥	shan yao ni	85
+山药排骨	shan yao pai gu	35
+山药汤	shan yao tang	25
+山药粥	shan yao zhou	25
+山楂果酱	shan zha guo jiang	35
+山楂酱	shan zha jiang	25
+山楂球	shan zha qiu	25
+山楂条	shan zha tiao	25
+上岸	shang an	5000
+上春山	shang chun shan	80
+上门保养	shang men bao yang	160
+上上大吉	shang shang da ji	78
+上汤菠菜	shang tang bo cai	35
+上汤豆苗	shang tang dou miao	35
+商汤科技	shang tang ke ji	50
+上头	shang tou	5500
+上下文	shang xia wen	7000
+上线检查	shang xian jian cha	220	modern_2026:职场办公词
+上压力	shang ya li	226
+烧白菜	shao bai cai	25
+烧带鱼	shao dai yu	25
+烧豆角	shao dou jiao	25
+烧肥肠	shao fei chang	25
+烧黄鱼	shao huang yu	25
+烧鸡翅	shao ji chi	25
+烧鸡块	shao ji kuai	25
+烧鸡肉	shao ji rou	25
+烧鸡腿	shao ji tui	70
+烧鲫鱼	shao ji yu	25
+烧椒皮蛋	shao jiao pi dan	35
+少考	shao kao	31
+烧牛腩	shao niu nan	25
+烧牛肉	shao niu rou	143
+烧排骨	shao pai gu	77
+烧鳝鱼	shao shan yu	25
+少少冰	shao shao bing	5
+烧土豆	shao tu dou	25
+烧五花肉	shao wu hua rou	35
+烧猪蹄	shao zhu ti	25
+设备类型	she bei lei xing	180	qwen_coherence(wx=837)
+蛇兜	she dou	2
+社会招聘	she hui zhao pin	170
+设计文档	she ji wen dang	220	modern_2026:职场办公词
+社交电商	she jiao dian shang	170
+社交货币	she jiao huo bi	200	modern_2026:生活口语热词
+社恐	she kong	5000
+摄殓	she lian	2
+蛇年大吉	she nian da ji	35
+蛇年吉祥	she nian ji xiang	35
+蛇年快乐	she nian kuai le	35
+社牛	she niu	5000
+社区运营	she qu yun ying	170
+社群运营	she qun yun ying	220	modern_2026:社区/内容/电商新词
+奢石	she shi	3
+社死	she si	5500
+深度求索	shen du qiu suo	50
+身份证	shen fen zheng	12000
+申鹤	shen he	19
+深痕	shen hen	7
+什金	shen jin	200
+沈金	shen jin	8
+深蓝汽车	shen lan qi che	220	modern_2026:新能源车与智驾
+神树坪	shen shu ping	1
+神运	shen yun	6
+神中神	shen zhong shen	17
+深中通道	shen zhong tong dao	86
+生菜卷	sheng cai juan	25
+生炒菜心	sheng chao cai xin	35
+生滚粥	sheng gun zhou	25
+生活幸福	sheng huo xing fu	59
+绳匠	sheng jiang	2
+生命意义	sheng ming yi yi	180	qwen_coherence(wx=806)
+生日场	sheng ri chang	10
+生态缸	sheng tai gang	16
+升糖	sheng tang	289
+生酮	sheng tong	4000
+生腌	sheng yan	86
+生椰	sheng ye	8
+生椰拿铁	sheng ye na tie	5000
+是的	shi de	38000
+失分点	shi fen dian	150
+十分如意	shi fen ru yi	66
+十分幸福	shi fen xing fu	35
+时光徽章	shi guang hui zhang	1
+是过来人	shi guo lai ren	180	qwen_coherence(wx=914)
+实话实说	shi hua shi shuo	5000
+实惠啊	shi hui a	317
+世纪华通	shi ji hua tong	243
+实际值	shi ji zhi	180	qwen_coherence(wx=927)
+史克威尔	shi ke wei er	450
+石粒	shi li	2
+石榴汁	shi liu zhi	32
+是吗	shi ma	553
+十美	shi mei	3
+视频号	shi pin hao	220	modern_2026:常用 App 与办公
+试纱	shi sha	1
+是啥意思	shi sha yi si	180	qwen_coherence(wx=958)
+柿柿如意	shi shi ru yi	1
+事事顺心	shi shi shun xin	35
+试听课	shi ting ke	170
+时团	shi tuan	30
+失温	shi wen	293
+蚀月	shi yue	1
+柿子饼	shi zi bing	25
+收藏夹	shou cang jia	5000
+收藏卡	shou cang ka	18
+首次发现	shou ci fa xian	180	qwen_coherence(wx=922)
+手竿	shou gan	300
+手工饺子	shou gong jiao zi	35
+手工凉皮	shou gong liang pi	35
+手工面	shou gong mian	45
+手工面条	shou gong mian tiao	35
+手工水饺	shou gong shui jiao	35
+手工酸奶	shou gong suan nai	35
+守候幸福	shou hou xing fu	53
+收获幸福	shou huo xing fu	35
+手机相机	shou ji xiang ji	170
+首考	shou kao	192
+收款码	shou kuan ma	6500
+收纳师	shou na shi	24
+首评	shou ping	5
+瘦肉丸	shou rou wan	25
+首师附	shou shi fu	2
+寿司饭	shou si fan	25
+寿司卷	shou si juan	39
+手撕面包	shou si mian bao	35
+手写输入	shou xie shu ru	5000
+手抓饼皮	shou zhua bing pi	35
+蔬菜卷	shu cai juan	25
+蔬菜面	shu cai mian	28
+蔬菜粥	shu cai zhou	25
+数藏	shu cang	23
+蔬果沙拉	shu guo sha la	35
+输入法	shu ru fa	8000
+输入框	shu ru kuang	5500
+树熟	shu shu	2
+戍卫	shu wei	19
+数字化转型	shu zi hua zhuan xing	220	modern_2026:职场办公词
+数字金融	shu zi jin rong	160
+刷小红书	shua xiao hong shu	20
+刷新率	shua xin lv	5000
+双减	shuang jian	435
+双椒	shuang jiao	400
+双椒鱼头	shuang jiao yu tou	35
+爽局	shuang ju	3
+爽口凉菜	shuang kou liang cai	35
+爽口小菜	shuang kou xiao cai	35
+双拼	shuang pin	6000
+爽然自失	shuang ran zi shi	35
+双师课堂	shuang shi ke tang	160
+双四	shuang si	14
+双向奔赴	shuang xiang ben fu	4000
+双周会	shuang zhou hui	220	modern_2026:职场办公词
+水兵月	shui bing yue	35
+水陈	shui chen	29
+谁发明的	shui fa ming de	19
+水果披萨	shui guo pi sa	35
+水果桶	shui guo tong	3
+水果粥	shui guo zhou	25
+谁家好人	shui jia hao ren	3
+水晶包	shui jing bao	25
+水晶糕	shui jing gao	25
+水晶饺	shui jing jiao	25
+水晶汤圆	shui jing tang yuan	35
+水晶蒸饺	shui jing zheng jiao	35
+水晶粽	shui jing zong	25
+水灵灵	shui ling ling	800
+水龙王	shui long wang	1
+睡懵了	shui meng le	4
+水木社区	shui mu she qu	220	modern_2026:社区/内容/电商新词
+水鸭汤	shui ya tang	25
+水煮肉	shui zhu rou	94
+水煮虾	shui zhu xia	25
+水煮鱼片	shui zhu yu pian	35
+顺便	shun bian	15000
+顺心顺意	shun xin shun yi	35
+说白了	shuo bai le	5000
+朔尔茨	shuo er ci	51
+四川凉面	si chuan liang mian	35
+丝瓜汤	si gua tang	25
+四合如意	si he ru yi	35
+司空震	si kong zhen	19
+司美格鲁肽	si mei ge lu tai	180
+四命	si ming	11
+死鸟	si niao	23
+斯普拉遁	si pu la dun	4
+斯泰拉	si tai la	10
+司藤	si teng	121
+四喜烤麸	si xi kao fu	35
+私信	si xin	7500
+四巡	si xun	10
+私有化	si you hua	4500
+私域运营	si yu yun ying	180
+四斋	si zhai	5
+松弛感	song chi gan	5000
+松快	song kuai	3500
+松茸鸡汤	song rong ji tang	35
+松茸汤	song rong tang	25
+松鼠桂鱼	song shu gui yu	36
+搜狐视频	sou hu shi pin	450
+搜索广告	sou suo guang gao	160
+素包子	su bao zi	25
+素炒饼	su chao bing	25
+素炒面	su chao mian	25
+苏打饼	su da bing	29
+速冻饺子	su dong jiao zi	45
+溯洄	su hui	12
+酥火烧	su huo shao	25
+素饺	su jiao	25
+素饺子	su jiao zi	25
+宿傩	su nuo	3
+酥皮面包	su pi mian bao	35
+酥皮泡芙	su pi pao fu	35
+素三鲜	su san xian	45
+素丸子	su wan zi	25
+酥油饼	su you bing	76
+酥鱼	su yu	25
+酸菜白肉	suan cai bai rou	35
+酸菜炒粉	suan cai chao fen	35
+酸菜鸡	suan cai ji	25
+酸菜排骨	suan cai pai gu	35
+酸菜肉丝	suan cai rou si	35
+酸菜土豆	suan cai tu dou	35
+酸菜羊肉	suan cai yang rou	35
+酸辣包菜	suan la bao cai	35
+酸辣粉丝	suan la fen si	35
+酸辣凤爪	suan la feng zhua	35
+酸辣黄瓜	suan la huang gua	35
+酸辣鸡	suan la ji	25
+酸辣鸡爪	suan la ji zhua	35
+酸辣牛肉	suan la niu rou	35
+酸辣藕带	suan la ou dai	35
+酸辣藕丁	suan la ou ding	35
+算力	suan li	7000
+酸梅酱	suan mei jiang	25
+酸奶冰棒	suan nai bing bang	35
+酸奶布丁	suan nai bu ding	35
+酸奶碗	suan nai wan	1
+蒜泥黄瓜	suan ni huang gua	35
+蒜蓉剁椒	suan rong duo jiao	35
+蒜蓉鸡翅	suan rong ji chi	35
+蒜蓉酱	suan rong jiang	62
+蒜蓉辣酱	suan rong la jiang	70
+蒜蓉扇贝	suan rong shan bei	35
+蒜蓉丝瓜	suan rong si gua	35
+蒜蓉虾	suan rong xia	25
+蒜苔炒肉	suan tai chao rou	35
+酸汤肥牛	suan tang fei niu	101
+酸汤饺子	suan tang jiao zi	35
+酸汤面	suan tang mian	25
+酸汤牛肉	suan tang niu rou	35
+蒜香骨	suan xiang gu	25
+蒜香排骨	suan xiang pai gu	35
+蒜香茄子	suan xiang qie zi	35
+酸嘢	suan ye	15
+随申办	sui shen ban	14
+随心推	sui xin tui	30
+笋干烧肉	sun gan shao rou	35
+笋尖	sun jian	74
+笋烧肉	sun shao rou	25
+索伯	suo bo	42
+索博	suo bo	7
+所以啊	suo yi a	343
+蓑衣黄瓜	suo yi huang gua	35
+所以呢	suo yi ne	368
+所有一切	suo you yi qie	180	qwen_coherence(wx=914)
+塔菲	ta fei	30
+他是谁	ta shi shui	180	qwen_coherence(wx=1107)
+塔斯汀	ta si ting	210	modern_2026:餐饮消费品牌
+太薄了	tai bao le	347
+太崩溃了	tai beng kui le	11
+抬杆	tai gan	13
+太过完美	tai guo wan mei	37
+太荒谬	tai huang miu	19
+泰酷辣	tai ku la	800
+泰裤辣	tai ku la	120	modern_2026:生活口语热词
+太拉了	tai la le	26
+太腻了	tai ni le	314
+太逆天了	tai ni tian le	31
+太疲惫了	tai pi bei le	18
+太强了	tai qiang le	4500
+太素了	tai su le	11
+太有实力	tai you shi li	1
+太炸裂	tai zha lie	5
+碳排放	tan pai fang	150
+躺不平	tang bu ping	24
+糖炒板栗	tang chao ban li	35
+糖醋豆腐	tang cu dou fu	35
+糖醋萝卜	tang cu luo bu	35
+糖醋汁	tang cu zhi	83
+糖糕	tang gao	25
+烫门	tang men	3
+汤米粉	tang mi fen	25
+汤年糕	tang nian gao	25
+糖藕	tang ou	35
+汤泡饭	tang pao fan	42
+躺平	tang ping	5000
+糖三角	tang san jiao	25
+唐尚珺	tang shang jun	136
+堂食	tang shi	5500
+糖霜饼干	tang shuang bing gan	35
+糖霜花生	tang shuang hua sheng	35
+糖水黄桃	tang shui huang tao	35
+糖酥饼	tang su bing	25
+溏心蛋	tang xin dan	129
+糖雪球	tang xue qiu	25
+糖油粑粑	tang you ba ba	35
+糖粥	tang zhou	25
+糖渍橙皮	tang zi cheng pi	35
+淘工厂	tao gong chang	16
+桃花酥	tao hua su	25
+桃胶银耳	tao jiao yin er	35
+桃式	tao shi	7
+桃酥饼	tao su bing	25
+淘天	tao tian	1
+讨厌了	tao yan le	303
+桃子罐头	tao zi guan tou	35
+特训岛	te xun dao	4
+特种兵旅游	te zhong bing lv you	800
+特种兵式旅游	te zhong bing shi lv you	200	modern_2026:生活口语热词
+藤椒鸡	teng jiao ji	25
+腾势	teng shi	220	modern_2026:新能源车与智驾
+腾讯微云	teng xun wei yun	220	modern_2026:常用 App 与办公
+腾讯游戏	teng xun you xi	450
+提丰	ti feng	49
+提高代谢	ti gao dai xie	52
+体检套餐	ti jian tao can	180
+提离职	ti li zhi	195
+提前了	ti qian le	419
+提示词	ti shi ci	7000
+提现卡	ti xian ka	2
+提醒一下	ti xing yi xia	373
+体验分	ti yan fen	269
+体验课	ti yan ke	170
+提质增效	ti zhi zeng xiao	220	modern_2026:职场办公词
+天崩开局	tian beng kai ju	6
+天府机场	tian fu ji chang	13
+天花板	tian hua ban	5500
+添可	tian ke	25
+田螺姑娘	tian luo gu niang	35
+甜馒头	tian man tou	25
+甜妹儿	tian mei er	80
+甜米酒	tian mi jiu	25
+甜蜜幸福	tian mi xing fu	35
+天命石	tian ming shi	4
+天然酵母	tian ran jiao mu	39
+天闪	tian shan	3
+天使城	tian shi cheng	12
+天水麻辣烫	tian shui ma la tang	200	modern_2026:生活口语热词
+天天神券	tian tian shen quan	6
+甜王	tian wang	1
+甜虾	tian xia	104
+填线	tian xian	23
+天造	tian zao	25
+调试	tiao shi	7500
+调整一下	tiao zheng yi xia	331
+铁腚	tie ding	1
+贴脸开大	tie lian kai da	3
+铁子	tie zi	110
+听安	ting an	2
+停催	ting cui	2
+挺离谱的	ting li pu de	72
+听力训练	ting li xun lian	180	qwen_coherence(wx=976)
+同担	tong dan	29
+通天代	tong tian dai	4
+同协	tong xie	1
+筒子骨	tong zi gu	35
+投屏	tou ping	6000
+投影幕布	tou ying mu bu	220	modern_2026:数码家居
+投影仪	tou ying yi	6000
+图包	tu bao	15
+徒步	tu bu	6500
+吐槽	tu cao	5000
+土豆炖鸡	tu dou dun ji	35
+土豆炖肉	tu dou dun rou	35
+土豆饭	tu dou fan	25
+土豆鸡翅	tu dou ji chi	35
+土豆鸡块	tu dou ji kuai	35
+土豆卷	tu dou juan	25
+土豆焖饭	tu dou men fan	35
+土豆面	tu dou mian	25
+土豆牛肉	tu dou niu rou	35
+土豆浓汤	tu dou nong tang	35
+土豆排骨	tu dou pai gu	35
+土豆披萨	tu dou pi sa	35
+土豆沙拉	tu dou sha la	53
+土豆烧鸡	tu dou shao ji	35
+土豆丝饼	tu dou si bing	35
+土豆汤	tu dou tang	35
+土豆虾球	tu dou xia qiu	35
+秃黄油	tu huang you	25
+突然发现	tu ran fa xian	150
+吐司边	tu si bian	25
+吐司披萨	tu si pi sa	125
+土松	tu song	3
+土土的	tu tu de	56
+团播	tuan bo	4
+团购	tuan gou	8000
+团购了	tuan gou le	335
+团购套餐	tuan gou tao can	210	modern_2026:餐饮消费品牌
+团圆时刻	tuan yuan shi ke	35
+团圆幸福	tuan yuan xing fu	35
+团圆月饼	tuan yuan yue bing	35
+团圆之意	tuan yuan zhi yi	35
+退货了	tui huo le	355
+推荐官	tui jian guan	13
+推卡	tui ka	2
+推理本	tui li ben	96
+推理模型	tui li mo xing	4500
+褪色者	tui shai zhe	115
+吞吐量	tun tu liang	4500
+哇啊啊啊	wa a a a	9
+哇达西	wa da xi	7
+哇噢	wa o	10
+外卖	wai mai	8000
+外卖柜	wai mai gui	3
+外卖平台	wai mai ping tai	190
+外婆菜	wai po cai	25
+晚安心语	wan an xin yu	180	qwen_coherence(wx=778)
+完播	wan bo	31
+晚到了	wan dao le	19
+玩的开心	wan de kai xin	225
+豌豆饭	wan dou fan	25
+豌豆凉粉	wan dou liang fen	35
+万粉	wan fen	172
+碗糕	wan gao	25
+万家平安	wan jia ping an	55
+完结文	wan jie wen	14
+完美了	wan mei le	426
+晚年吉祥	wan nian ji xiang	86
+碗盆批	wan pen pi	1
+完事大吉	wan shi da ji	35
+万事吉祥	wan shi ji xiang	74
+万事可期	wan shi ke qi	1
+网感	wang gan	86
+王赫野	wang he ye	1
+网课平台	wang ke ping tai	200	modern_2026:教育学习
+网络直播	wang luo zhi bo	180
+王牌竞速	wang pai jing su	20
+忘写了	wang xie le	220
+王莺莺	wang ying ying	1
+网约车	wang yue che	6500
+王者荣耀	wang zhe rong yao	5000
+微波炉菜	wei bo lu cai	35
+味噌	wei ceng	188
+未出现	wei chu xian	220	qwen_coherence(wx=1305)
+味道怪怪	wei dao guai guai	180	qwen_coherence(wx=1040)
+维尔茨	wei er ci	8
+微分碎盖	wei fen sui gai	80
+蔚来	wei lai	6000
+蔚来汽车	wei lai qi che	336
+惟利是图	wei li shi tu	35
+唯品会	wei pin hui	220	modern_2026:社区/内容/电商新词
+魏轻	wei qing	1
+伪人	wei ren	1
+威飒	wei sa	3
+维神	wei shen	4
+微调	wei tiao	6000
+微信视频号	wei xin shi pin hao	220	modern_2026:常用 App 与办公
+微信小店	wei xin xiao dian	220	modern_2026:常用 App 与办公
+微醺	wei xun	4000
+温拌	wen ban	250
+文档协作	wen dang xie zuo	180
+问界	wen jie	6500
+文具多	wen ju duo	3
+稳啦	wen la	3
+稳了	wen le	5000
+文旅消费	wen lv xiao fei	210	modern_2026:餐饮消费品牌
+问题了	wen ti le	578
+纹玉	wen yu	6
+文章写作	wen zhang xie zuo	180	qwen_coherence(wx=738)
+文字资料	wen zi zi liao	180	qwen_coherence(wx=738)
+我不李姐	wo bu li jie	17
+卧草	wo cao	31
+我懂你	wo dong ni	180	qwen_coherence(wx=783)
+我管你	wo guan ni	180	qwen_coherence(wx=765)
+我嫉妒了	wo ji du le	2
+莴苣叶	wo ju ye	25
+蜗壳	wo ke	200
+我勒个豆	wo lei ge dou	80
+我嘞个豆	wo lei ge dou	80
+窝囊费	wo nang fei	3
+我请问呢	wo qing wen ne	1
+我求求你	wo qiu qiu ni	180	qwen_coherence(wx=837)
+我趣	wo qu	1
+我上早八	wo shang zao ba	80
+我是谁	wo shi shui	180	qwen_coherence(wx=1251)
+莴笋炒肉	wo sun chao rou	35
+莴笋丝	wo sun si	25
+我推的孩子	wo tui de hai zi	100
+我已知晓	wo yi zhi xiao	3
+我有钱	wo you qian	180	qwen_coherence(wx=981)
+我罩的	wo zhao de	6
+吾爱论坛	wu ai lun tan	220	modern_2026:社区/内容/电商新词
+吾爱破解	wu ai po jie	250
+五笔	wu bi	6000
+乌饭	wu fan	25
+五费	wu fei	40
+无骨鸡爪	wu gu ji zhua	35
+五哈	wu ha	1
+无花果干	wu hua guo gan	35
+无花果酱	wu hua guo jiang	35
+无料	wu liao	30
+无聊了	wu liao le	358
+乌梅汤	wu mei tang	4
+舞萌	wu meng	17
+无名的人	wu ming de ren	5
+唔姆	wu mu	11
+婺女洲	wu nv zhou	1
+屋企	wu qi	9
+无人直播	wu ren zhi bo	7
+乌萨奇	wu sa qi	80
+五上	wu shang	2
+无线充	wu xian chong	5000
+五香卷	wu xiang juan	25
+无形之力	wu xing zhi li	1
+舞阳城	wu yang cheng	5
+乌野	wu ye	72
+无语	wu yu	5000
+无语住了	wu yu zhu le	12
+无语子	wu yu zi	86
+无职	wu zhi	66
+喜茶	xi cha	6000
+洗地机	xi di ji	5000
+西谷夕	xi gu xi	3
+西瓜冰沙	xi gua bing sha	35
+西红柿饭	xi hong shi fan	35
+西红柿面	xi hong shi mian	35
+西红柿汤	xi hong shi tang	35
+西葫芦饼	xi hu lu bing	35
+细糠	xi kang	23
+西兰花梗	xi lan hua geng	35
+西梅干	xi mei gan	7
+西米糕	xi mi gao	25
+西米粽	xi mi zong	25
+溪木源	xi mu yuan	1
+喜庆氛围	xi qing fen wei	35
+喜庆欢乐	xi qing huan le	94
+喜庆吉祥	xi qing ji xiang	35
+喜庆团圆	xi qing tuan yuan	35
+喜庆之事	xi qing zhi shi	104
+锡人	xi ren	2
+细软塌	xi ruan ta	18
+西洋菜汤	xi yang cai tang	35
+希音	xi yin	27
+下地库	xia di ku	11
+虾滑	xia hua	180
+虾仁炒饭	xia ren chao fan	35
+虾仁豆腐	xia ren dou fu	35
+虾仁粉丝	xia ren fen si	35
+虾仁滑蛋	xia ren hua dan	35
+虾仁馄饨	xia ren hun tun	35
+虾仁鸡蛋	xia ren ji dan	35
+虾仁披萨	xia ren pi sa	35
+虾仁沙拉	xia ren sha la	35
+虾仁汤	xia ren tang	25
+虾仁意面	xia ren yi mian	35
+虾仁玉米	xia ren yu mi	35
+下头	xia tou	5000
+虾丸汤	xia wan tang	25
+下午喝	xia wu he	8
+虾子	xia zi	157
+先爱己	xian ai ji	5
+县城文学	xian cheng wen xue	200	modern_2026:生活口语热词
+显存	xian cun	1200
+限贷	xian dai	200
+鲜豆腐	xian dou fu	38
+仙豆糕	xian dou gao	25
+咸豆浆	xian dou jiang	25
+先干饭	xian gan fan	1
+咸骨粥	xian gu zhou	25
+显卡	xian ka	7000
+线控制动	xian kong zhi dong	220	modern_2026:新能源车与智驾
+线控转向	xian kong zhuan xiang	220	modern_2026:新能源车与智驾
+鲜莲子	xian lian zi	25
+鲜藕	xian ou	25
+现切	xian qie	30
+鲜肉包子	xian rou bao zi	35
+咸肉菜饭	xian rou cai fan	35
+鲜肉大包	xian rou da bao	35
+鲜肉馄饨	xian rou hun tun	35
+鲜肉汤团	xian rou tang tuan	35
+鲜肉馅	xian rou xian	25
+咸肉粽	xian rou zong	25
+线上问题	xian shang wen ti	220	modern_2026:职场办公词
+先说结论	xian shuo jie lun	220	qwen_coherence(wx=1174)
+先说明	xian shuo ming	180	qwen_coherence(wx=1179)
+咸甜	xian tian	128
+鲜虾豆腐	xian xia dou fu	35
+鲜虾馄饨	xian xia hun tun	35
+鲜虾饺	xian xia jiao	25
+鲜虾肉	xian xia rou	25
+鲜虾云吞	xian xia yun tun	80
+鲜虾粥	xian xia zhou	25
+现象级	xian xiang ji	193
+线型灯	xian xing deng	6
+显眼包	xian yan bao	4500
+现眼包	xian yan bao	1
+鲜银耳	xian yin er	28
+先用后付	xian yong hou fu	220	modern_2026:社区/内容/电商新词
+现炸	xian zha	40
+鲜榨橙汁	xian zha cheng zhi	35
+鲜榨果汁	xian zha guo zhi	94
+现制茶饮	xian zhi cha yin	210	modern_2026:餐饮消费品牌
+限重	xian zhong	300
+香菜丸子	xiang cai wan zi	35
+香草布丁	xiang cao bu ding	35
+香草味	xiang cao wei	25
+香肠包	xiang chang bao	25
+香肠炒饭	xiang chang chao fan	35
+香肠饭	xiang chang fan	25
+香肠面包	xiang chang mian bao	35
+香肠披萨	xiang chang pi sa	35
+香橙蛋糕	xiang cheng dan gao	35
+想吃了	xiang chi le	371
+香椿炒蛋	xiang chun chao dan	35
+香椿鸡蛋	xiang chun ji dan	35
+香椿酱	xiang chun jiang	25
+香椿鱼	xiang chun yu	25
+香葱面包	xiang cong mian bao	35
+香豆腐	xiang dou fu	25
+香干炒肉	xiang gan chao rou	35
+香菇菜包	xiang gu cai bao	35
+香菇菜心	xiang gu cai xin	35
+香菇炒肉	xiang gu chao rou	35
+香菇炖鸡	xiang gu dun ji	35
+香菇粉	xiang gu fen	50
+香菇干	xiang gu gan	25
+香菇滑鸡	xiang gu hua ji	35
+香菇鸡肉	xiang gu ji rou	35
+香菇鸡腿	xiang gu ji tui	35
+香菇酱	xiang gu jiang	29
+香菇焖鸡	xiang gu men ji	35
+香菇面	xiang gu mian	25
+香菇木耳	xiang gu mu er	35
+香菇酿	xiang gu niang	25
+香菇青菜	xiang gu qing cai	35
+香菇肉丝	xiang gu rou si	35
+香菇汤	xiang gu tang	25
+香菇油菜	xiang gu you cai	35
+香菇油饭	xiang gu you fan	35
+香菇盏	xiang gu zhan	25
+香菇蒸鸡	xiang gu zheng ji	35
+香菇粥	xiang gu zhou	25
+相关人士	xiang guan ren shi	180	qwen_coherence(wx=1292)
+香煎带鱼	xiang jian dai yu	35
+香煎豆腐	xiang jian dou fu	35
+香煎鹅肝	xiang jian e gan	35
+香煎鸡翅	xiang jian ji chi	35
+香煎牛排	xiang jian niu pai	35
+香煎土豆	xiang jian tu dou	35
+香煎鳕鱼	xiang jian xue yu	35
+香煎鱼	xiang jian yu	25
+香蕉饼	xiang jiao bing	25
+香蕉卷	xiang jiao juan	25
+香蕉奶昔	xiang jiao nai xi	35
+香蕉泥	xiang jiao ni	73
+香蕉牛奶	xiang jiao niu nai	36
+香蕉松饼	xiang jiao song bing	108
+香蕉型	xiang jiao xing	17
+享界	xiang jie	400
+香辣脆	xiang la cui	25
+香辣干锅	xiang la gan guo	35
+香辣鸡腿	xiang la ji tui	35
+香辣烤鱼	xiang la kao yu	35
+香辣牛肉	xiang la niu rou	46
+香辣牛蛙	xiang la niu wa	35
+香辣藕片	xiang la ou pian	35
+香辣排骨	xiang la pai gu	35
+香辣肉丝	xiang la rou si	35
+香辣土豆	xiang la tu dou	35
+香辣鱿鱼	xiang la you yu	35
+香辣鱼	xiang la yu	25
+香辣猪蹄	xiang la zhu ti	35
+向量库	xiang liang ku	4000
+响铃卷	xiang ling juan	1
+想买了	xiang mai le	301
+项目汇报	xiang mu hui bao	180
+香柠	xiang ning	4
+想去了	xiang qu le	360
+祥瑞之兆	xiang rui zhi zhao	35
+香酥炸鸡	xiang su zha ji	35
+香蒜面包	xiang suan mian bao	35
+想要幸福	xiang yao xing fu	35
+响油鳝丝	xiang you shan si	35
+香芋泥	xiang yu ni	25
+香芋排骨	xiang yu pai gu	35
+向云端	xiang yun duan	3
+小白菜汤	xiao bai cai tang	35
+小板凳	xiao ban deng	150
+小班课	xiao ban ke	170
+小饼干	xiao bing gan	116
+笑不活	xiao bu huo	4
+笑不活了	xiao bu huo le	25
+小蛋糕	xiao dan gao	160
+小豆腐	xiao dou fu	25
+消费券	xiao fei quan	361
+宵宫	xiao gong	45
+小贵了	xiao gui le	334
+效果广告	xiao guo guang gao	160
+小锅米线	xiao guo mi xian	35
+小孩哥	xiao hai ge	80
+小孩姐	xiao hai jie	80
+小海鲜	xiao hai xian	41
+小河虾	xiao he xia	32
+小红书	xiao hong shu	7500
+小黄花鱼	xiao huang hua yu	35
+小鲫鱼	xiao ji yu	25
+小凉菜	xiao liang cai	35
+小零食	xiao ling shi	203
+小笼汤包	xiao long tang bao	35
+小麻花	xiao ma hua	25
+笑麻了	xiao ma le	1
+小芒	xiao mang	2
+小米公司	xiao mi gong si	450
+小米汽车	xiao mi qi che	5500
+小米商城	xiao mi shang cheng	340
+小面	xiao mian	150
+小年吉祥	xiao nian ji xiang	35
+小牛排	xiao niu pai	32
+小鹏	xiao peng	6000
+小披萨	xiao pi sa	25
+小肉饼	xiao rou bing	25
+小时达	xiao shi da	192
+笑鼠	xiao shu	1
+小汤圆	xiao tang yuan	62
+小提	xiao ti	98
+小甜点	xiao tian dian	28
+小甜水	xiao tian shui	68
+小咸菜	xiao xian cai	53
+小象超市	xiao xiang chao shi	80
+小熊电器	xiao xiong dian qi	50
+小羊排	xiao yang pai	25
+小夭	xiao yao	200
+小猿口算	xiao yuan kou suan	200	modern_2026:教育学习
+小猿搜题	xiao yuan sou ti	200	modern_2026:教育学习
+小圆子	xiao yuan zi	119
+小月卡	xiao yue ka	18
+蟹炒年糕	xie chao nian gao	35
+蟹黄豆腐	xie huang dou fu	49
+写小作文	xie xiao zuo wen	154
+血鸭	xie ya	25
+蟹粥	xie zhou	25
+新茶饮	xin cha yin	210	modern_2026:餐饮消费品牌
+心超	xin chao	43
+芯驰科技	xin chi ke ji	50
+新春大吉	xin chun da ji	35
+心动网络	xin dong wang luo	50
+芯核	xin he	1
+心患	xin huan	1
+辛吉飞	xin ji fei	4
+新建筑	xin jian zhu	180	qwen_coherence(wx=860)
+新疆烤馕	xin jiang kao nang	35
+辛拉面	xin la mian	67
+新零售	xin ling shou	150
+辛纳	xin na	32
+新内核	xin nei he	8
+新能源车	xin neng yuan che	6000
+新年大吉	xin nian da ji	35
+新年发财	xin nian fa cai	71
+信念感	xin nian gan	105
+新年好运	xin nian hao yun	35
+新年吉祥	xin nian ji xiang	35
+新年喜庆	xin nian xi qing	35
+芯片	xin pian	8000
+心水	xin shui	300
+新胎	xin tai	72
+心疼了	xin teng le	301
+新质生产力	xin zhi sheng chan li	220
+新中式	xin zhong shi	200	modern_2026:生活口语热词
+新主线	xin zhu xian	11
+薪资结构	xin zi jie gou	190
+新资料	xin zi liao	180	qwen_coherence(wx=945)
+幸福安康	xing fu an kang	36
+幸福长久	xing fu chang jiu	35
+幸福和谐	xing fu he xie	35
+幸福吉祥	xing fu ji xiang	35
+幸福满满	xing fu man man	35
+幸福满溢	xing fu man yi	35
+幸福甜蜜	xing fu tian mi	35
+幸福团圆	xing fu tuan yuan	35
+幸福相拥	xing fu xiang yong	78
+幸福永久	xing fu yong jiu	70
+型格	xing ge	27
+星核	xing he	82
+星核猎手	xing he lie shou	1
+性价比	xing jia bi	8000
+星穹铁道	xing qiong tie dao	5000
+杏仁饼干	xing ren bing gan	35
+杏仁酱	xing ren jiang	25
+杏仁奶	xing ren nai	27
+星闪	xing shan	2
+星声	xing sheng	3
+兴旺繁荣	xing wang fan rong	35
+杏子灰	xing zi hui	1
+秀恩爱	xiu en ai	150
+休二	xiu er	22
+修勾	xiu gou	12
+修狗	xiu gou	6
+虚构叙事	xu gou xu shi	1
+续航	xu hang	7500
+续航里程	xu hang li cheng	220	modern_2026:新能源车与智驾
+许钧	xu jun	36
+需求池	xu qiu chi	220	modern_2026:职场办公词
+徐神	xu shen	1
+叙事结构	xu shi jie gou	180	qwen_coherence(wx=819)
+需要了	xu yao le	523
+炫饭	xuan fan	4
+炫完	xuan wan	8
+炫我嘴里	xuan wo zui li	1
+选择问题	xuan ze wen ti	180	qwen_coherence(wx=886)
+雪花糕	xue hua gao	25
+雪花牛肉	xue hua niu rou	35
+雪花酥	xue hua su	56
+雪梨汤	xue li tang	25
+雪媚娘皮	xue mei niang pi	35
+削韧	xue ren	79
+血旺	xue wang	180
+雪王	xue wang	65
+学习打卡	xue xi da ka	160
+学业成功	xue ye cheng gong	86
+学业优异	xue ye you yi	35
+鳕鱼肠	xue yu chang	25
+雪兆丰年	xue zhao feng nian	35
+讯飞星火	xun fei xing huo	50
+训练数据	xun lian shu ju	210
+巡猎	xun lie	2
+鸦哥	ya ge	1
+牙签牛肉	ya qian niu rou	35
+鸭锁骨	ya suo gu	25
+鸭血豆腐	ya xie dou fu	35
+鸭胸肉	ya xiong rou	25
+鸭嘴钳	ya zui qian	2
+延迟	yan chi	7500
+厌蠢症	yan chun zheng	2
+烟绯	yan fei	10
+验货宝	yan huo bao	6
+研究设计	yan jiu she ji	180	qwen_coherence(wx=958)
+腌辣椒	yan la jiao	25
+燕麦饼	yan mai bing	25
+燕麦饼干	yan mai bing gan	35
+燕麦糊	yan mai hu	25
+燕麦米	yan mai mi	25
+燕麦曲奇	yan mai qu qi	35
+彦卿	yan qing	4
+验券	yan quan	3
+延伸阅读	yan shen yue du	180
+盐水菜心	yan shui cai xin	35
+盐水花生	yan shui hua sheng	35
+盐水毛豆	yan shui mao dou	35
+盐水虾	yan shui xia	25
+衍天	yan tian	1
+盐蒸橙子	yan zheng cheng zi	35
+验证集	yan zheng ji	200
+验证码	yan zheng ma	8000
+彦子	yan zi	1
+洋葱牛肉	yang cong niu rou	35
+洋葱酥	yang cong su	25
+央国企	yang guo qi	20
+洋蓟	yang ji	25
+央媒	yang mei	75
+杨梅干	yang mei gan	25
+杨梅酒	yang mei jiu	25
+羊肉煲	yang rou bao	35
+羊肉卷	yang rou juan	71
+羊肉丸子	yang rou wan zi	35
+养生粥	yang sheng zhou	25
+仰望	yang wang	4500
+秧秧	yang yang	1
+扬扬得意	yang yang de yi	35
+洋洋得意	yang yang de yi	35
+洋洋自得	yang yang zi de	35
+杨枝甘露	yang zhi gan lu	5000
+扬州炒饭	yang zhou chao fan	60
+要帮忙吗	yao bang mang ma	3
+要趁早	yao chen zao	180	qwen_coherence(wx=986)
+腰果虾仁	yao guo xia ren	35
+要命啊	yao ming a	180	qwen_coherence(wx=760)
+摇奶茶	yao nai cha	4
+邀评	yao ping	3
+摇骰子	yao tou zi	44
+遥遥领先	yao yao ling xian	4000
+药宗	yao zong	3
+也够了	ye gou le	317
+夜兰	ye lan	97
+也没办法	ye mei ban fa	443
+椰奶冻	ye nai dong	25
+椰奶小方	ye nai xiao fang	35
+椰蓉球	ye rong qiu	25
+椰蓉酥	ye rong su	25
+椰蓉馅	ye rong xian	64
+椰乳	ye ru	12
+夜市经济	ye shi jing ji	210	modern_2026:餐饮消费品牌
+椰丝球	ye si qiu	25
+业务场景	ye wu chang jing	190
+叶瑄	ye xuan	16
+椰椰	ye ye	6
+耶咦	ye yi	1
+椰汁糕	ye zhi gao	25
+椰子冻	ye zi dong	25
+椰子鸡	ye zi ji	25
+椰子鸡汤	ye zi ji tang	35
+椰子片	ye zi pian	25
+一般般吧	yi ban ban ba	436
+一般啦	yi ban la	401
+医保卡	yi bao ka	6000
+意餐	yi can	300
+已处理	yi chu li	220	qwen_coherence(wx=909)
+异德	yi de	6
+已调	yi diao	5
+已读乱回	yi du luan hui	800
+一顿输出	yi dun shu chu	44
+一扶	yi fu	10
+异格	yi ge	8
+以古为鉴	yi gu wei jian	35
+遗憾离场	yi han li chang	13
+已核销	yi he xiao	2
+一忽儿	yi hu er	128
+一键毕业	yi jian bi ye	80
+一键连招	yi jian lian zhao	5
+以简驭繁	yi jian yu fan	35
+已接到	yi jie dao	14
+壹决	yi jue	2
+已老实	yi lao shi	80
+一力辽	yi li liao	6
+医疗级	yi liao ji	300
+意满离	yi man li	80
+薏米水	yi mi shui	31
+薏米粥	yi mi zhou	25
+意面酱	yi mian jiang	46
+已配	yi pei	2
+遗器	yi qi	80
+以闪	yi shan	1
+一身反骨	yi shen fan gu	8
+以身入局	yi shen ru ju	80
+一生安康	yi sheng an kang	70
+一生好运	yi sheng hao yun	110
+一生健康	yi sheng jian kang	125
+仪式感	yi shi gan	5000
+一世平安	yi shi ping an	35
+异世相遇	yi shi xiang yu	5
+艺术理论	yi shu li lun	180	qwen_coherence(wx=760)
+伊索尔德	yi suo er de	73
+艺体	yi ti	200
+依托答辩	yi tuo da bian	49
+异网	yi wang	2
+亿纬锂能	yi wei li neng	308
+疑问型	yi wen xing	1
+一卸	yi xie	12
+移形	yi xing	12
+已修改	yi xiu gai	220	qwen_coherence(wx=904)
+一绪	yi xu	6
+已验	yi yan	2
+一元一串	yi yuan yi chuan	1
+驿站	yi zhan	7500
+一志	yi zhi	23
+已注册	yi zhu ce	220	qwen_coherence(wx=801)
+银耳羹	yin er geng	41
+银耳糖水	yin er tang shui	35
+银耳雪梨	yin er xue li	35
+尹净汉	yin jing han	2
+音驹	yin ju	9
+银门	yin men	5
+因为他善	yin wei ta shan	1
+银鱼干	yin yu gan	25
+饮月	yin yue	1
+音综	yin zong	206
+婴儿米粉	ying er mi fen	35
+应该吧	ying gai ba	436
+迎接幸福	ying jie xing fu	35
+硬控	ying kong	800
+影日	ying ri	2
+樱桃果酱	ying tao guo jiang	35
+营位	ying wei	300
+影像旗舰	ying xiang qi jian	220	modern_2026:数码家居
+营养汤	ying yang tang	25
+营养粥	ying yang zhou	25
+嘤嘤嘤	ying ying ying	150
+应援扇	ying yuan shan	80
+泳道图	yong dao tu	220	modern_2026:职场办公词
+勇敢牛牛	yong gan niu niu	17
+勇敢一次	yong gan yi ci	14
+用户留存	yong hu liu cun	190
+用户协议	yong hu xie yi	180
+用户运营	yong hu yun ying	180
+永控	yong kong	1
+用印申请	yong yin shen qing	220	modern_2026:职场办公词
+拥有幸福	yong you xing fu	35
+拥有一切	yong you yi qie	180	qwen_coherence(wx=742)
+油爆河虾	you bao he xia	35
+尤贝尔	you bei er	4
+优萃	you cui	2
+有大病	you da bing	80
+油电混	you dian hun	8
+油豆沙	you dou sha	25
+油饭	you fan	31
+有黑点	you hei dian	180	qwen_coherence(wx=783)
+油混	you hun	34
+油鸡枞	you ji zong	25
+油角	you jiao	25
+优酷视频	you ku shi pin	391
+有梦想	you meng xiang	180	qwen_coherence(wx=1296)
+莜面鱼鱼	you mian yu yu	35
+油腻了	you ni le	337
+柚皮糖	you pi tang	25
+油泼扯面	you po che mian	35
+优师	you shi	47
+油酥烧饼	you su shao bing	35
+幼态脸	you tai lian	4
+游戏搭子	you xi da zi	1
+游戏手机	you xi shou ji	220	modern_2026:数码家居
+游戏原画	you xi yuan hua	180	qwen_coherence(wx=842)
+有一丢丢	you yi diu diu	180	qwen_coherence(wx=796)
+友谊时光	you yi shi guang	50
+有一说一	you yi shuo yi	4500
+优营	you ying	32
+鱿鱼圈	you yu quan	64
+鱿鱼筒	you yu tong	25
+鱿鱼须	you yu xu	97
+柚子汁	you zi zhi	3
+游族网络	you zu wang luo	389
+语擦	yu ca	3
+预充	yu chong	16
+预定单	yu ding dan	9
+预定了	yu ding le	358
+鱼炖豆腐	yu dun dou fu	35
+芋儿鸡	yu er ji	25
+鱼骨汤	yu gu tang	25
+育辉	yu hui	1
+与辉同行	yu hui tong xing	80
+宇将军	yu jiang jun	11
+芋饺	yu jiao	25
+语料	yu liao	5500
+语聊	yu liao	300
+鱼柳	yu liu	80
+鱼焖豆腐	yu men dou fu	35
+玉米肠	yu mi chang	25
+玉米羹	yu mi geng	25
+玉米烙	yu mi lao	81
+玉米面包	yu mi mian bao	35
+玉米面饼	yu mi mian bing	35
+玉米青豆	yu mi qing dou	35
+玉米沙拉	yu mi sha la	35
+玉米虾仁	yu mi xia ren	35
+预瞄	yu miao	200
+予你	yu ni	51
+鱼片汤	yu pian tang	25
+鱼片粥	yu pian zhou	48
+鱼肉肠	yu rou chang	25
+鱼肉松	yu rou song	25
+余生幸福	yu sheng xing fu	62
+预售活动	yu shou huo dong	160
+预算审批	yu suan shen pi	220	modern_2026:职场办公词
+鱼头豆腐	yu tou dou fu	35
+芋头饭	yu tou fan	25
+芋头扣肉	yu tou kou rou	35
+芋头排骨	yu tou pai gu	35
+鱼头泡饼	yu tou pao bing	35
+鱼丸子	yu wan zi	25
+鱼香豆腐	yu xiang dou fu	35
+鱼香鸡丝	yu xiang ji si	35
+寓意吉祥	yu yi ji xiang	35
+语音输入	yu yin shu ru	6000
+预约挂号	yu yue gua hao	200
+预约了	yu yue le	360
+预制菜	yu zhi cai	136
+玉子烧	yu zi shao	34
+玉子虾仁	yu zi xia ren	35
+预组	yu zu	19
+远单	yuan dan	5
+猿辅导	yuan fu dao	200	modern_2026:教育学习
+远景论坛	yuan jing lun tan	153
+愿君平安	yuan jun ping an	76
+原木风	yuan mu feng	39
+原神	yuan shen	5000
+猿神	yuan shen	3
+原神二创	yuan shen er chuang	3
+原味曲奇	yuan wei qu qi	35
+原味吐司	yuan wei tu si	35
+原箱	yuan xiang	12
+圆子汤	yuan zi tang	25
+阅档	yue dang	7
+约尔	yue er	105
+月会	yue hui	220	modern_2026:职场办公词
+越南春卷	yue nan chun juan	35
+月壤	yue rang	200
+悦鲜活	yue xian huo	80
+月牙骨	yue ya gu	25
+悦也	yue ye	11
+约妆	yue zhuang	80
+运费险	yun fei xian	220	modern_2026:社区/内容/电商新词
+云合	yun he	8
+云堇	yun jin	28
+云璃	yun li	54
+云台相机	yun tai xiang ji	220	modern_2026:数码家居
+云同步	yun tong bu	5500
+云玩	yun wan	46
+云文档	yun wen dang	220	modern_2026:职场办公词
+云缨	yun ying	1
+咋办啊	za ban a	180	qwen_coherence(wx=752)
+杂酱	za jiang	42
+杂交版	za jiao ban	80
+咋解决的	za jie jue de	3
+杂粮包	za liang bao	25
+杂粮饼	za liang bing	25
+杂粮饭	za liang fan	48
+杂粮煎饼	za liang jian bing	35
+杂粮米	za liang mi	25
+杂粮粥	za liang zhou	39
+在哪呢	zai na ne	328
+在线课程	zai xian ke cheng	180
+在线课堂	zai xian ke tang	170
+在线问诊	zai xian wen zhen	190
+在院	zai yuan	6
+在职证明	zai zhi zheng ming	180
+脏脏茶	zang zang cha	25
+早八	zao ba	5000
+早餐粥	zao can zhou	25
+枣夹核桃	zao jia he tao	35
+早六	zao liu	2
+枣泥蛋糕	zao ni dan gao	35
+枣泥馅	zao ni xian	25
+早七	zao qi	21
+早日团圆	zao ri tuan yuan	35
+早十	zao shi	9
+皂液	zao ye	250
+泽禹	ze yu	10
+啫啫煲	ze ze bao	12
+啧啧啧	ze ze ze	150
+贼离谱	zei li pu	3
+怎么样呢	zen me yang ne	400
+增程	zeng cheng	5000
+炸臭豆腐	zha chou dou fu	35
+炸地瓜	zha di gua	25
+炸河虾	zha he xia	25
+炸红薯	zha hong shu	25
+炸花生米	zha hua sheng mi	38
+炸鸡柳	zha ji liu	25
+炸里脊	zha li ji	25
+炸馒头片	zha man tou pian	35
+炸面包	zha mian bao	25
+炸牛奶	zha niu nai	25
+炸肉	zha rou	53
+炸馓子	zha san zi	84
+炸酥肉	zha su rou	25
+炸土豆	zha tu dou	45
+扎完了	zha wan le	3
+炸虾球	zha xia qiu	25
+炸虾仁	zha xia ren	25
+炸香蕉	zha xiang jiao	25
+炸小鱼	zha xiao yu	25
+炸洋葱圈	zha yang cong quan	35
+炸洋芋	zha yang yu	25
+炸鱿鱼圈	zha you yu quan	35
+炸鱼块	zha yu kuai	25
+粘豆包	zhan dou bao	25
+战灰	zhan hui	46
+战至巅峰	zhan zhi dian feng	1
+涨分	zhang fen	80
+章昊	zhang hao	1
+账号管理	zhang hao guan li	170
+张闿	zhang kai	2
+账清	zhang qing	1
+涨球	zhang qiu	111
+掌趣科技	zhang qu ke ji	376
+张晚意	zhang wan yi	9
+张星特	zhang xing te	1
+找宝箱	zhao bao xiang	14
+找搭子	zhao da zi	2
+找领养	zhao ling yang	7
+招聘平台	zhao pin ping tai	170
+肇庆裹蒸	zhao qing guo zheng	122
+照烧鸡	zhao shao ji	88
+照烧鸡排	zhao shao ji pai	35
+照烧鸡肉	zhao shao ji rou	35
+照烧鸡腿	zhao shao ji tui	35
+照烧酱	zhao shao jiang	38
+照烧汁	zhao shao zhi	56
+朝阳站	zhao yang zhan	2
+兆易创新	zhao yi chuang xin	220
+赵一鸣零食	zhao yi ming ling shi	210	modern_2026:餐饮消费品牌
+折叠屏	zhe die ping	6000
+折分	zhe fen	5
+这很难评	zhe hen nan ping	2
+这样的吗	zhe yang de ma	344
+真抽象	zhen chou xiang	2
+振刀	zhen dao	18
+真的会写	zhen de hui xie	2
+真卷	zhen juan	14
+帧率	zhen lv	6000
+真逆天	zhen ni tian	1
+真香	zhen xiang	5500
+真香警告	zhen xiang jing gao	800
+阵型	zhen xing	150
+真有实力	zhen you shi li	16
+赈灾粮	zhen zai liang	26
+振振有辞	zhen zhen you ci	35
+榛子酱	zhen zi jiang	25
+整板	zheng ban	67
+蒸豆角	zheng dou jiao	25
+整顿职场	zheng dun zhi chang	19
+整个赛季	zheng ge sai ji	114
+整个团队	zheng ge tuan dui	150
+蒸红薯	zheng hong shu	25
+蒸滑鸡	zheng hua ji	25
+整活	zheng huo	4500
+蒸鸡	zheng ji	92
+蒸鸡蛋糕	zheng ji dan gao	35
+蒸鸡蛋羹	zheng ji dan geng	35
+蒸鸡腿	zheng ji tui	25
+正价课	zheng jia ke	150
+正肩	zheng jian	6
+蒸馏	zheng liu	5000
+蒸卤面	zheng lu mian	25
+蒸萝卜	zheng luo bu	25
+整懵了	zheng meng le	61
+蒸米饭	zheng mi fan	48
+蒸米粉	zheng mi fen	25
+蒸米糕	zheng mi gao	25
+蒸面包	zheng mian bao	25
+蒸面条	zheng mian tiao	25
+蒸排骨	zheng pai gu	105
+蒸螃蟹	zheng pang xie	25
+整破防	zheng po fang	3
+蒸肉饼	zheng rou bing	25
+蒸扇贝	zheng shan bei	25
+蒸山药	zheng shan yao	25
+征神	zheng shen	4
+蒸丝瓜	zheng si gua	25
+蒸土豆	zheng tu dou	25
+蒸娃娃菜	zheng wa wa cai	35
+蒸香肠	zheng xiang chang	25
+蒸鳕鱼	zheng xue yu	25
+蒸芋头	zheng yu tou	25
+蒸鱼头	zheng yu tou	25
+郑智	zheng zhi	150
+直白点	zhi bai dian	180	qwen_coherence(wx=868)
+直白一点	zhi bai yi dian	180	qwen_coherence(wx=774)
+制暴	zhi bao	3
+直播间	zhi bo jian	7000
+直播课	zhi bo ke	200	modern_2026:教育学习
+置出	zhi chu	200
+知到	zhi dao	50
+至冬	zhi dong	27
+直购	zhi gou	300
+智己	zhi ji	51
+智己汽车	zhi ji qi che	164
+智驾	zhi jia	1200
+质价比	zhi jia bi	4500
+职教高考	zhi jiao gao kao	80
+智界	zhi jie	5000
+直接怼	zhi jie dui	180	qwen_coherence(wx=1300)
+治疗手段	zhi liao shou duan	180	qwen_coherence(wx=1048)
+芝麻球	zhi ma qiu	25
+芝麻馅	zhi ma xian	55
+芝麻盐	zhi ma yan	25
+直面屏	zhi mian ping	17
+智能穿戴	zhi neng chuan dai	190
+智能合约	zhi neng he yue	200
+智能马桶	zhi neng ma tong	220	modern_2026:数码家居
+智能门铃	zhi neng men ling	220	modern_2026:数码家居
+智能汽车	zhi neng qi che	190
+智能时代	zhi neng shi dai	180	qwen_coherence(wx=945)
+智能体	zhi neng ti	7000
+智能推荐	zhi neng tui jian	190
+智能医疗	zhi neng yi liao	190
+智能照明	zhi neng zhao ming	220	modern_2026:数码家居
+智能制造	zhi neng zhi zao	200
+知识分享	zhi shi fen xiang	180
+芝士焗饭	zhi shi ju fan	35
+知识库	zhi shi ku	6000
+芝士派	zhi shi pai	25
+芝士排骨	zhi shi pai gu	35
+芝士球	zhi shi qiu	25
+芝士条	zhi shi tiao	48
+知识图谱	zhi shi tu pu	150
+芝士虾球	zhi shi xia qiu	35
+芝士玉米	zhi shi yu mi	35
+指性	zhi xing	3
+智选	zhi xuan	6000
+治愈	zhi yu	5000
+制造焦虑	zhi zao jiao lv	122
+制造流程	zhi zao liu cheng	180	qwen_coherence(wx=742)
+种草	zhong cao	5000
+中创新航	zhong chuang xin hang	115
+中古店	zhong gu dian	26
+中华娘	zhong hua niang	2
+中科曙光	zhong ke shu guang	324
+种门	zhong men	6
+终生幸福	zhong sheng xing fu	112
+中式面点	zhong shi mian dian	35
+中视频	zhong shi pin	80
+中微公司	zhong wei gong si	50
+周黑鸭	zhou hei ya	210	modern_2026:餐饮消费品牌
+咒回	zhou hui	9
+周生如故	zhou sheng ru gu	13
+周校	zhou xiao	4
+主板	zhu ban	8000
+主包	zhu bao	30
+助播	zhu bo	9
+主场迎战	zhu chang ying zhan	150
+主打陪伴	zhu da pei ban	3
+主打一个	zhu da yi ge	4500
+煮豆腐	zhu dou fu	25
+猪肚煲鸡	zhu du bao ji	35
+猪肚鸡	zhu du ji	28
+猪肚鸡汤	zhu du ji tang	35
+猪肚汤	zhu du tang	25
+朱富贵	zhu fu gui	2
+猪肝汤	zhu gan tang	25
+猪肝粥	zhu gan zhou	25
+朱光玉	zhu guang yu	80
+煮花生	zhu hua sheng	25
+猪脚姜	zhu jiao jiang	25
+猪脚姜醋	zhu jiao jiang cu	35
+猪脚汤	zhu jiao tang	25
+祝君好运	zhu jun hao yun	35
+铸牢	zhu lao	12
+煮栗子	zhu li zi	25
+煮毛豆	zhu mao dou	25
+煮米饭	zhu mi fan	29
+煮南瓜	zhu nan gua	25
+祝你健康	zhu ni jian kang	35
+猪年大吉	zhu nian da ji	35
+煮年糕	zhu nian gao	25
+猪年吉祥	zhu nian ji xiang	50
+祝您平安	zhu nin ping an	84
+祝您幸福	zhu nin xing fu	35
+猪排饭	zhu pai fan	50
+煮泡面	zhu pao mian	25
+猪皮冻	zhu pi dong	25
+猪肉包	zhu rou bao	25
+猪肉包子	zhu rou bao zi	35
+猪肉大葱	zhu rou da cong	35
+猪肉档	zhu rou dang	90
+猪肉馄饨	zhu rou hun tun	35
+猪肉酱	zhu rou jiang	25
+猪肉饺子	zhu rou jiao zi	35
+猪肉卷	zhu rou juan	25
+猪肉铺	zhu rou pu	25
+猪肉芹菜	zhu rou qin cai	35
+猪肉松	zhu rou song	25
+猪肉汤	zhu rou tang	25
+猪肉丸	zhu rou wan	28
+猪肉丸子	zhu rou wan zi	35
+猪肉馅饼	zhu rou xian bing	35
+猪软骨	zhu ruan gu	55
+主纱	zhu sha	4
+诸事大吉	zhu shi da ji	79
+诸事顺心	zhu shi shun xin	50
+诸事顺意	zhu shi shun yi	56
+猪手汤	zhu shou tang	25
+竹丝鸡	zhu si ji	25
+竹荪汤	zhu sun tang	25
+煮汤圆	zhu tang yuan	25
+主套	zhu tao	1
+猪蹄汤	zhu ti tang	25
+主体性	zhu ti xing	1500
+竹筒鸡	zhu tong ji	25
+逐夏	zhu xia	1
+猪心汤	zhu xin tang	25
+注意保暖	zhu yi bao nuan	150
+猪油拌饭	zhu you ban fan	35
+猪油渣	zhu you zha	56
+煮鱼	zhu yu	180
+煮玉米	zhu yu mi	25
+朱鸢	zhu yuan	1
+猪杂汤	zhu za tang	25
+猪肘子	zhu zhou zi	25
+转发	zhuan fa	8500
+转化糖浆	zhuan hua tang jiang	46
+专精装	zhuan jing zhuang	1
+专卡	zhuan ka	5
+专培	zhuan pei	39
+转融券	zhuan rong quan	14
+转融通	zhuan rong tong	30
+专业工作	zhuan ye gong zuo	180	qwen_coherence(wx=990)
+转账	zhuan zhang	10000
+专注学业	zhuan zhu xue ye	35
+妆教	zhuang jiao	3
+妆造	zhuang zao	105
+壮壮妈	zhuang zhuang ma	2
+追剧	zhui ju	6500
+追觅科技	zhui mi ke ji	50
+紫菜蛋汤	zi cai dan tang	35
+紫菜饭	zi cai fan	25
+自动售货	zi dong shou huo	160
+紫盖	zi gai	7
+资金安全	zi jin an quan	180
+紫米饭	zi mi fan	25
+紫米糕	zi mi gao	25
+紫米面包	zi mi mian bao	35
+自染	zi ran	1
+孜然炒肉	zi ran chao rou	35
+孜然豆腐	zi ran dou fu	35
+孜然排骨	zi ran pai gu	35
+孜然土豆	zi ran tu dou	35
+孜然羊排	zi ran yang pai	35
+孜然羊肉	zi ran yang rou	35
+紫薯包	zi shu bao	25
+紫薯饼	zi shu bing	25
+紫薯蛋糕	zi shu dan gao	35
+紫薯豆浆	zi shu dou jiang	35
+紫薯粉	zi shu fen	38
+紫薯糕	zi shu gao	25
+紫薯卷	zi shu juan	25
+紫薯馒头	zi shu man tou	35
+紫薯面包	zi shu mian bao	35
+紫薯牛奶	zi shu niu nai	35
+紫薯球	zi shu qiu	25
+紫薯馅	zi shu xian	49
+紫薯银耳	zi shu yin er	35
+紫薯芋圆	zi shu yu yuan	35
+紫薯圆	zi shu yuan	25
+紫薯粥	zi shu zhou	25
+自提	zi ti	5000
+字体设计	zi ti she ji	180
+自我肯定	zi wo ken ding	180	qwen_coherence(wx=801)
+自我提升	zi wo ti sheng	180	qwen_coherence(wx=1062)
+紫燕百味鸡	zi yan bai wei ji	210	modern_2026:餐饮消费品牌
+自印	zi yin	8
+自由幸福	zi you xing fu	35
+自愿赠与	zi yuan zeng yu	4
+自榨油	zi zha you	9
+自制豆腐	zi zhi dou fu	35
+自制豆沙	zi zhi dou sha	35
+自制剁椒	zi zhi duo jiao	35
+自制凉皮	zi zhi liang pi	35
+自制香肠	zi zhi xiang chang	35
+总结起来	zong jie qi lai	180	qwen_coherence(wx=1071)
+总力战	zong li zhan	1
+走格子	zou ge zi	41
+揍哭	zou ku	9
+阻塞项	zu se xiang	220	modern_2026:职场办公词
+祖宗法度	zu zong fa du	35
+最抽象	zui chou xiang	146
+最离谱的	zui li pu de	351
+尊嘟假嘟	zun du jia du	800
+尊界	zun jie	4000
+座垫	zuo dian	248
+坐稳了	zuo wen le	180	qwen_coherence(wx=792)
+作业帮	zuo ye bang	200	modern_2026:教育学习
+左右吧	zuo you ba	414

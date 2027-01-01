@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "format": 1,
+      "id": "emoji",
+      "name": "候选表情",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "source": {
+        "repo": "Mintimate/oh-my-rime",
+        "commit": "未确证（随包 vendor，来源见 assets/shared/NOTICE-词库.txt）"
+      },
+      "license": "GPL-3.0",
+      "files": [
+        {
+          "path": "shared/opencc-mint/emoji.json",
+          "size": 483,
+          "sha256": "2c11bf83c41be3df80c4c08dd2ee7ea26c299fe8e4794ced97a88a2ffebbf03a"
+        },
+        {
+          "path": "shared/opencc-mint/emoji.txt",
+          "size": 128880,
+          "sha256": "a807c3cd7e20d49b9642ef99a09aa5d2f2a5a3cc5dc7b5289206a1f1f61a2f98"
+        },
+        {
+          "path": "shared/opencc-mint/spoken.txt",
+          "size": 312,
+          "sha256": "65da55f7e0c91b927bd939eb9f563137b39726dbfe1f4e7da3a877e17384d311"
+        },
+        {
+          "path": "shared/opencc-mint/others.txt",
+          "size": 53012,
+          "sha256": "cd8fe7556312f3786b9e247a99d40104d83edb67b7de05a4952fd68b7be626c1"
+        }
+      ],
+      "requires": {
+        "data": [
+          "opencc/emoji.json",
+          "opencc/emoji.txt",
+          "opencc/spoken.txt",
+          "opencc/others.txt"
+        ],
+        "lua": [],
+        "minAppVersion": "0.1.1"
+      },
+      "platforms": ["android"]
+    }
+  ]
+}

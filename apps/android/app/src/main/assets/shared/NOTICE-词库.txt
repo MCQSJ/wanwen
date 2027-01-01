@@ -1,0 +1,22 @@
+随包分发的词库来源
+====================
+
+词库：白霜拼音（rime-frost）与万文五层词库（L0 标准/生僻单字 + L1 现代新词与校准底座 + L2 地名/科技/名人/艺人专题，dicts/ 目录）
+项目：https://github.com/gaboolic/rime-frost
+许可：GPL-3.0
+
+配置方案：薄荷输入法（oh-my-rime）
+项目：https://github.com/Mintimate/oh-my-rime
+许可：GPL-3.0 — 见同目录 LICENSE-mint.txt
+
+英文词库：雾凇拼音（rime-ice）的 rime_ice.en.dict.yaml / rime_ice.en_ext.dict.yaml / rime_ice.cn_en.txt 与万文现代英文词表（dicts/ 目录）
+项目：https://github.com/iDvel/rime-ice
+许可：GPL-3.0
+
+多源补缺参考：万象拼音（rime-wanxiang）基础词库与专名表（仅精筛补缺并经权重归一化校准）
+项目：https://github.com/amzxyz/rime-wanxiang
+许可：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）
+
+领域补缺参考：清华大学开放中文词库（THUOCL）
+项目：https://github.com/thunlp/THUOCL
+许可：MIT

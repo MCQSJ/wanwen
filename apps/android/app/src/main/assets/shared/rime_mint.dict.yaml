@@ -1,0 +1,22 @@
+---
+name: rime_mint                  # 注意name和文件名一致
+version: "2026.12.27"
+sort: by_weight
+use_preset_vocabulary: false
+# 万文五层纯净 GPL-3.0 词库（L0 字表 / L1 核心 / L2 内置精选专题，详见 docs/设计-词库分层与协同架构.md）
+# 注意：wanwen_modern_zh 置于 rime_mint.base 之前以优先调权；rare_chars 恒权 0 且置于标准字表之后
+import_tables:
+  - dicts/custom_simple          # L1 自定义（底层保留兼容，界面隐藏）
+  - dicts/rime_mint.chars        # L0 标准单字（rime-frost 8105，无声调 ASCII，GPL-3.0）
+  - dicts/rime_mint.rare_chars   # L0 偶用生僻字（BMP 可渲染区，weight=0，过滤 ha/me 怪异体）
+  - dicts/wanwen_modern_zh       # L1 现代高频新词（前置热更层，GPL-3.0）
+  - dicts/rime_mint.base         # L1 核心基础词库（rime-frost base+ext 去重校准，GPL-3.0）
+  - dicts/rime_mint.correlation  # L1 错音错字容错（rime-frost corrections，GPL-3.0）
+  - dicts/rime_mint.compatible   # L1 精简多音字兼容（GPL-3.0）
+  - dicts/rime_ice.others        # L1 容错补充（rime-frost others，GPL-3.0）
+  - dicts/rime_mint.places       # L2 地名专题（跨表去重，权重封顶 800，GPL-3.0）
+  - dicts/wanwen_domain_tech     # L2 科技与数码专题（默认开，权重封顶 800，GPL-3.0）
+  - dicts/rime_mint.famous       # L2 名人姓名（无声调去重，权重封顶 800）
+  - dicts/rime_mint.artists      # L2 艺人姓名（无声调去重，权重封顶 800）
+  - dicts/other_kaomoji          # 颜文字表情（按`VV`呼出）
+...
